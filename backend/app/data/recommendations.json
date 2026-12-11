@@ -1,0 +1,3814 @@
+{
+  "Apple Scab": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Apple Scab",
+    "condition_name_kn": "ಸೇಬು ಸ್ಕ್ಯಾಬ್ ಶಿಲೀಂಧ್ರ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Apple Scab, a fungal condition commonly caused by Venturia inaequalis. It affects leaves, fruit, and twigs, producing olive-green to black velvety spots.",
+      "symptoms": [
+        "Olive-green to dark brown or black velvety lesions on leaf surfaces",
+        "Leaf distortion, curling, and premature leaf drop",
+        "Dark, corky, or scabby lesions forming on young developing fruits"
+      ],
+      "prevention": [
+        "Rake and safely dispose of fallen leaves during autumn to lower overwintering fungal spores",
+        "Prune tree canopy regularly to promote good air circulation and fast leaf drying",
+        "Select scab-resistant or tolerant apple cultivars when planting new saplings"
+      ],
+      "management": [
+        "Carefully prune infected twigs and remove heavily spotted leaves from the tree",
+        "Water at the base of the tree using drip irrigation; avoid wetting foliage",
+        "Consult your local agriculture extension office or Krishi Vigyan Kendra (KVK) for regional management advice"
+      ],
+      "care_tips": [
+        "Maintain balanced soil fertility and avoid excessive nitrogen feeding that encourages tender foliage",
+        "Apply an organic mulch layer around the root zone, keeping it slightly away from the trunk"
+      ]
+    },
+    "kn": {
+      "description": "ಈ ಲಕ್ಷಣಗಳು ಸೇಬು ಸ್ಕ್ಯಾಬ್ ಶಿಲೀಂಧ್ರ ರೋಗವನ್ನು ಸೂಚಿಸಬಹುದು (ವೆಂಚೂರಿಯಾ ಇನ್‌ಈಕ್ವಾಲಿಸ್). ಇದು ಎಲೆಗಳು, ಕಾಯಿಗಳು ಮತ್ತು ಚಿಗುರುಗಳ ಮೇಲೆ ಆಲಿವ್-ಹಸಿರು ಅಥವಾ ಕಪ್ಪು ಮಚ್ಚೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರಿನಿಂದ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಕಂಡುಬರುತ್ತವೆ",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಅಕಾಲಿಕವಾಗಿ ಉದುರುವುದು",
+        "ಬೆಳೆಯುತ್ತಿರುವ ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಕಪ್ಪು ಹುಣ್ಣುಗಳಂತಹ ಕಲೆಗಳು ಉಂಟಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸುವುದರಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡುವುದನ್ನು ತಡೆಯಬಹುದು",
+        "ಗಿಡಗಳಲ್ಲಿ ಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಸರಾಗವಾಗಿ ಆಡುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸವರಿ",
+        "ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬೆಳೆಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಎಲೆಗಳು ಮತ್ತು ಸಣ್ಣ ರೆಂಬೆಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕತ್ತರಿಸಿ ತೋಟದಿಂದ ಹೊರಹಾಕಿ",
+        "ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಅಥವಾ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಮತೋಲಿತ ಪೋಷಕಾಂಶಗಳನ್ನು ನೀಡಿ ಮತ್ತು ಅಧಿಕ ಸಾರಜನಕ ಗೊಬ್ಬರ ಬಳಕೆಯನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಮರದ ಬುಡದ ಸುತ್ತ ಸಾವಯವ ಹೊದಿಕೆಯನ್ನು (ಮಲ್ಚಿಂಗ್) ಅಳವಡಿಸಿ"
+      ]
+    }
+  },
+  "Apple___Apple_scab": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Apple Scab",
+    "condition_name_kn": "ಸೇಬು ಸ್ಕ್ಯಾಬ್ ಶಿಲೀಂಧ್ರ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Apple Scab, a fungal condition commonly caused by Venturia inaequalis. It affects leaves, fruit, and twigs, producing olive-green to black velvety spots.",
+      "symptoms": [
+        "Olive-green to dark brown or black velvety lesions on leaf surfaces",
+        "Leaf distortion, curling, and premature leaf drop",
+        "Dark, corky, or scabby lesions forming on young developing fruits"
+      ],
+      "prevention": [
+        "Rake and safely dispose of fallen leaves during autumn to lower overwintering fungal spores",
+        "Prune tree canopy regularly to promote good air circulation and fast leaf drying",
+        "Select scab-resistant or tolerant apple cultivars when planting new saplings"
+      ],
+      "management": [
+        "Carefully prune infected twigs and remove heavily spotted leaves from the tree",
+        "Water at the base of the tree using drip irrigation; avoid wetting foliage",
+        "Consult your local agriculture extension office or Krishi Vigyan Kendra (KVK) for regional management advice"
+      ],
+      "care_tips": [
+        "Maintain balanced soil fertility and avoid excessive nitrogen feeding that encourages tender foliage",
+        "Apply an organic mulch layer around the root zone, keeping it slightly away from the trunk"
+      ]
+    },
+    "kn": {
+      "description": "ಈ ಲಕ್ಷಣಗಳು ಸೇಬು ಸ್ಕ್ಯಾಬ್ ಶಿಲೀಂಧ್ರ ರೋಗವನ್ನು ಸೂಚಿಸಬಹುದು (ವೆಂಚೂರಿಯಾ ಇನ್‌ಈಕ್ವಾಲಿಸ್). ಇದು ಎಲೆಗಳು, ಕಾಯಿಗಳು ಮತ್ತು ಚಿಗುರುಗಳ ಮೇಲೆ ಆಲಿವ್-ಹಸಿರು ಅಥವಾ ಕಪ್ಪು ಮಚ್ಚೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಹಸಿರಿನಿಂದ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಕಂಡುಬರುತ್ತವೆ",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಅಕಾಲಿಕವಾಗಿ ಉದುರುವುದು",
+        "ಬೆಳೆಯುತ್ತಿರುವ ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಕಪ್ಪು ಹುಣ್ಣುಗಳಂತಹ ಕಲೆಗಳು ಉಂಟಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸುವುದರಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡುವುದನ್ನು ತಡೆಯಬಹುದು",
+        "ಗಿಡಗಳಲ್ಲಿ ಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಸರಾಗವಾಗಿ ಆಡುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸವರಿ",
+        "ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬೆಳೆಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಎಲೆಗಳು ಮತ್ತು ಸಣ್ಣ ರೆಂಬೆಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕತ್ತರಿಸಿ ತೋಟದಿಂದ ಹೊರಹಾಕಿ",
+        "ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಅಥವಾ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಮತೋಲಿತ ಪೋಷಕಾಂಶಗಳನ್ನು ನೀಡಿ ಮತ್ತು ಅಧಿಕ ಸಾರಜನಕ ಗೊಬ್ಬರ ಬಳಕೆಯನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಮರದ ಬುಡದ ಸುತ್ತ ಸಾವಯವ ಹೊದಿಕೆಯನ್ನು (ಮಲ್ಚಿಂಗ್) ಅಳವಡಿಸಿ"
+      ]
+    }
+  },
+  "Apple with Black Rot": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Black Rot",
+    "condition_name_kn": "ಸೇಬು ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate Black Rot, commonly associated with the fungus Diplodia seriata. It causes frog-eye leaf spots, cankers on branches, and firm rotting of fruit.",
+      "symptoms": [
+        "Frog-eye leaf spots: small purple specks expanding into tan circles with purple margins",
+        "Depressed brown to black cankers on branches and limbs",
+        "Fruit rot turning brownish-black, shriveling into mummified fruit"
+      ],
+      "prevention": [
+        "Prune out dead wood, fire blight strikes, and visible limb cankers during winter dormancy",
+        "Remove and safely destroy all mummified fruit hanging on limbs or lying on the ground",
+        "Prevent mechanical injuries to bark during mowing and harvesting"
+      ],
+      "management": [
+        "Promptly prune diseased twigs 6-8 inches below visible cankers with sterilized tools",
+        "Burn or bury infected plant debris far from healthy trees",
+        "Consult local horticulture extension specialists for certified sanitary guidelines"
+      ],
+      "care_tips": [
+        "Keep trees vigorous with proper irrigation during dry spells",
+        "Ensure sunny tree placement to accelerate foliage drying after morning dew"
+      ]
+    },
+    "kn": {
+      "description": "ಈ ಲಕ್ಷಣಗಳು ಕಪ್ಪು ಕೊಳೆ ರೋಗವನ್ನು ಸೂಚಿಸಬಹುದು. ಇದು ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪುಕಲೆಗಳನ್ನು, ಕೊಂಬೆಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳನ್ನು ಮತ್ತು ಹಣ್ಣು ಕೊಳೆಯುವುದನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪಂಚಿನ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು (ಕಪ್ಪೆ-ಕಣ್ಣಿನಂತಹ ಕಲೆಗಳು)",
+        "ಕೊಂಬೆಗಳ ತೊಗಟೆಯ ಮೇಲೆ ಕಪ್ಪು ಬಿರುಕುಗಳು ಅಥವಾ ಕುಗ್ಗಿದ ಹುಣ್ಣುಗಳು",
+        "ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಕೊಳೆತು, ಒಣಗಿ ಸುಕ್ಕಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಒಣಗಿದ ರೆಂಬೆಗಳು ಮತ್ತು ರೋಗಪೀಡಿತ ಭಾಗಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಗಿಡದಲ್ಲಿ ಉಳಿದಿರುವ ಒಣಗಿದ ಹಣ್ಣುಗಳನ್ನು ಕೀಳಿಸಿ ನಾಶಪಡಿಸಿ",
+        "ಗಿಡದ ತೊಗಟೆಗೆ ಯಾವುದೇ ರೀತಿಯ ಗಾಯವಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ],
+      "management": [
+        "ಸೋಂಕು ತಗುಲಿದ ಕೊಂಬೆಗಳನ್ನು ಶುದ್ಧೀಕರಿಸಿದ ಕತ್ತರಿಯಿಂದ ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ರೋಗಗ್ರಸ್ತ ಅವಶೇಷಗಳನ್ನು ಸುಟ್ಟುಹಾಕಿ ಅಥವಾ ದೂರದಲ್ಲಿ ಹೂತುಹಾಕಿ",
+        "ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ತಜ್ಞರು ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಬರಗಾಲದ ಸಮಯದಲ್ಲಿ ಸೂಕ್ತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಂಡು ಗಿಡಗಳನ್ನು ಆರೋಗ್ಯವಾಗಿಡಿ",
+        "ಸಾಕಷ್ಟು ಬಿಸಿಲು ಮತ್ತು ಗಾಳಿ ಸಿಗುವಂತೆ ಗಿಡಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+      ]
+    }
+  },
+  "Apple___Black_rot": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Black Rot",
+    "condition_name_kn": "ಸೇಬು ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate Black Rot, commonly associated with the fungus Diplodia seriata. It causes frog-eye leaf spots, cankers on branches, and firm rotting of fruit.",
+      "symptoms": [
+        "Frog-eye leaf spots: small purple specks expanding into tan circles with purple margins",
+        "Depressed brown to black cankers on branches and limbs",
+        "Fruit rot turning brownish-black, shriveling into mummified fruit"
+      ],
+      "prevention": [
+        "Prune out dead wood, fire blight strikes, and visible limb cankers during winter dormancy",
+        "Remove and safely destroy all mummified fruit hanging on limbs or lying on the ground",
+        "Prevent mechanical injuries to bark during mowing and harvesting"
+      ],
+      "management": [
+        "Promptly prune diseased twigs 6-8 inches below visible cankers with sterilized tools",
+        "Burn or bury infected plant debris far from healthy trees",
+        "Consult local horticulture extension specialists for certified sanitary guidelines"
+      ],
+      "care_tips": [
+        "Keep trees vigorous with proper irrigation during dry spells",
+        "Ensure sunny tree placement to accelerate foliage drying after morning dew"
+      ]
+    },
+    "kn": {
+      "description": "ಈ ಲಕ್ಷಣಗಳು ಕಪ್ಪು ಕೊಳೆ ರೋಗವನ್ನು ಸೂಚಿಸಬಹುದು. ಇದು ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪುಕಲೆಗಳನ್ನು, ಕೊಂಬೆಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳನ್ನು ಮತ್ತು ಹಣ್ಣು ಕೊಳೆಯುವುದನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪಂಚಿನ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು (ಕಪ್ಪೆ-ಕಣ್ಣಿನಂತಹ ಕಲೆಗಳು)",
+        "ಕೊಂಬೆಗಳ ತೊಗಟೆಯ ಮೇಲೆ ಕಪ್ಪು ಬಿರುಕುಗಳು ಅಥವಾ ಕುಗ್ಗಿದ ಹುಣ್ಣುಗಳು",
+        "ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಕೊಳೆತು, ಒಣಗಿ ಸುಕ್ಕಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಒಣಗಿದ ರೆಂಬೆಗಳು ಮತ್ತು ರೋಗಪೀಡಿತ ಭಾಗಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಗಿಡದಲ್ಲಿ ಉಳಿದಿರುವ ಒಣಗಿದ ಹಣ್ಣುಗಳನ್ನು ಕೀಳಿಸಿ ನಾಶಪಡಿಸಿ",
+        "ಗಿಡದ ತೊಗಟೆಗೆ ಯಾವುದೇ ರೀತಿಯ ಗಾಯವಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ],
+      "management": [
+        "ಸೋಂಕು ತಗುಲಿದ ಕೊಂಬೆಗಳನ್ನು ಶುದ್ಧೀಕರಿಸಿದ ಕತ್ತರಿಯಿಂದ ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ರೋಗಗ್ರಸ್ತ ಅವಶೇಷಗಳನ್ನು ಸುಟ್ಟುಹಾಕಿ ಅಥವಾ ದೂರದಲ್ಲಿ ಹೂತುಹಾಕಿ",
+        "ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ತಜ್ಞರು ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಬರಗಾಲದ ಸಮಯದಲ್ಲಿ ಸೂಕ್ತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಂಡು ಗಿಡಗಳನ್ನು ಆರೋಗ್ಯವಾಗಿಡಿ",
+        "ಸಾಕಷ್ಟು ಬಿಸಿಲು ಮತ್ತು ಗಾಳಿ ಸಿಗುವಂತೆ ಗಿಡಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+      ]
+    }
+  },
+  "Cedar Apple Rust": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Cedar Apple Rust",
+    "condition_name_kn": "ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Cedar Apple Rust, a heteroecious fungal rust (Gymnosporangium juniperi-virginianae) requiring both apple trees and nearby red cedars or junipers to complete its life cycle.",
+      "symptoms": [
+        "Bright yellow-orange or reddish spots on upper leaf surfaces",
+        "Small raised black dots appearing within the center of orange spots",
+        "Tube-like fungal fruiting structures on the leaf undersides later in summer"
+      ],
+      "prevention": [
+        "Where practical, eliminate nearby eastern red cedars or junipers within 1-2 miles",
+        "Plant rust-resistant apple varieties if cedar trees are common in your locality",
+        "Avoid planting cedar or juniper ornamental shrubs near orchards"
+      ],
+      "management": [
+        "Inspect foliage during early spring and gently remove heavily rusted leaves if isolated",
+        "Promote rapid canopy drying with open pruning and adequate spacing",
+        "Contact local agricultural extension for biological rust mitigation strategies"
+      ],
+      "care_tips": [
+        "Support general tree health with organic compost in the drip line",
+        "Ensure well-drained soil to minimize environmental root stress"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಈ ಶಿಲೀಂಧ್ರವು ಸೇಬು ಮತ್ತು ಹತ್ತಿರದ ಜುನಿಪರ್/ಸೀಡರ್ ಮರಗಳ ನಡುವೆ ಹರಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾದ ಹಳದಿ-ಕಿತ್ತಳೆ ಬಣ್ಣದ ದುಂಡಗಿನ ಮಚ್ಚೆಗಳು",
+        "ಕಿತ್ತಳೆ ಮಚ್ಚೆಗಳ ಮಧ್ಯದಲ್ಲಿ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಕೊಳವೆಯಾಕಾರದ ರಚನೆಗಳು ಮೂಡುವುದು"
+      ],
+      "prevention": [
+        "ಸಾಧ್ಯವಾದರೆ ತೋಟದ ಹತ್ತಿರವಿರುವ ಜುನಿಪರ್ ಅಥವಾ ಸೀಡರ್ ಜಾತಿಯ ಗಿಡಗಳನ್ನು ದೂರವಿಡಿ",
+        "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಸೇಬಿನ ತಳಿಗಳನ್ನು ನೆಡಲು ಆಯ್ಕೆಮಾಡಿ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತ ಗಾಳಿಯಾಡುವಂತೆ ಜಾಗ ಬಿಟ್ಟು ಗಿಡಗಳನ್ನು ನೆಡಿ"
+      ],
+      "management": [
+        "ವಸಂತಕಾಲದಲ್ಲಿ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಗುರುತಿಸಿ ಎಚ್ಚರಿಕೆಯಿಂದ ತೆಗೆದುಹಾಕಿ",
+        "ಗಿಡದ ನೆರಳು ಕರಗಿಸಿ ಬಿಸಿಲು ಬೀಳುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ",
+        "ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ ಸೂಕ್ತ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಬುಡಕ್ಕೆ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ ಮರದ ಸ್ವಾಭಾವಿಕ ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ಉತ್ತಮ ಬಸಿಗಾಲುವೆ ವ್ಯವಸ್ಥೆ ಕಲ್ಪಿಸಿ"
+      ]
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Cedar Apple Rust",
+    "condition_name_kn": "ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Cedar Apple Rust, a heteroecious fungal rust (Gymnosporangium juniperi-virginianae) requiring both apple trees and nearby red cedars or junipers to complete its life cycle.",
+      "symptoms": [
+        "Bright yellow-orange or reddish spots on upper leaf surfaces",
+        "Small raised black dots appearing within the center of orange spots",
+        "Tube-like fungal fruiting structures on the leaf undersides later in summer"
+      ],
+      "prevention": [
+        "Where practical, eliminate nearby eastern red cedars or junipers within 1-2 miles",
+        "Plant rust-resistant apple varieties if cedar trees are common in your locality",
+        "Avoid planting cedar or juniper ornamental shrubs near orchards"
+      ],
+      "management": [
+        "Inspect foliage during early spring and gently remove heavily rusted leaves if isolated",
+        "Promote rapid canopy drying with open pruning and adequate spacing",
+        "Contact local agricultural extension for biological rust mitigation strategies"
+      ],
+      "care_tips": [
+        "Support general tree health with organic compost in the drip line",
+        "Ensure well-drained soil to minimize environmental root stress"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಈ ಶಿಲೀಂಧ್ರವು ಸೇಬು ಮತ್ತು ಹತ್ತಿರದ ಜುನಿಪರ್/ಸೀಡರ್ ಮರಗಳ ನಡುವೆ ಹರಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾದ ಹಳದಿ-ಕಿತ್ತಳೆ ಬಣ್ಣದ ದುಂಡಗಿನ ಮಚ್ಚೆಗಳು",
+        "ಕಿತ್ತಳೆ ಮಚ್ಚೆಗಳ ಮಧ್ಯದಲ್ಲಿ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಕೊಳವೆಯಾಕಾರದ ರಚನೆಗಳು ಮೂಡುವುದು"
+      ],
+      "prevention": [
+        "ಸಾಧ್ಯವಾದರೆ ತೋಟದ ಹತ್ತಿರವಿರುವ ಜುನಿಪರ್ ಅಥವಾ ಸೀಡರ್ ಜಾತಿಯ ಗಿಡಗಳನ್ನು ದೂರವಿಡಿ",
+        "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಸೇಬಿನ ತಳಿಗಳನ್ನು ನೆಡಲು ಆಯ್ಕೆಮಾಡಿ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತ ಗಾಳಿಯಾಡುವಂತೆ ಜಾಗ ಬಿಟ್ಟು ಗಿಡಗಳನ್ನು ನೆಡಿ"
+      ],
+      "management": [
+        "ವಸಂತಕಾಲದಲ್ಲಿ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಗುರುತಿಸಿ ಎಚ್ಚರಿಕೆಯಿಂದ ತೆಗೆದುಹಾಕಿ",
+        "ಗಿಡದ ನೆರಳು ಕರಗಿಸಿ ಬಿಸಿಲು ಬೀಳುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ",
+        "ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ ಸೂಕ್ತ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಬುಡಕ್ಕೆ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ ಮರದ ಸ್ವಾಭಾವಿಕ ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ಉತ್ತಮ ಬಸಿಗಾಲುವೆ ವ್ಯವಸ್ಥೆ ಕಲ್ಪಿಸಿ"
+      ]
+    }
+  },
+  "Healthy Apple": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The leaf appears healthy with clean margins, uniform chlorophyll coloration, and no notable signs of fungal, bacterial, or pest affliction.",
+      "symptoms": [
+        "No visible blemishes, spots, wilting, or yellowing",
+        "Uniform green foliage with normal blade shape and turgor"
+      ],
+      "prevention": [
+        "Continue routine seasonal orchard scouting every 7-10 days",
+        "Prune during late winter to sustain open vase or central leader structure",
+        "Mulch root zones to conserve moisture and suppress weeds"
+      ],
+      "management": [
+        "No curative intervention required at this time",
+        "Maintain sanitized orchard floor free from rotting debris"
+      ],
+      "care_tips": [
+        "Provide 1-2 inches of water per week depending on natural rainfall and tree maturity",
+        "Test soil pH periodically; apples thrive in moderately acidic soil (pH 6.0 to 6.8)"
+      ]
+    },
+    "kn": {
+      "description": "ಸೇಬಿನ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ, ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಚಿಹ್ನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಒಣಗುವಿಕೆ ಅಥವಾ ಹಳದಿ ಬಣ್ಣದ ಲಕ್ಷಣಗಳಿಲ್ಲ",
+        "ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರು ಬಣ್ಣ ಮತ್ತು ನೈಸರ್ಗಿಕ ಆಕಾರವನ್ನು ಹೊಂದಿದೆ"
+      ],
+      "prevention": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಅಥವಾ ಹತ್ತು ದಿನಗಳಿಗೊಮ್ಮೆ ಗಿಡಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ",
+        "ಚಳಿಗಾಲದ ಕೊನೆಯಲ್ಲಿ ಮರಗಳನ್ನು ಸವರಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ",
+        "ಬುಡದಲ್ಲಿ ಕಳೆ ಬೆಳೆಯದಂತೆ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಮಾಡಿ"
+      ],
+      "management": [
+        "ಪ್ರಸ್ತುತ ಯಾವುದೇ ಔಷಧ ಅಥವಾ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿರುವುದಿಲ್ಲ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತಲಿನ ಸ್ವಚ್ಛತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ],
+      "care_tips": [
+        "ಮಣ್ಣಿನ ತೇವಾಂಶಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವಾರಕ್ಕೆ ನಿಯಮಿತ ಪ್ರಮಾಣದ ನೀರುಣಿಸಿ",
+        "ಮಣ್ಣಿನ ರಸಸಾರವನ್ನು (pH 6.0 - 6.8) ಪರೀಕ್ಷಿಸಿ ಸೂಕ್ತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Apple___healthy": {
+    "plant_name": "Apple",
+    "plant_name_kn": "ಸೇಬು",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The leaf appears healthy with clean margins, uniform chlorophyll coloration, and no notable signs of fungal, bacterial, or pest affliction.",
+      "symptoms": [
+        "No visible blemishes, spots, wilting, or yellowing",
+        "Uniform green foliage with normal blade shape and turgor"
+      ],
+      "prevention": [
+        "Continue routine seasonal orchard scouting every 7-10 days",
+        "Prune during late winter to sustain open vase or central leader structure",
+        "Mulch root zones to conserve moisture and suppress weeds"
+      ],
+      "management": [
+        "No curative intervention required at this time",
+        "Maintain sanitized orchard floor free from rotting debris"
+      ],
+      "care_tips": [
+        "Provide 1-2 inches of water per week depending on natural rainfall and tree maturity",
+        "Test soil pH periodically; apples thrive in moderately acidic soil (pH 6.0 to 6.8)"
+      ]
+    },
+    "kn": {
+      "description": "ಸೇಬಿನ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ, ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಚಿಹ್ನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಒಣಗುವಿಕೆ ಅಥವಾ ಹಳದಿ ಬಣ್ಣದ ಲಕ್ಷಣಗಳಿಲ್ಲ",
+        "ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರು ಬಣ್ಣ ಮತ್ತು ನೈಸರ್ಗಿಕ ಆಕಾರವನ್ನು ಹೊಂದಿದೆ"
+      ],
+      "prevention": [
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಅಥವಾ ಹತ್ತು ದಿನಗಳಿಗೊಮ್ಮೆ ಗಿಡಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ",
+        "ಚಳಿಗಾಲದ ಕೊನೆಯಲ್ಲಿ ಮರಗಳನ್ನು ಸವರಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ",
+        "ಬುಡದಲ್ಲಿ ಕಳೆ ಬೆಳೆಯದಂತೆ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಮಾಡಿ"
+      ],
+      "management": [
+        "ಪ್ರಸ್ತುತ ಯಾವುದೇ ಔಷಧ ಅಥವಾ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿರುವುದಿಲ್ಲ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತಲಿನ ಸ್ವಚ್ಛತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ],
+      "care_tips": [
+        "ಮಣ್ಣಿನ ತೇವಾಂಶಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವಾರಕ್ಕೆ ನಿಯಮಿತ ಪ್ರಮಾಣದ ನೀರುಣಿಸಿ",
+        "ಮಣ್ಣಿನ ರಸಸಾರವನ್ನು (pH 6.0 - 6.8) ಪರೀಕ್ಷಿಸಿ ಸೂಕ್ತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Healthy Blueberry Plant": {
+    "plant_name": "Blueberry",
+    "plant_name_kn": "ಬ್ಲೂಬೆರ್ರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The blueberry foliage displays rich vibrant color, smooth leaf edges, and good cellular turgidity indicative of sound health and appropriate soil acidity.",
+      "symptoms": [
+        "Healthy, glossy green leaves without interveinal chlorosis or spotting",
+        "Sturdy stem tissue and vigorous growth habits"
+      ],
+      "prevention": [
+        "Maintain acidic soil conditions (pH 4.5 to 5.5) which blueberries require",
+        "Use pine bark, needles, or sawdust mulch to preserve soil acidity and moisture",
+        "Avoid treated tap water high in carbonates that can raise soil pH"
+      ],
+      "management": [
+        "No disease control measures necessary",
+        "Monitor new spring flushes for early signs of iron deficiency"
+      ],
+      "care_tips": [
+        "Water consistently with rainwater or neutralized water; blueberry roots are shallow",
+        "Prune out older canes (over 4-5 years) annually to stimulate productive young shoots"
+      ]
+    },
+    "kn": {
+      "description": "ಬ್ಲೂಬೆರ್ರಿ ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರಾಗಿದ್ದು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಹಸಿರು ಎಲೆಗಳು, ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ಹಳದಿ ಪಟ್ಟೆಗಳಿಲ್ಲ",
+        "ದೃಢವಾದ ಕಾಂಡ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ"
+      ],
+      "prevention": [
+        "ಬ್ಲೂಬೆರ್ರಿಗೆ ಅಗತ್ಯವಿರುವ ಆಮ್ಲೀಯ ಮಣ್ಣಿನ ಮಟ್ಟವನ್ನು (pH 4.5 - 5.5) ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ಬುಡಕ್ಕೆ ಪೈನ್ ತೊಗಟೆ ಅಥವಾ ಮರದ ಪುಡಿಯ ಹೊದಿಕೆ ಬಳಸಿ",
+        "ಅತಿಯಾದ ಸುಣ್ಣಯುಕ್ತ ನೀರನ್ನು ಬಳಸುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಹೊಸ ಚಿಗುರುಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬ್ಲೂಬೆರ್ರಿಯ ಬೇರುಗಳು ಮೇಲ್ಮೈಯಲ್ಲಿರುವುದರಿಂದ ನಿಯಮಿತವಾಗಿ ಹದವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಇಳುವರಿಗಾಗಿ ಹಳೆಯ ಕೊಂಬೆಗಳನ್ನು ವಾರ್ಷಿಕವಾಗಿ ಸವರಿ"
+      ]
+    }
+  },
+  "Blueberry___healthy": {
+    "plant_name": "Blueberry",
+    "plant_name_kn": "ಬ್ಲೂಬೆರ್ರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The blueberry foliage displays rich vibrant color, smooth leaf edges, and good cellular turgidity indicative of sound health and appropriate soil acidity.",
+      "symptoms": [
+        "Healthy, glossy green leaves without interveinal chlorosis or spotting",
+        "Sturdy stem tissue and vigorous growth habits"
+      ],
+      "prevention": [
+        "Maintain acidic soil conditions (pH 4.5 to 5.5) which blueberries require",
+        "Use pine bark, needles, or sawdust mulch to preserve soil acidity and moisture",
+        "Avoid treated tap water high in carbonates that can raise soil pH"
+      ],
+      "management": [
+        "No disease control measures necessary",
+        "Monitor new spring flushes for early signs of iron deficiency"
+      ],
+      "care_tips": [
+        "Water consistently with rainwater or neutralized water; blueberry roots are shallow",
+        "Prune out older canes (over 4-5 years) annually to stimulate productive young shoots"
+      ]
+    },
+    "kn": {
+      "description": "ಬ್ಲೂಬೆರ್ರಿ ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರಾಗಿದ್ದು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಹಸಿರು ಎಲೆಗಳು, ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ಹಳದಿ ಪಟ್ಟೆಗಳಿಲ್ಲ",
+        "ದೃಢವಾದ ಕಾಂಡ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ"
+      ],
+      "prevention": [
+        "ಬ್ಲೂಬೆರ್ರಿಗೆ ಅಗತ್ಯವಿರುವ ಆಮ್ಲೀಯ ಮಣ್ಣಿನ ಮಟ್ಟವನ್ನು (pH 4.5 - 5.5) ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ಬುಡಕ್ಕೆ ಪೈನ್ ತೊಗಟೆ ಅಥವಾ ಮರದ ಪುಡಿಯ ಹೊದಿಕೆ ಬಳಸಿ",
+        "ಅತಿಯಾದ ಸುಣ್ಣಯುಕ್ತ ನೀರನ್ನು ಬಳಸುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಹೊಸ ಚಿಗುರುಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬ್ಲೂಬೆರ್ರಿಯ ಬೇರುಗಳು ಮೇಲ್ಮೈಯಲ್ಲಿರುವುದರಿಂದ ನಿಯಮಿತವಾಗಿ ಹದವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಇಳುವರಿಗಾಗಿ ಹಳೆಯ ಕೊಂಬೆಗಳನ್ನು ವಾರ್ಷಿಕವಾಗಿ ಸವರಿ"
+      ]
+    }
+  },
+  "Cherry with Powdery Mildew": {
+    "plant_name": "Cherry",
+    "plant_name_kn": "ಚೆರ್ರಿ",
+    "condition_name": "Powdery Mildew",
+    "condition_name_kn": "ಬೂದಿ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Powdery Mildew (Podosphaera clandestina). This fungal illness manifests as a powdery white coating on leaves and young stems, restricting photosynthesis.",
+      "symptoms": [
+        "Patchy white or grayish talcum-like powdery spots on leaf blades",
+        "Curling, blistering, or puckering of expanding young leaves",
+        "Stunted shoot tip development and distorted leaves"
+      ],
+      "prevention": [
+        "Plant cherry trees in open sunny locations with excellent morning sunlight",
+        "Prune inner dense branches to ensure steady cross-ventilation through the canopy",
+        "Avoid high-nitrogen fertilizers during late summer to reduce susceptible tender flushes"
+      ],
+      "management": [
+        "Prune out infected terminal shoots and safely discard diseased leaf litter",
+        "Avoid wetting leaves during evening or overhead watering",
+        "Consult local extension specialists for organic mildew suppression advice"
+      ],
+      "care_tips": [
+        "Apply potassium-rich compost to strengthen plant epidermal cell walls",
+        "Ensure consistent soil moisture without waterlogging root zones"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಚೆರ್ರಿ ಗಿಡದ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಶಿಲೀಂಧ್ರ ಬೆಳೆಯುವುದು ಇದರ ಮುಖ್ಯ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಅಥವಾ ಬೂದು ಬಣ್ಣದ ಪುಡಿ ಸಿಂಪಡಿಸಿದಂತಹ ಕಲೆಗಳು",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ವಿಕಾರಗೊಳ್ಳುವುದು",
+        "ಚಿಗುರುಗಳ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಗಿಡಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಬಿಸಿಲು ಬೀಳುವ ಜಾಗದಲ್ಲಿ ನೆಡಿ",
+        "ಗಿಡದ ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿಯಾಡುವಂತೆ ಹೆಚ್ಚುವರಿ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ",
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ನೀಡುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಚಿಗುರುಗಳನ್ನು ಕತ್ತರಿಸಿ ತೋಟದಿಂದ ಹೊರಗೆ ಹಾಕಿ",
+        "ಸಂಜೆ ಹೊತ್ತು ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಸಿಂಪಡಿಸಬೇಡಿ, ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ ಅಥವಾ ತೋಟಗಾರಿಕಾ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಹೆಚ್ಚಿಸಲು ಪೊಟ್ಯಾಷ್ ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ಸರಾಗವಾಗಿ ಹರಿದುಹೋಗುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "plant_name": "Cherry",
+    "plant_name_kn": "ಚೆರ್ರಿ",
+    "condition_name": "Powdery Mildew",
+    "condition_name_kn": "ಬೂದಿ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Powdery Mildew (Podosphaera clandestina). This fungal illness manifests as a powdery white coating on leaves and young stems, restricting photosynthesis.",
+      "symptoms": [
+        "Patchy white or grayish talcum-like powdery spots on leaf blades",
+        "Curling, blistering, or puckering of expanding young leaves",
+        "Stunted shoot tip development and distorted leaves"
+      ],
+      "prevention": [
+        "Plant cherry trees in open sunny locations with excellent morning sunlight",
+        "Prune inner dense branches to ensure steady cross-ventilation through the canopy",
+        "Avoid high-nitrogen fertilizers during late summer to reduce susceptible tender flushes"
+      ],
+      "management": [
+        "Prune out infected terminal shoots and safely discard diseased leaf litter",
+        "Avoid wetting leaves during evening or overhead watering",
+        "Consult local extension specialists for organic mildew suppression advice"
+      ],
+      "care_tips": [
+        "Apply potassium-rich compost to strengthen plant epidermal cell walls",
+        "Ensure consistent soil moisture without waterlogging root zones"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಚೆರ್ರಿ ಗಿಡದ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಶಿಲೀಂಧ್ರ ಬೆಳೆಯುವುದು ಇದರ ಮುಖ್ಯ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಅಥವಾ ಬೂದು ಬಣ್ಣದ ಪುಡಿ ಸಿಂಪಡಿಸಿದಂತಹ ಕಲೆಗಳು",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ವಿಕಾರಗೊಳ್ಳುವುದು",
+        "ಚಿಗುರುಗಳ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಗಿಡಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಬಿಸಿಲು ಬೀಳುವ ಜಾಗದಲ್ಲಿ ನೆಡಿ",
+        "ಗಿಡದ ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿಯಾಡುವಂತೆ ಹೆಚ್ಚುವರಿ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ",
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ನೀಡುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಚಿಗುರುಗಳನ್ನು ಕತ್ತರಿಸಿ ತೋಟದಿಂದ ಹೊರಗೆ ಹಾಕಿ",
+        "ಸಂಜೆ ಹೊತ್ತು ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಸಿಂಪಡಿಸಬೇಡಿ, ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ ಅಥವಾ ತೋಟಗಾರಿಕಾ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಹೆಚ್ಚಿಸಲು ಪೊಟ್ಯಾಷ್ ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ಸರಾಗವಾಗಿ ಹರಿದುಹೋಗುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Healthy Cherry Plant": {
+    "plant_name": "Cherry",
+    "plant_name_kn": "ಚೆರ್ರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The cherry leaf sample demonstrates healthy vigor, consistent pigmentation, firm structure, and absence of pathogenic damage.",
+      "symptoms": [
+        "Vibrant deep green foliage with crisp edges",
+        "Smooth leaf surface without lesions, spots, or powdery mildew coatings"
+      ],
+      "prevention": [
+        "Maintain annual canopy thinning during late winter dormancy",
+        "Keep base clear of weeds and decaying plant materials",
+        "Scout regularly during warm humid spells"
+      ],
+      "management": [
+        "No action required; plant is in good health",
+        "Preserve standard cultural sanitation practices"
+      ],
+      "care_tips": [
+        "Water deeply every 10-14 days during dry periods for mature trees",
+        "Maintain organic mulch around drip line, preventing mulch contact with the bark"
+      ]
+    },
+    "kn": {
+      "description": "ಚೆರ್ರಿ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದ್ದು, ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಸ್ವಚ್ಛವಾದ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಹೊಳಪು",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ಹುಣ್ಣುಗಳು ಅಥವಾ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಒಣಗಿದ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ಗಿಡವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ",
+        "ಬುಡದ ಸುತ್ತ ಕಳೆ ಬೆಳೆಯದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಗಿಡಗಳನ್ನು ಆಗಾಗ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ನಿಯಮಿತ ತೋಟಗಾರಿಕಾ ಆರೈಕೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬಿಸಿಲಿನ ದಿನಗಳಲ್ಲಿ ಬುಡಕ್ಕೆ ಸಾಕಷ್ಟು ನೀರು ನೀಡಿ",
+        "ಮರದ ಬುಡದ ಸುತ್ತ ಸಾವಯವ ಹೊದಿಕೆಯನ್ನು ಅಳವಡಿಸಿ"
+      ]
+    }
+  },
+  "Cherry_(including_sour)___healthy": {
+    "plant_name": "Cherry",
+    "plant_name_kn": "ಚೆರ್ರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The cherry leaf sample demonstrates healthy vigor, consistent pigmentation, firm structure, and absence of pathogenic damage.",
+      "symptoms": [
+        "Vibrant deep green foliage with crisp edges",
+        "Smooth leaf surface without lesions, spots, or powdery mildew coatings"
+      ],
+      "prevention": [
+        "Maintain annual canopy thinning during late winter dormancy",
+        "Keep base clear of weeds and decaying plant materials",
+        "Scout regularly during warm humid spells"
+      ],
+      "management": [
+        "No action required; plant is in good health",
+        "Preserve standard cultural sanitation practices"
+      ],
+      "care_tips": [
+        "Water deeply every 10-14 days during dry periods for mature trees",
+        "Maintain organic mulch around drip line, preventing mulch contact with the bark"
+      ]
+    },
+    "kn": {
+      "description": "ಚೆರ್ರಿ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದ್ದು, ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಸ್ವಚ್ಛವಾದ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಹೊಳಪು",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ಹುಣ್ಣುಗಳು ಅಥವಾ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಒಣಗಿದ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ಗಿಡವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ",
+        "ಬುಡದ ಸುತ್ತ ಕಳೆ ಬೆಳೆಯದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಗಿಡಗಳನ್ನು ಆಗಾಗ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ನಿಯಮಿತ ತೋಟಗಾರಿಕಾ ಆರೈಕೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬಿಸಿಲಿನ ದಿನಗಳಲ್ಲಿ ಬುಡಕ್ಕೆ ಸಾಕಷ್ಟು ನೀರು ನೀಡಿ",
+        "ಮರದ ಬುಡದ ಸುತ್ತ ಸಾವಯವ ಹೊದಿಕೆಯನ್ನು ಅಳವಡಿಸಿ"
+      ]
+    }
+  },
+  "Corn (Maize) with Cercospora and Gray Leaf Spot": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Gray Leaf Spot",
+    "condition_name_kn": "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Findings may indicate Gray Leaf Spot, caused by the fungal pathogen Cercospora zeae-maydis. It creates rectangular, vein-delimited lesions that can reduce photosynthetic capacity.",
+      "symptoms": [
+        "Distinctive rectangular tan to gray lesions strictly bound by leaf veins",
+        "Lesions merging under severe infection, leading to extensive leaf blighting",
+        "Premature lodging or drying of stalks in heavily blighted stands"
+      ],
+      "prevention": [
+        "Practice crop rotation with non-host crops like soybean or clover for at least one season",
+        "Select corn hybrids with proven genetic resistance or tolerance to Gray Leaf Spot",
+        "Manage residue with shallow tillage or surface decomposition where soil health allows"
+      ],
+      "management": [
+        "Avoid overhead irrigation during humid weather to prevent extending leaf wetness duration",
+        "Promote rapid decomposition of post-harvest corn stalks through shredding",
+        "Consult local agriculture extension service for regional hybrid performance and threshold guidance"
+      ],
+      "care_tips": [
+        "Ensure balanced nitrogen and potassium fertilization; avoid nitrogen deficiency",
+        "Space rows properly to enhance air drainage across the crop canopy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಯ ನಾಳಗಳ ನಡುವೆ ಆಯತಾಕಾರದ ಬೂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗುವುದು ಇದರ ಪ್ರಮುಖ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಉದ್ದವಾದ ಆಯತಾಕಾರದ ಬೂದು ಅಥವಾ ತಿಳಿ ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ರೋಗ ಉಲ್ಬಣಗೊಂಡಾಗ ಮಚ್ಚೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳು ಸಂಪೂರ್ಣ ಒಣಗುವುದು",
+        "ತೆನೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಗಿಡಗಳು ಬಿದ್ದುಹೋಗುವ ಅಥವಾ ಒಣಗಿಹೋಗುವ ಸಾಧ್ಯತೆ"
+      ],
+      "prevention": [
+        "ಮೆಕ್ಕೆಜೋಳದ ನಂತರ ಸೋಯಾಬೀನ್ ಅಥವಾ ದ್ವಿದಳ ಧಾನ್ಯಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ (ಕ್ರಾಪ್ ರೊಟೇಷನ್) ಮಾಡಿ",
+        "ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ ಕೊಳೆಯುವಂತೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಹೆಚ್ಚು ತೇವಾಂಶ ನಿಲ್ಲದಂತೆ ನೀರಾವರಿ ನಿರ್ವಹಣೆ ಮಾಡಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಗಿಡದ ದಂಟುಗಳನ್ನು ಸಣ್ಣದಾಗಿ ಕತ್ತರಿಸಿ ಸಂಸ್ಕರಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣದಲ್ಲಿ ಸಮತೋಲಿತವಾಗಿ ನೀಡಿ",
+        "ಸಾಲುಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರ ಕಾಪಾಡಿ ಗಾಳಿಯಾಡಲು ಅನುವು ಮಾಡಿಕೊಡಿ"
+      ]
+    }
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Gray Leaf Spot",
+    "condition_name_kn": "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Findings may indicate Gray Leaf Spot, caused by the fungal pathogen Cercospora zeae-maydis. It creates rectangular, vein-delimited lesions that can reduce photosynthetic capacity.",
+      "symptoms": [
+        "Distinctive rectangular tan to gray lesions strictly bound by leaf veins",
+        "Lesions merging under severe infection, leading to extensive leaf blighting",
+        "Premature lodging or drying of stalks in heavily blighted stands"
+      ],
+      "prevention": [
+        "Practice crop rotation with non-host crops like soybean or clover for at least one season",
+        "Select corn hybrids with proven genetic resistance or tolerance to Gray Leaf Spot",
+        "Manage residue with shallow tillage or surface decomposition where soil health allows"
+      ],
+      "management": [
+        "Avoid overhead irrigation during humid weather to prevent extending leaf wetness duration",
+        "Promote rapid decomposition of post-harvest corn stalks through shredding",
+        "Consult local agriculture extension service for regional hybrid performance and threshold guidance"
+      ],
+      "care_tips": [
+        "Ensure balanced nitrogen and potassium fertilization; avoid nitrogen deficiency",
+        "Space rows properly to enhance air drainage across the crop canopy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಯ ನಾಳಗಳ ನಡುವೆ ಆಯತಾಕಾರದ ಬೂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗುವುದು ಇದರ ಪ್ರಮುಖ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಉದ್ದವಾದ ಆಯತಾಕಾರದ ಬೂದು ಅಥವಾ ತಿಳಿ ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ರೋಗ ಉಲ್ಬಣಗೊಂಡಾಗ ಮಚ್ಚೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳು ಸಂಪೂರ್ಣ ಒಣಗುವುದು",
+        "ತೆನೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಗಿಡಗಳು ಬಿದ್ದುಹೋಗುವ ಅಥವಾ ಒಣಗಿಹೋಗುವ ಸಾಧ್ಯತೆ"
+      ],
+      "prevention": [
+        "ಮೆಕ್ಕೆಜೋಳದ ನಂತರ ಸೋಯಾಬೀನ್ ಅಥವಾ ದ್ವಿದಳ ಧಾನ್ಯಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ (ಕ್ರಾಪ್ ರೊಟೇಷನ್) ಮಾಡಿ",
+        "ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ ಕೊಳೆಯುವಂತೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಹೆಚ್ಚು ತೇವಾಂಶ ನಿಲ್ಲದಂತೆ ನೀರಾವರಿ ನಿರ್ವಹಣೆ ಮಾಡಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಗಿಡದ ದಂಟುಗಳನ್ನು ಸಣ್ಣದಾಗಿ ಕತ್ತರಿಸಿ ಸಂಸ್ಕರಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣದಲ್ಲಿ ಸಮತೋಲಿತವಾಗಿ ನೀಡಿ",
+        "ಸಾಲುಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರ ಕಾಪಾಡಿ ಗಾಳಿಯಾಡಲು ಅನುವು ಮಾಡಿಕೊಡಿ"
+      ]
+    }
+  },
+  "Corn (Maize) with Common Rust": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Common Rust",
+    "condition_name_kn": "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Common Rust, caused by Puccinia sorghi. It is characterized by small, powdery, cinnamon-brown pustules distributed across both upper and lower leaf surfaces.",
+      "symptoms": [
+        "Oval to elongate cinnamon-brown pustules that rupture the leaf epidermis",
+        "Pustules turning brownish-black as the plant nears maturity",
+        "Chlorotic yellow rings occasionally encircling individual pustules"
+      ],
+      "prevention": [
+        "Plant resistant corn hybrids carrying Rp gene resistance suited to your growing zone",
+        "Plant early in the season to allow the crop to develop before airborne spores arrive from warmer zones",
+        "Monitor lower canopy leaves regularly beginning at vegetative stage V6"
+      ],
+      "management": [
+        "Keep fields clean of volunteer corn plants which can harbor early rust colonies",
+        "Ensure adequate soil fertility to minimize physiological stress on grain fill",
+        "Contact your local agriculture officer or university extension if pustules appear before silking"
+      ],
+      "care_tips": [
+        "Maintain adequate moisture without over-saturating roots",
+        "Avoid late planting dates that align peak vegetative growth with humid spore seasons"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಯ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಕಂದು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಗುಳ್ಳೆಗಳು ಕಂಡುಬರುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ದಾಲ್ಚಿನ್ನಿ ಕಂದು ಬಣ್ಣದ ಸಣ್ಣ ಗುಳ್ಳೆಗಳು",
+        "ಗಿಡ ಬಲಿಯುತ್ತಿದ್ದಂತೆ ಗುಳ್ಳೆಗಳು ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+        "ಗುಳ್ಳೆಗಳ ಸುತ್ತಲೂ ಸಣ್ಣ ಹಳದಿ ಬಣ್ಣದ ವೃತ್ತಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಗುಣವುಳ್ಳ ಉತ್ತಮ ತಳಿಗಳನ್ನು ಬಿತ್ತನೆ ಮಾಡಿ",
+        "ಮುಂಗಾರು ಪ್ರಾರಂಭದಲ್ಲೇ ಮುಂಚಿತವಾಗಿ ಬಿತ್ತನೆ ಮಾಡುವುದರಿಂದ ರೋಗದ ತೀವ್ರತೆ ತಪ್ಪಿಸಬಹುದು",
+        "ಗಿಡದ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸುತ್ತಿರಿ"
+      ],
+      "management": [
+        "ತೋಟದಲ್ಲಿ ತಾನಾಗಿಯೇ ಹುಟ್ಟಿದ ಅನಗತ್ಯ ಮೆಕ್ಕೆಜೋಳದ ಗಿಡಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ",
+        "ತೆನೆ ತುಂಬುವ ಹಂತದಲ್ಲಿ ಗಿಡಗಳಿಗೆ ಸೂಕ್ತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಸಮಸ್ಯೆ ಉಲ್ಬಣಿಸಿದರೆ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ ವಿಜ್ಞಾನಿಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬುಡದಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ಸಮತೋಲಿತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ತಡವಾಗಿ ಬಿತ್ತನೆ ಮಾಡುವುದನ್ನು ಆದಷ್ಟು ತಪ್ಪಿಸಿ"
+      ]
+    }
+  },
+  "Corn_(maize)___Common_rust_": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Common Rust",
+    "condition_name_kn": "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Common Rust, caused by Puccinia sorghi. It is characterized by small, powdery, cinnamon-brown pustules distributed across both upper and lower leaf surfaces.",
+      "symptoms": [
+        "Oval to elongate cinnamon-brown pustules that rupture the leaf epidermis",
+        "Pustules turning brownish-black as the plant nears maturity",
+        "Chlorotic yellow rings occasionally encircling individual pustules"
+      ],
+      "prevention": [
+        "Plant resistant corn hybrids carrying Rp gene resistance suited to your growing zone",
+        "Plant early in the season to allow the crop to develop before airborne spores arrive from warmer zones",
+        "Monitor lower canopy leaves regularly beginning at vegetative stage V6"
+      ],
+      "management": [
+        "Keep fields clean of volunteer corn plants which can harbor early rust colonies",
+        "Ensure adequate soil fertility to minimize physiological stress on grain fill",
+        "Contact your local agriculture officer or university extension if pustules appear before silking"
+      ],
+      "care_tips": [
+        "Maintain adequate moisture without over-saturating roots",
+        "Avoid late planting dates that align peak vegetative growth with humid spore seasons"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಯ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಕಂದು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಗುಳ್ಳೆಗಳು ಕಂಡುಬರುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ದಾಲ್ಚಿನ್ನಿ ಕಂದು ಬಣ್ಣದ ಸಣ್ಣ ಗುಳ್ಳೆಗಳು",
+        "ಗಿಡ ಬಲಿಯುತ್ತಿದ್ದಂತೆ ಗುಳ್ಳೆಗಳು ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+        "ಗುಳ್ಳೆಗಳ ಸುತ್ತಲೂ ಸಣ್ಣ ಹಳದಿ ಬಣ್ಣದ ವೃತ್ತಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಗುಣವುಳ್ಳ ಉತ್ತಮ ತಳಿಗಳನ್ನು ಬಿತ್ತನೆ ಮಾಡಿ",
+        "ಮುಂಗಾರು ಪ್ರಾರಂಭದಲ್ಲೇ ಮುಂಚಿತವಾಗಿ ಬಿತ್ತನೆ ಮಾಡುವುದರಿಂದ ರೋಗದ ತೀವ್ರತೆ ತಪ್ಪಿಸಬಹುದು",
+        "ಗಿಡದ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸುತ್ತಿರಿ"
+      ],
+      "management": [
+        "ತೋಟದಲ್ಲಿ ತಾನಾಗಿಯೇ ಹುಟ್ಟಿದ ಅನಗತ್ಯ ಮೆಕ್ಕೆಜೋಳದ ಗಿಡಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ",
+        "ತೆನೆ ತುಂಬುವ ಹಂತದಲ್ಲಿ ಗಿಡಗಳಿಗೆ ಸೂಕ್ತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಸಮಸ್ಯೆ ಉಲ್ಬಣಿಸಿದರೆ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ ವಿಜ್ಞಾನಿಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಬುಡದಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ಸಮತೋಲಿತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ತಡವಾಗಿ ಬಿತ್ತನೆ ಮಾಡುವುದನ್ನು ಆದಷ್ಟು ತಪ್ಪಿಸಿ"
+      ]
+    }
+  },
+  "Corn (Maize) with Northern Leaf Blight": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Northern Leaf Blight",
+    "condition_name_kn": "ಉತ್ತರ ಎಲೆ ಕರಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Northern Corn Leaf Blight (Exserohilum turcicum). It causes distinctive long, elliptical, cigar-shaped grayish-green to tan lesions on foliage.",
+      "symptoms": [
+        "Cigar-shaped or elliptical grayish-green to tan lesions (1 to 6 inches long)",
+        "Lesions coalescing into large dead areas during persistent rainy periods",
+        "Dark fungal spores visible inside lesions under humid morning conditions"
+      ],
+      "prevention": [
+        "Select corn hybrids with multi-gene or Ht gene resistance against Northern Corn Leaf Blight",
+        "Rotate with non-cereal crops to break disease survival cycles in surface debris",
+        "Incorporate crop residues after harvest to accelerate natural decomposition"
+      ],
+      "management": [
+        "Avoid working in wet fields to prevent mechanically spreading fungal conidia",
+        "Sanitize harvest machinery between different field blocks",
+        "Seek guidance from agricultural extension or KVK if lesions threaten the ear leaf"
+      ],
+      "care_tips": [
+        "Maintain balanced soil potassium levels to improve stalk strength and disease defense",
+        "Optimize planting density to promote light penetration and rapid foliage drying"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಉತ್ತರ ಎಲೆ ಕರಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಿಗಾರ್ ಆಕಾರದ ಉದ್ದನೆಯ ಬೂದು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ೧ ರಿಂದ ೬ ಇಂಚು ಉದ್ದದ ದೋಣಿಯಾಕಾರದ ಅಥವಾ ಸಿಗಾರ್ ಆಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಮಳೆಗಾಲದಲ್ಲಿ ಮಚ್ಚೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳು ಸುಟ್ಟಂತೆ ಕಾಣುವುದು",
+        "ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬೂದು ಬಣ್ಣದ ಶಿಲೀಂಧ್ರ ಬೀಜಕಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ಕರಕು ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ಮೆಕ್ಕೆಜೋಳದ ಬೆಳೆಯ ನಂತರ ದ್ವಿದಳ ಧಾನ್ಯ ಅಥವಾ ತರಕಾರಿ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಕೃಷಿ ತ್ಯಾಜ್ಯವನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ ಆಳವಾಗಿ ಉಳುಮೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಓಡಾಡುವುದನ್ನು ಮತ್ತು ಕೆಲಸ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಕೃಷಿ ಉಪಕರಣಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಟ್ಟುಕೊಳ್ಳಿ",
+        "ತೆನೆಯ ಎಲೆಗೆ ರೋಗ ಹರಡುವ ಮುನ್ನ ಕೃಷಿ ಅಧಿಕಾರಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಕಾಂಡ ಗಟ್ಟಿಯಾಗಿರಲು ಮಣ್ಣಿನಲ್ಲಿ ಪೊಟ್ಯಾಷ್ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಗಿಡಗಳ ನಡುವೆ ಸರಿಯಾದ ಅಂತರವಿಟ್ಟು ಸೂರ್ಯನ ಬೆಳಕು ಬೀಳುವಂತೆ ಮಾಡಿ"
+      ]
+    }
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Northern Leaf Blight",
+    "condition_name_kn": "ಉತ್ತರ ಎಲೆ ಕರಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Northern Corn Leaf Blight (Exserohilum turcicum). It causes distinctive long, elliptical, cigar-shaped grayish-green to tan lesions on foliage.",
+      "symptoms": [
+        "Cigar-shaped or elliptical grayish-green to tan lesions (1 to 6 inches long)",
+        "Lesions coalescing into large dead areas during persistent rainy periods",
+        "Dark fungal spores visible inside lesions under humid morning conditions"
+      ],
+      "prevention": [
+        "Select corn hybrids with multi-gene or Ht gene resistance against Northern Corn Leaf Blight",
+        "Rotate with non-cereal crops to break disease survival cycles in surface debris",
+        "Incorporate crop residues after harvest to accelerate natural decomposition"
+      ],
+      "management": [
+        "Avoid working in wet fields to prevent mechanically spreading fungal conidia",
+        "Sanitize harvest machinery between different field blocks",
+        "Seek guidance from agricultural extension or KVK if lesions threaten the ear leaf"
+      ],
+      "care_tips": [
+        "Maintain balanced soil potassium levels to improve stalk strength and disease defense",
+        "Optimize planting density to promote light penetration and rapid foliage drying"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಮೆಕ್ಕೆಜೋಳದ ಉತ್ತರ ಎಲೆ ಕರಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಿಗಾರ್ ಆಕಾರದ ಉದ್ದನೆಯ ಬೂದು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ೧ ರಿಂದ ೬ ಇಂಚು ಉದ್ದದ ದೋಣಿಯಾಕಾರದ ಅಥವಾ ಸಿಗಾರ್ ಆಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಮಳೆಗಾಲದಲ್ಲಿ ಮಚ್ಚೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳು ಸುಟ್ಟಂತೆ ಕಾಣುವುದು",
+        "ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬೂದು ಬಣ್ಣದ ಶಿಲೀಂಧ್ರ ಬೀಜಕಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ಕರಕು ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ಮೆಕ್ಕೆಜೋಳದ ಬೆಳೆಯ ನಂತರ ದ್ವಿದಳ ಧಾನ್ಯ ಅಥವಾ ತರಕಾರಿ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಕೃಷಿ ತ್ಯಾಜ್ಯವನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ ಆಳವಾಗಿ ಉಳುಮೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಓಡಾಡುವುದನ್ನು ಮತ್ತು ಕೆಲಸ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಕೃಷಿ ಉಪಕರಣಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಟ್ಟುಕೊಳ್ಳಿ",
+        "ತೆನೆಯ ಎಲೆಗೆ ರೋಗ ಹರಡುವ ಮುನ್ನ ಕೃಷಿ ಅಧಿಕಾರಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಕಾಂಡ ಗಟ್ಟಿಯಾಗಿರಲು ಮಣ್ಣಿನಲ್ಲಿ ಪೊಟ್ಯಾಷ್ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಗಿಡಗಳ ನಡುವೆ ಸರಿಯಾದ ಅಂತರವಿಟ್ಟು ಸೂರ್ಯನ ಬೆಳಕು ಬೀಳುವಂತೆ ಮಾಡಿ"
+      ]
+    }
+  },
+  "Healthy Corn (Maize) Plant": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The maize leaf appears vigorous, properly expanded, uniformly green, and free from pathogenic spots or structural discoloration.",
+      "symptoms": [
+        "Healthy elongated leaves with smooth, continuous parallel venation",
+        "No signs of rectangular, elliptical, or rust-colored spots"
+      ],
+      "prevention": [
+        "Continue standard weed management to avoid nutrient competition during early growth",
+        "Ensure proper row spacing to encourage aeration across rows",
+        "Scout the lower canopy weekly for any early leaf lesion emergence"
+      ],
+      "management": [
+        "No disease treatment required",
+        "Follow regional fertilizer application timetables according to plant growth stages"
+      ],
+      "care_tips": [
+        "Ensure critical irrigation during tasseling and silking stages",
+        "Perform periodic soil testing to monitor micronutrients like zinc and magnesium"
+      ]
+    },
+    "kn": {
+      "description": "ಮೆಕ್ಕೆಜೋಳದ ಎಲೆಯು ಉತ್ತಮ ಬೆಳವಣಿಗೆಯೊಂದಿಗೆ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆ ಇಲ್ಲ.",
+      "symptoms": [
+        "ಸಮಾನಾಂತರ ನರಗಳೊಂದಿಗೆ ದೃಢವಾದ ಹಸಿರು ಎಲೆಗಳು",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ಕರಕು ಅಥವಾ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಕಳೆ ತೆಗೆದು ಪೋಷಕಾಂಶಗಳ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಸಾಲುಗಳ ನಡುವೆ ಗಾಳಿಯಾಡಲು ಸರಿಯಾದ ಅಂತರವಿರಲಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬೆಳವಣಿಗೆಯ ಹಂತಕ್ಕೆ ತಕ್ಕಂತೆ ಗೊಬ್ಬರ ನೀಡಿ"
+      ],
+      "care_tips": [
+        "ಹೂವಾಡುವ ಮತ್ತು ತೆನೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ನೀರಿಗೆ ಕೊರತೆಯಾಗದಂತೆ ನೀರುಣಿಸಿ",
+        "ಸತು (ಜಿಂಕ್) ಮತ್ತು ಮೆಗ್ನೀಸಿಯಮ್ ಕೊರತೆಯಾಗದಂತೆ ಪರೀಕ್ಷಿಸಿ"
+      ]
+    }
+  },
+  "Corn_(maize)___healthy": {
+    "plant_name": "Corn",
+    "plant_name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The maize leaf appears vigorous, properly expanded, uniformly green, and free from pathogenic spots or structural discoloration.",
+      "symptoms": [
+        "Healthy elongated leaves with smooth, continuous parallel venation",
+        "No signs of rectangular, elliptical, or rust-colored spots"
+      ],
+      "prevention": [
+        "Continue standard weed management to avoid nutrient competition during early growth",
+        "Ensure proper row spacing to encourage aeration across rows",
+        "Scout the lower canopy weekly for any early leaf lesion emergence"
+      ],
+      "management": [
+        "No disease treatment required",
+        "Follow regional fertilizer application timetables according to plant growth stages"
+      ],
+      "care_tips": [
+        "Ensure critical irrigation during tasseling and silking stages",
+        "Perform periodic soil testing to monitor micronutrients like zinc and magnesium"
+      ]
+    },
+    "kn": {
+      "description": "ಮೆಕ್ಕೆಜೋಳದ ಎಲೆಯು ಉತ್ತಮ ಬೆಳವಣಿಗೆಯೊಂದಿಗೆ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆ ಇಲ್ಲ.",
+      "symptoms": [
+        "ಸಮಾನಾಂತರ ನರಗಳೊಂದಿಗೆ ದೃಢವಾದ ಹಸಿರು ಎಲೆಗಳು",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ಕರಕು ಅಥವಾ ತುಕ್ಕು ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಕಳೆ ತೆಗೆದು ಪೋಷಕಾಂಶಗಳ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಸಾಲುಗಳ ನಡುವೆ ಗಾಳಿಯಾಡಲು ಸರಿಯಾದ ಅಂತರವಿರಲಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬೆಳವಣಿಗೆಯ ಹಂತಕ್ಕೆ ತಕ್ಕಂತೆ ಗೊಬ್ಬರ ನೀಡಿ"
+      ],
+      "care_tips": [
+        "ಹೂವಾಡುವ ಮತ್ತು ತೆನೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ನೀರಿಗೆ ಕೊರತೆಯಾಗದಂತೆ ನೀರುಣಿಸಿ",
+        "ಸತು (ಜಿಂಕ್) ಮತ್ತು ಮೆಗ್ನೀಸಿಯಮ್ ಕೊರತೆಯಾಗದಂತೆ ಪರೀಕ್ಷಿಸಿ"
+      ]
+    }
+  },
+  "Grape with Black Rot": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Black Rot",
+    "condition_name_kn": "ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Grape Black Rot (Guignardia bidwellii). It causes small circular tan spots with dark brown margins on leaves and devastating shriveling black mummies in berry clusters.",
+      "symptoms": [
+        "Reddish-brown circular leaf spots bordered by dark brown rings",
+        "Tiny pimple-like black pycnidia forming in rings inside leaf spots",
+        "Infected berries turning purple-brown, shriveling into hard black mummies"
+      ],
+      "prevention": [
+        "Prune during winter to remove all mummified grape clusters and infected canes",
+        "Train vines onto trellises to maximize air passage and sunlight exposure across fruit clusters",
+        "Maintain clean vineyard floor by burying or clearing fallen leaf and fruit litter"
+      ],
+      "management": [
+        "Prune diseased shoots promptly and keep canopy open through shoot thinning",
+        "Direct irrigation strictly to the soil surface; keep grape foliage completely dry",
+        "Consult local viticulture extension specialists for organic prevention schedules"
+      ],
+      "care_tips": [
+        "Apply balanced organic compost to maintain vine vigor without over-stimulating leafy growth",
+        "Ensure high trellis positioning to elevate vines away from moist soil vapors"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಕಂದು ಮಚ್ಚೆಗಳು ಮತ್ತು ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಸುಕ್ಕುಗಟ್ಟಿ ಒಣಗುವುದು ಇದರ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿರುವ ದುಂಡಗಿನ ಕೆಂಪು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಮಚ್ಚೆಗಳ ಒಳಗೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳಂತಹ ರಚನೆಗಳು",
+        "ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳಲ್ಲಿ ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಒಣಗಿ ಗಟ್ಟಿಯಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಸವರುವಾಗ ಒಣಗಿದ ಹಣ್ಣುಗಳು ಮತ್ತು ಸೋಂಕಿತ ಬಳ್ಳಿಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳಿಗೆ ಬಿಸಿಲು ಮತ್ತು ಗಾಳಿ ಚೆನ್ನಾಗಿ ಸಿಗುವಂತೆ ಹಂದರದಲ್ಲಿ ಹಬ್ಬಿಸಿ",
+        "ತೋಟದಲ್ಲಿ ಬಿದ್ದ ಒಣ ಎಲೆಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಗ್ರಸ್ತ ಚಿಗುರುಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರು ನೀಡಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ದ್ರಾಕ್ಷಿ ತಜ್ಞರು ಅಥವಾ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ ಬಳ್ಳಿಯನ್ನು ಸದೃಢವಾಗಿ ಬೆಳೆಸಿ",
+        "ನೆಲದ ತೇವಾಂಶದಿಂದ ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳನ್ನು ದೂರವಿಡಲು ಹಂದರವನ್ನು ಎತ್ತರದಲ್ಲಿರಿಸಿ"
+      ]
+    }
+  },
+  "Grape___Black_rot": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Black Rot",
+    "condition_name_kn": "ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Grape Black Rot (Guignardia bidwellii). It causes small circular tan spots with dark brown margins on leaves and devastating shriveling black mummies in berry clusters.",
+      "symptoms": [
+        "Reddish-brown circular leaf spots bordered by dark brown rings",
+        "Tiny pimple-like black pycnidia forming in rings inside leaf spots",
+        "Infected berries turning purple-brown, shriveling into hard black mummies"
+      ],
+      "prevention": [
+        "Prune during winter to remove all mummified grape clusters and infected canes",
+        "Train vines onto trellises to maximize air passage and sunlight exposure across fruit clusters",
+        "Maintain clean vineyard floor by burying or clearing fallen leaf and fruit litter"
+      ],
+      "management": [
+        "Prune diseased shoots promptly and keep canopy open through shoot thinning",
+        "Direct irrigation strictly to the soil surface; keep grape foliage completely dry",
+        "Consult local viticulture extension specialists for organic prevention schedules"
+      ],
+      "care_tips": [
+        "Apply balanced organic compost to maintain vine vigor without over-stimulating leafy growth",
+        "Ensure high trellis positioning to elevate vines away from moist soil vapors"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿ ಕಪ್ಪು ಕೊಳೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಕಂದು ಮಚ್ಚೆಗಳು ಮತ್ತು ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಸುಕ್ಕುಗಟ್ಟಿ ಒಣಗುವುದು ಇದರ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿರುವ ದುಂಡಗಿನ ಕೆಂಪು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಮಚ್ಚೆಗಳ ಒಳಗೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳಂತಹ ರಚನೆಗಳು",
+        "ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳಲ್ಲಿ ಹಣ್ಣುಗಳು ಕಪ್ಪಾಗಿ ಒಣಗಿ ಗಟ್ಟಿಯಾಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಸವರುವಾಗ ಒಣಗಿದ ಹಣ್ಣುಗಳು ಮತ್ತು ಸೋಂಕಿತ ಬಳ್ಳಿಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
+        "ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳಿಗೆ ಬಿಸಿಲು ಮತ್ತು ಗಾಳಿ ಚೆನ್ನಾಗಿ ಸಿಗುವಂತೆ ಹಂದರದಲ್ಲಿ ಹಬ್ಬಿಸಿ",
+        "ತೋಟದಲ್ಲಿ ಬಿದ್ದ ಒಣ ಎಲೆಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಗ್ರಸ್ತ ಚಿಗುರುಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರು ನೀಡಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ದ್ರಾಕ್ಷಿ ತಜ್ಞರು ಅಥವಾ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ ಬಳ್ಳಿಯನ್ನು ಸದೃಢವಾಗಿ ಬೆಳೆಸಿ",
+        "ನೆಲದ ತೇವಾಂಶದಿಂದ ದ್ರಾಕ್ಷಿ ಗೊಂಚಲುಗಳನ್ನು ದೂರವಿಡಲು ಹಂದರವನ್ನು ಎತ್ತರದಲ್ಲಿರಿಸಿ"
+      ]
+    }
+  },
+  "Grape with Esca (Black Measles)": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Esca (Black Measles)",
+    "condition_name_kn": "ಎಸ್ಕಾ (ಬ್ಲ್ಯಾಕ್ ಮೀಸಲ್ಸ್) ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate Esca complex (Black Measles), a chronic wood-decay disease caused by a combination of vascular fungi. It produces interveinal tiger-stripe patterns on leaves and spotted fruit.",
+      "symptoms": [
+        "Interveinal chlorosis and necrosis creating a distinctive 'tiger-stripe' pattern on leaves",
+        "Small dark purple or brown spots on berry skins ('measles')",
+        "Sudden wilting and collapse of whole shoots or vines during warm summer conditions"
+      ],
+      "prevention": [
+        "Delay winter pruning until late in the dormant season when wounds heal more rapidly",
+        "Avoid creating large trunk pruning wounds that serve as fungal entry courts",
+        "Obtain certified disease-free rootstocks and nursery vine material"
+      ],
+      "management": [
+        "Prune out dead cordons or trunks well below internal darkened vascular tissue",
+        "Disinfect pruning shears regularly with alcohol or bleach solution between vines",
+        "Consult viticultural advisors for trunk renewal techniques on affected vines"
+      ],
+      "care_tips": [
+        "Minimize vine stress by pacing crop load through cluster thinning",
+        "Provide uniform drip irrigation to avoid drought-induced hydraulic shock"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿಯ ಎಸ್ಕಾ ಅಥವಾ ಬ್ಲ್ಯಾಕ್ ಮೀಸಲ್ಸ್ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಹುಲಿ-ಪಟ್ಟೆಯಂತಹ ಕಲೆಗಳು ಮತ್ತು ಹಣ್ಣಿನ ಮೇಲೆ ಸಣ್ಣ ನೇರಳೆ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಹಳದಿ ಮತ್ತು ಒಣಗಿದ ಪಟ್ಟೆಗಳು ('ಹುಲಿ-ಪಟ್ಟೆ' ವಿನ್ಯಾಸ)",
+        "ದ್ರಾಕ್ಷಿ ಹಣ್ಣುಗಳ ಮೇಲೆ ಸಣ್ಣ ಗಾಢ ನೇರಳೆ ಅಥವಾ ಕಂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು",
+        "ಬೇಸಿಗೆಯ ಬಿಸಿಲಿನಲ್ಲಿ ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಬಳ್ಳಿ ಅಥವಾ ರೆಂಬೆಗಳು ಒಣಗಿ ಸೊರಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದ ಕೊನೆಯಲ್ಲಿ ಬಳ್ಳಿ ಸವರಿ, ಗಾಯಗಳು ಬೇಗ ವಾಸಿಯಾಗಲು ಅನುವು ಮಾಡಿಕೊಡಿ",
+        "ಬಳ್ಳಿಯ ಮುಖ್ಯ ಕಾಂಡಕ್ಕೆ ದೊಡ್ಡ ಗಾಯಗಳಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ",
+        "ರೋಗಮುಕ್ತ ಪ್ರಮಾಣೀಕೃತ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನಾಟಿಗೆ ಬಳಸಿ"
+      ],
+      "management": [
+        "ಒಣಗಿದ ಕೊಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆದು ಉಪಕರಣಗಳನ್ನು ಸೋಂಕುರಹಿತಗೊಳಿಸಿ",
+        "ಕತ್ತರಿಸುವ ಕತ್ತರಿಯನ್ನು ನಿಯಮಿತವಾಗಿ ಆಲ್ಕೋಹಾಲ್ ಅಥವಾ ಸ್ಯಾನಿಟೈಸರ್‌ನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ಕಾಂಡ ಪುನರುಜ್ಜೀವನಕ್ಕಾಗಿ ತೋಟಗಾರಿಕಾ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಹೆಚ್ಚುವರಿ ಗೊಂಚಲುಗಳನ್ನು ಸವರಿ ಬಳ್ಳಿಯ ಮೇಲಿನ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ಬಳ್ಳಿ ಒಣಗದಂತೆ ನಿಯಮಿತ ಹನಿ ನೀರಾವರಿ ಒದಗಿಸಿ"
+      ]
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Esca (Black Measles)",
+    "condition_name_kn": "ಎಸ್ಕಾ (ಬ್ಲ್ಯಾಕ್ ಮೀಸಲ್ಸ್) ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate Esca complex (Black Measles), a chronic wood-decay disease caused by a combination of vascular fungi. It produces interveinal tiger-stripe patterns on leaves and spotted fruit.",
+      "symptoms": [
+        "Interveinal chlorosis and necrosis creating a distinctive 'tiger-stripe' pattern on leaves",
+        "Small dark purple or brown spots on berry skins ('measles')",
+        "Sudden wilting and collapse of whole shoots or vines during warm summer conditions"
+      ],
+      "prevention": [
+        "Delay winter pruning until late in the dormant season when wounds heal more rapidly",
+        "Avoid creating large trunk pruning wounds that serve as fungal entry courts",
+        "Obtain certified disease-free rootstocks and nursery vine material"
+      ],
+      "management": [
+        "Prune out dead cordons or trunks well below internal darkened vascular tissue",
+        "Disinfect pruning shears regularly with alcohol or bleach solution between vines",
+        "Consult viticultural advisors for trunk renewal techniques on affected vines"
+      ],
+      "care_tips": [
+        "Minimize vine stress by pacing crop load through cluster thinning",
+        "Provide uniform drip irrigation to avoid drought-induced hydraulic shock"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿಯ ಎಸ್ಕಾ ಅಥವಾ ಬ್ಲ್ಯಾಕ್ ಮೀಸಲ್ಸ್ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಹುಲಿ-ಪಟ್ಟೆಯಂತಹ ಕಲೆಗಳು ಮತ್ತು ಹಣ್ಣಿನ ಮೇಲೆ ಸಣ್ಣ ನೇರಳೆ ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಹಳದಿ ಮತ್ತು ಒಣಗಿದ ಪಟ್ಟೆಗಳು ('ಹುಲಿ-ಪಟ್ಟೆ' ವಿನ್ಯಾಸ)",
+        "ದ್ರಾಕ್ಷಿ ಹಣ್ಣುಗಳ ಮೇಲೆ ಸಣ್ಣ ಗಾಢ ನೇರಳೆ ಅಥವಾ ಕಂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು",
+        "ಬೇಸಿಗೆಯ ಬಿಸಿಲಿನಲ್ಲಿ ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಬಳ್ಳಿ ಅಥವಾ ರೆಂಬೆಗಳು ಒಣಗಿ ಸೊರಗುವುದು"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದ ಕೊನೆಯಲ್ಲಿ ಬಳ್ಳಿ ಸವರಿ, ಗಾಯಗಳು ಬೇಗ ವಾಸಿಯಾಗಲು ಅನುವು ಮಾಡಿಕೊಡಿ",
+        "ಬಳ್ಳಿಯ ಮುಖ್ಯ ಕಾಂಡಕ್ಕೆ ದೊಡ್ಡ ಗಾಯಗಳಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ",
+        "ರೋಗಮುಕ್ತ ಪ್ರಮಾಣೀಕೃತ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನಾಟಿಗೆ ಬಳಸಿ"
+      ],
+      "management": [
+        "ಒಣಗಿದ ಕೊಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆದು ಉಪಕರಣಗಳನ್ನು ಸೋಂಕುರಹಿತಗೊಳಿಸಿ",
+        "ಕತ್ತರಿಸುವ ಕತ್ತರಿಯನ್ನು ನಿಯಮಿತವಾಗಿ ಆಲ್ಕೋಹಾಲ್ ಅಥವಾ ಸ್ಯಾನಿಟೈಸರ್‌ನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ಕಾಂಡ ಪುನರುಜ್ಜೀವನಕ್ಕಾಗಿ ತೋಟಗಾರಿಕಾ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಹೆಚ್ಚುವರಿ ಗೊಂಚಲುಗಳನ್ನು ಸವರಿ ಬಳ್ಳಿಯ ಮೇಲಿನ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ಬಳ್ಳಿ ಒಣಗದಂತೆ ನಿಯಮಿತ ಹನಿ ನೀರಾವರಿ ಒದಗಿಸಿ"
+      ]
+    }
+  },
+  "Grape with Isariopsis Leaf Spot": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Leaf Blight",
+    "condition_name_kn": "ದ್ರಾಕ್ಷಿ ಎಲೆ ಕರಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Isariopsis Leaf Blight (Pseudocercospora cladosporioides). This fungal problem manifests as angular reddish-brown to dark spots on older leaves late in the season.",
+      "symptoms": [
+        "Irregular or angular reddish-brown spots with dark borders on mature leaves",
+        "Dark velvety fungal sporulation on the undersides of lesions during humid mornings",
+        "Premature defoliation starting from basal leaves upward"
+      ],
+      "prevention": [
+        "Prune vines for open canopy architecture allowing air to dry wet foliage quickly",
+        "Manage weeds under trellises to diminish microclimate humidity",
+        "Collect and compost or bury fallen autumn vine leaves"
+      ],
+      "management": [
+        "Remove heavily infected lower leaves to improve airflow near the base",
+        "Avoid sprinkler or overhead wetting of the canopy",
+        "Contact local horticulture department for seasonal fungal management practices"
+      ],
+      "care_tips": [
+        "Support post-harvest canopy health with mild potassium and zinc foliar sprays if recommended",
+        "Maintain mulch layer to prevent splash dispersal of soilborne inoculum"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿಯ ಇಸಾರಿಯೊಪ್ಸಿಸ್ ಎಲೆ ಕರಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಅನಿಯಮಿತ ಕಂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗಿ ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚುಳ್ಳ ಅನಿಯಮಿತ ಕೆಂಪು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬೂದು-ಕಪ್ಪು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ರಚನೆ",
+        "ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳು ಅಕಾಲಿಕವಾಗಿ ಹಳದಿಯಾಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಬಳ್ಳಿಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಗಾಳಿಯಾಡುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ನಿರ್ವಹಿಸಿ",
+        "ಹಂದರದ ಕೆಳಗೆ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಟ್ಟುಕೊಳ್ಳಿ",
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ಮಣ್ಣಿನಲ್ಲಿ ಹೂತುಹಾಕಿ"
+      ],
+      "management": [
+        "ಹೆಚ್ಚು ಸೋಂಕು ತಗುಲಿದ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚಿಮುಕಿಸದೆ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗೆ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಕೊಯ್ಲಿನ ನಂತರ ಬಳ್ಳಿಯ ಚೇತರಿಕೆಗೆ ಸೂಕ್ತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಸಾವಯವ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Leaf Blight",
+    "condition_name_kn": "ದ್ರಾಕ್ಷಿ ಎಲೆ ಕರಕು ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Isariopsis Leaf Blight (Pseudocercospora cladosporioides). This fungal problem manifests as angular reddish-brown to dark spots on older leaves late in the season.",
+      "symptoms": [
+        "Irregular or angular reddish-brown spots with dark borders on mature leaves",
+        "Dark velvety fungal sporulation on the undersides of lesions during humid mornings",
+        "Premature defoliation starting from basal leaves upward"
+      ],
+      "prevention": [
+        "Prune vines for open canopy architecture allowing air to dry wet foliage quickly",
+        "Manage weeds under trellises to diminish microclimate humidity",
+        "Collect and compost or bury fallen autumn vine leaves"
+      ],
+      "management": [
+        "Remove heavily infected lower leaves to improve airflow near the base",
+        "Avoid sprinkler or overhead wetting of the canopy",
+        "Contact local horticulture department for seasonal fungal management practices"
+      ],
+      "care_tips": [
+        "Support post-harvest canopy health with mild potassium and zinc foliar sprays if recommended",
+        "Maintain mulch layer to prevent splash dispersal of soilborne inoculum"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ದ್ರಾಕ್ಷಿಯ ಇಸಾರಿಯೊಪ್ಸಿಸ್ ಎಲೆ ಕರಕು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಅನಿಯಮಿತ ಕಂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗಿ ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚುಳ್ಳ ಅನಿಯಮಿತ ಕೆಂಪು-ಕಂದು ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬೂದು-ಕಪ್ಪು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ರಚನೆ",
+        "ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳು ಅಕಾಲಿಕವಾಗಿ ಹಳದಿಯಾಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಬಳ್ಳಿಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಗಾಳಿಯಾಡುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ನಿರ್ವಹಿಸಿ",
+        "ಹಂದರದ ಕೆಳಗೆ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಟ್ಟುಕೊಳ್ಳಿ",
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ಮಣ್ಣಿನಲ್ಲಿ ಹೂತುಹಾಕಿ"
+      ],
+      "management": [
+        "ಹೆಚ್ಚು ಸೋಂಕು ತಗುಲಿದ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚಿಮುಕಿಸದೆ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗೆ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಕೊಯ್ಲಿನ ನಂತರ ಬಳ್ಳಿಯ ಚೇತರಿಕೆಗೆ ಸೂಕ್ತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಸಾವಯವ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Healthy Grape Plant": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The grape foliage demonstrates robust vine health, well-formed lobed leaves, vibrant chlorophyll pigmentation, and absence of disease blemishes.",
+      "symptoms": [
+        "Crisp green leaves with clear venation and typical serrated margins",
+        "No signs of circular spots, tiger-striping, or powdery mildew deposits"
+      ],
+      "prevention": [
+        "Continue seasonal canopy management including shoot positioning and suckering",
+        "Maintain drip irrigation schedule suited to local soil texture",
+        "Monitor foliage biweekly throughout flowering and fruit development"
+      ],
+      "management": [
+        "No intervention required",
+        "Maintain good vineyard hygiene and clean row middles"
+      ],
+      "care_tips": [
+        "Ensure trellising system remains taut and supports vigorous vine shoots",
+        "Provide micronutrient balance (magnesium, iron, boron) according to petiole analysis"
+      ]
+    },
+    "kn": {
+      "description": "ದ್ರಾಕ್ಷಿಯ ಎಲೆಯು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹಸಿರಾದ ಸುಂದರ ಎಲೆಗಳು ಮತ್ತು ಸ್ಪಷ್ಟವಾದ ನರಗಳ ವಿನ್ಯಾಸ",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಹುಲಿ-ಪಟ್ಟೆಗಳು ಅಥವಾ ಬೂದಿ ರೋಗದ ಕುರುಹುಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಅನಗತ್ಯ ಚಿಗುರುಗಳನ್ನು ಸವರಿ ಬಳ್ಳಿಯನ್ನು ಸಮತೋಲನದಲ್ಲಿಡಿ",
+        "ಮಣ್ಣಿನ ತೇವಾಂಶಕ್ಕೆ ತಕ್ಕಂತೆ ಹನಿ ನೀರಾವರಿ ಮುಂದುವರಿಸಿ",
+        "ಹೂವಾಡುವ ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ತೋಟದ ಸ್ವಚ್ಛತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ],
+      "care_tips": [
+        "ಹಂದರದ ತಂತಿಗಳನ್ನು ಗಟ್ಟಿಯಾಗಿ ಕಟ್ಟಿ ಬಳ್ಳಿಗಳಿಗೆ ಸೂಕ್ತ ಆಸರೆ ನೀಡಿ",
+        "ಎಲೆಗಳ ಆರೋಗ್ಯಕ್ಕಾಗಿ ಮೆಗ್ನೀಸಿಯಮ್ ಮತ್ತು ಬೋರಾನ್ ಪೋಷಕಾಂಶಗಳನ್ನು ಸರಿಯಾದ ಪ್ರಮಾಣದಲ್ಲಿ ನೀಡಿ"
+      ]
+    }
+  },
+  "Grape___healthy": {
+    "plant_name": "Grape",
+    "plant_name_kn": "ದ್ರಾಕ್ಷಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The grape foliage demonstrates robust vine health, well-formed lobed leaves, vibrant chlorophyll pigmentation, and absence of disease blemishes.",
+      "symptoms": [
+        "Crisp green leaves with clear venation and typical serrated margins",
+        "No signs of circular spots, tiger-striping, or powdery mildew deposits"
+      ],
+      "prevention": [
+        "Continue seasonal canopy management including shoot positioning and suckering",
+        "Maintain drip irrigation schedule suited to local soil texture",
+        "Monitor foliage biweekly throughout flowering and fruit development"
+      ],
+      "management": [
+        "No intervention required",
+        "Maintain good vineyard hygiene and clean row middles"
+      ],
+      "care_tips": [
+        "Ensure trellising system remains taut and supports vigorous vine shoots",
+        "Provide micronutrient balance (magnesium, iron, boron) according to petiole analysis"
+      ]
+    },
+    "kn": {
+      "description": "ದ್ರಾಕ್ಷಿಯ ಎಲೆಯು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹಸಿರಾದ ಸುಂದರ ಎಲೆಗಳು ಮತ್ತು ಸ್ಪಷ್ಟವಾದ ನರಗಳ ವಿನ್ಯಾಸ",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಹುಲಿ-ಪಟ್ಟೆಗಳು ಅಥವಾ ಬೂದಿ ರೋಗದ ಕುರುಹುಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಅನಗತ್ಯ ಚಿಗುರುಗಳನ್ನು ಸವರಿ ಬಳ್ಳಿಯನ್ನು ಸಮತೋಲನದಲ್ಲಿಡಿ",
+        "ಮಣ್ಣಿನ ತೇವಾಂಶಕ್ಕೆ ತಕ್ಕಂತೆ ಹನಿ ನೀರಾವರಿ ಮುಂದುವರಿಸಿ",
+        "ಹೂವಾಡುವ ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ತೋಟದ ಸ್ವಚ್ಛತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ],
+      "care_tips": [
+        "ಹಂದರದ ತಂತಿಗಳನ್ನು ಗಟ್ಟಿಯಾಗಿ ಕಟ್ಟಿ ಬಳ್ಳಿಗಳಿಗೆ ಸೂಕ್ತ ಆಸರೆ ನೀಡಿ",
+        "ಎಲೆಗಳ ಆರೋಗ್ಯಕ್ಕಾಗಿ ಮೆಗ್ನೀಸಿಯಮ್ ಮತ್ತು ಬೋರಾನ್ ಪೋಷಕಾಂಶಗಳನ್ನು ಸರಿಯಾದ ಪ್ರಮಾಣದಲ್ಲಿ ನೀಡಿ"
+      ]
+    }
+  },
+  "Orange with Citrus Greening": {
+    "plant_name": "Orange",
+    "plant_name_kn": "ಕಿತ್ತಳೆ",
+    "condition_name": "Huanglongbing (Citrus Greening)",
+    "condition_name_kn": "ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ (ಹಳದಿ ರೋಗ)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Huanglongbing (Citrus Greening), a serious bacterial infection caused by Candidatus Liberibacter asiaticus and transmitted by the Asian citrus psyllid.",
+      "symptoms": [
+        "Asymmetrical, blotchy mottled yellowing across leaf veins (unlike symmetrical nutrient deficiency)",
+        "Thickened, leathery leaves with raised, corky yellow veins",
+        "Small, lopsided, bitter fruit that stays green at the blossom end",
+        "Twig dieback and progressive general tree decline"
+      ],
+      "prevention": [
+        "Plant only certified disease-free nursery stock from certified screened nurseries",
+        "Scout trees actively for the Asian citrus psyllid vector (jumping plant lice)",
+        "Avoid moving budwood or citrus plants from quarantined greening areas"
+      ],
+      "management": [
+        "Promptly notify your local horticulture department or KVK; this is a regulated quarantine disease",
+        "Severely affected non-productive trees are often removed to protect neighboring groves",
+        "Employ vector control strategies coordinated through local agricultural extension"
+      ],
+      "care_tips": [
+        "Provide enhanced foliar micronutrient sprays (zinc, manganese, iron) to support declining vascular systems",
+        "Maintain uniform soil moisture with clean drip emitters"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ ಅಥವಾ ಹಳದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಬ್ಯಾಕ್ಟೀರಿಯಾದಿಂದ ಉಂಟಾಗುವ ಮತ್ತು ಸಿಟ್ರಸ್ ಸಿಲ್ಲಾ ಕೀಟದಿಂದ ಹರಡುವ ಗಂಭೀರ ರೋಗವಾಗಿದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ಇಕ್ಕೆಲಗಳಲ್ಲಿ ಅಸಮಾನವಾದ ಹಳದಿ ಮಚ್ಚೆಗಳು (ಅಸಮ್ಮಿತ ಹಳದಿ ಬಣ್ಣ)",
+        "ಎಲೆಗಳು ಒರಟಾಗಿ ದಪ್ಪವಾಗುವುದು ಮತ್ತು ನರಗಳು ಹಳದಿಯಾಗಿ ಉಬ್ಬುವುದು",
+        "ಹಣ್ಣುಗಳು ವಿಕಾರಗೊಂಡು, ಕಹಿಯಾಗುವುದು ಮತ್ತು ತುದಿ ಹಸಿರಾಗಿಯೇ ಉಳಿಯುವುದು",
+        "ಕೊಂಬೆಗಳು ತುದಿಯಿಂದ ಒಣಗುತ್ತಾ ಬರುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ನರ್ಸರಿಗಳಿಂದ ಪಡೆದ ರೋಗಮುಕ್ತ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನಾಟಿ ಮಾಡಿ",
+        "ರೋಗ ಹರಡುವ ಸಿಲ್ಲಾ ಕೀಟಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸಿ ನಿಯಂತ್ರಿಸಿ",
+        "ಸೋಂಕಿತ ಪ್ರದೇಶಗಳಿಂದ ಕಸಿ ಕಡ್ಡಿಗಳನ್ನು ತರುವುದನ್ನು ನಿಷೇಧಿಸಿ"
+      ],
+      "management": [
+        "ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಗೆ ಮಾಹಿತಿ ನೀಡಿ",
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಗಿಡಗಳನ್ನು ಇತರ ಗಿಡಗಳಿಗೆ ಹರಡದಂತೆ ಬೇರುಸಹಿತ ಕಿತ್ತು ನಾಶಪಡಿಸುವುದು ಒಳಿತು",
+        "ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ಜೀವಕೋಶಗಳನ್ನು ಉಳಿಸಲು ಸತು, ಮ್ಯಾಂಗನೀಸ್ ಮುಂತಾದ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳನ್ನು ಸಿಂಪಡಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಹದವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "plant_name": "Orange",
+    "plant_name_kn": "ಕಿತ್ತಳೆ",
+    "condition_name": "Huanglongbing (Citrus Greening)",
+    "condition_name_kn": "ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ (ಹಳದಿ ರೋಗ)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Huanglongbing (Citrus Greening), a serious bacterial infection caused by Candidatus Liberibacter asiaticus and transmitted by the Asian citrus psyllid.",
+      "symptoms": [
+        "Asymmetrical, blotchy mottled yellowing across leaf veins (unlike symmetrical nutrient deficiency)",
+        "Thickened, leathery leaves with raised, corky yellow veins",
+        "Small, lopsided, bitter fruit that stays green at the blossom end",
+        "Twig dieback and progressive general tree decline"
+      ],
+      "prevention": [
+        "Plant only certified disease-free nursery stock from certified screened nurseries",
+        "Scout trees actively for the Asian citrus psyllid vector (jumping plant lice)",
+        "Avoid moving budwood or citrus plants from quarantined greening areas"
+      ],
+      "management": [
+        "Promptly notify your local horticulture department or KVK; this is a regulated quarantine disease",
+        "Severely affected non-productive trees are often removed to protect neighboring groves",
+        "Employ vector control strategies coordinated through local agricultural extension"
+      ],
+      "care_tips": [
+        "Provide enhanced foliar micronutrient sprays (zinc, manganese, iron) to support declining vascular systems",
+        "Maintain uniform soil moisture with clean drip emitters"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ ಅಥವಾ ಹಳದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಬ್ಯಾಕ್ಟೀರಿಯಾದಿಂದ ಉಂಟಾಗುವ ಮತ್ತು ಸಿಟ್ರಸ್ ಸಿಲ್ಲಾ ಕೀಟದಿಂದ ಹರಡುವ ಗಂಭೀರ ರೋಗವಾಗಿದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ನರಗಳ ಇಕ್ಕೆಲಗಳಲ್ಲಿ ಅಸಮಾನವಾದ ಹಳದಿ ಮಚ್ಚೆಗಳು (ಅಸಮ್ಮಿತ ಹಳದಿ ಬಣ್ಣ)",
+        "ಎಲೆಗಳು ಒರಟಾಗಿ ದಪ್ಪವಾಗುವುದು ಮತ್ತು ನರಗಳು ಹಳದಿಯಾಗಿ ಉಬ್ಬುವುದು",
+        "ಹಣ್ಣುಗಳು ವಿಕಾರಗೊಂಡು, ಕಹಿಯಾಗುವುದು ಮತ್ತು ತುದಿ ಹಸಿರಾಗಿಯೇ ಉಳಿಯುವುದು",
+        "ಕೊಂಬೆಗಳು ತುದಿಯಿಂದ ಒಣಗುತ್ತಾ ಬರುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ನರ್ಸರಿಗಳಿಂದ ಪಡೆದ ರೋಗಮುಕ್ತ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನಾಟಿ ಮಾಡಿ",
+        "ರೋಗ ಹರಡುವ ಸಿಲ್ಲಾ ಕೀಟಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಗಮನಿಸಿ ನಿಯಂತ್ರಿಸಿ",
+        "ಸೋಂಕಿತ ಪ್ರದೇಶಗಳಿಂದ ಕಸಿ ಕಡ್ಡಿಗಳನ್ನು ತರುವುದನ್ನು ನಿಷೇಧಿಸಿ"
+      ],
+      "management": [
+        "ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಗೆ ಮಾಹಿತಿ ನೀಡಿ",
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಗಿಡಗಳನ್ನು ಇತರ ಗಿಡಗಳಿಗೆ ಹರಡದಂತೆ ಬೇರುಸಹಿತ ಕಿತ್ತು ನಾಶಪಡಿಸುವುದು ಒಳಿತು",
+        "ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನಿಗಳ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ಜೀವಕೋಶಗಳನ್ನು ಉಳಿಸಲು ಸತು, ಮ್ಯಾಂಗನೀಸ್ ಮುಂತಾದ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳನ್ನು ಸಿಂಪಡಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಹದವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Peach with Bacterial Spot": {
+    "plant_name": "Peach",
+    "plant_name_kn": "ಪೀಚ್",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas arboricola pv. pruni). It produces angular purple-black leaf spots that drop out, creating a 'shot-hole' appearance.",
+      "symptoms": [
+        "Small angular, water-soaked lesions that turn purplish-brown or black",
+        "Center of spots falling out, giving the leaf blade a shot-hole appearance",
+        "Pitted, cracked, or gum-oozing lesions on developing fruit",
+        "Premature leaf drop leading to defoliation"
+      ],
+      "prevention": [
+        "Plant peach varieties possessing high resistance to bacterial spot",
+        "Avoid planting orchards in overly sandy soils prone to windblown sand abrasion",
+        "Plant windbreaks around orchards to reduce wind damage that allows bacterial entry"
+      ],
+      "management": [
+        "Prune during dry sunny weather to minimize bacterial infection through pruning cuts",
+        "Avoid overhead irrigation; use under-tree micro-sprinklers or drip lines",
+        "Consult local extension services for seasonal copper/oxytetracycline spray schedules"
+      ],
+      "care_tips": [
+        "Maintain balanced tree nutrition; avoid both excessive nitrogen and nitrogen stress",
+        "Ensure adequate soil organic matter to buffer against moisture fluctuations"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಪೀಚ್ ಹಣ್ಣಿನ ಗಿಡದ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು ಉಂಟಾಗಿ, ನಂತರ ಅವು ಉದುರಿ ಎಲೆಗೆ ತೂತುಗಳಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ನೇರಳೆ-ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು",
+        "ಚುಕ್ಕೆಗಳ ಮಧ್ಯಭಾಗ ಒಣಗಿ ಉದುರಿ ಎಲೆಯು ಬಂದೂಕಿನ ಗುಂಡು ತಗುಲಿದಂತೆ ತೂತಾಗುವುದು (ಶಾಟ್-ಹೋಲ್)",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಬಿರುಕುಗಳು ಮತ್ತು ಅಂಟು ಒಸರುವ ಹುಣ್ಣುಗಳು",
+        "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಅಕಾಲಿಕವಾಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ತೋಟದ ಸುತ್ತ ಗಾಳಿಯ ವೇಗ ತಡೆಯಲು ಗಾಳಿ ತಡೆ ಗಿಡಗಳನ್ನು (ವಿಂಡ್‌ಬ್ರೇಕ್ಸ್) ಬೆಳೆಸಿ",
+        "ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಮಣ್ಣಿನ ರಚನೆಯನ್ನು ಸುಧಾರಿಸಲು ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ"
+      ],
+      "management": [
+        "ಬಿಸಿಲು ಮತ್ತು ಒಣ ವಾತಾವರಣವಿರುವಾಗ ಮಾತ್ರ ರೆಂಬೆಗಳನ್ನು ಸವರಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾರಜನಕ ಗೊಬ್ಬರವನ್ನು ಅತಿಯಾಗಿ ಬಳಸದೆ ಸಮತೋಲಿತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶ ಕಾಪಾಡಲು ಸಾವಯವ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "plant_name": "Peach",
+    "plant_name_kn": "ಪೀಚ್",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas arboricola pv. pruni). It produces angular purple-black leaf spots that drop out, creating a 'shot-hole' appearance.",
+      "symptoms": [
+        "Small angular, water-soaked lesions that turn purplish-brown or black",
+        "Center of spots falling out, giving the leaf blade a shot-hole appearance",
+        "Pitted, cracked, or gum-oozing lesions on developing fruit",
+        "Premature leaf drop leading to defoliation"
+      ],
+      "prevention": [
+        "Plant peach varieties possessing high resistance to bacterial spot",
+        "Avoid planting orchards in overly sandy soils prone to windblown sand abrasion",
+        "Plant windbreaks around orchards to reduce wind damage that allows bacterial entry"
+      ],
+      "management": [
+        "Prune during dry sunny weather to minimize bacterial infection through pruning cuts",
+        "Avoid overhead irrigation; use under-tree micro-sprinklers or drip lines",
+        "Consult local extension services for seasonal copper/oxytetracycline spray schedules"
+      ],
+      "care_tips": [
+        "Maintain balanced tree nutrition; avoid both excessive nitrogen and nitrogen stress",
+        "Ensure adequate soil organic matter to buffer against moisture fluctuations"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಪೀಚ್ ಹಣ್ಣಿನ ಗಿಡದ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಚುಕ್ಕೆಗಳು ಉಂಟಾಗಿ, ನಂತರ ಅವು ಉದುರಿ ಎಲೆಗೆ ತೂತುಗಳಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ನೇರಳೆ-ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು",
+        "ಚುಕ್ಕೆಗಳ ಮಧ್ಯಭಾಗ ಒಣಗಿ ಉದುರಿ ಎಲೆಯು ಬಂದೂಕಿನ ಗುಂಡು ತಗುಲಿದಂತೆ ತೂತಾಗುವುದು (ಶಾಟ್-ಹೋಲ್)",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಬಿರುಕುಗಳು ಮತ್ತು ಅಂಟು ಒಸರುವ ಹುಣ್ಣುಗಳು",
+        "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಅಕಾಲಿಕವಾಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ತೋಟದ ಸುತ್ತ ಗಾಳಿಯ ವೇಗ ತಡೆಯಲು ಗಾಳಿ ತಡೆ ಗಿಡಗಳನ್ನು (ವಿಂಡ್‌ಬ್ರೇಕ್ಸ್) ಬೆಳೆಸಿ",
+        "ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಮಣ್ಣಿನ ರಚನೆಯನ್ನು ಸುಧಾರಿಸಲು ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ"
+      ],
+      "management": [
+        "ಬಿಸಿಲು ಮತ್ತು ಒಣ ವಾತಾವರಣವಿರುವಾಗ ಮಾತ್ರ ರೆಂಬೆಗಳನ್ನು ಸವರಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಸ್ಥಳೀಯ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾರಜನಕ ಗೊಬ್ಬರವನ್ನು ಅತಿಯಾಗಿ ಬಳಸದೆ ಸಮತೋಲಿತ ಪೋಷಕಾಂಶ ನೀಡಿ",
+        "ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶ ಕಾಪಾಡಲು ಸಾವಯವ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Healthy Peach Plant": {
+    "plant_name": "Peach",
+    "plant_name_kn": "ಪೀಚ್",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The peach leaf appears healthy, elongated, with a lanceolate shape, rich green coloration, and no signs of bacterial shot-hole or fungal curl.",
+      "symptoms": [
+        "Lanceolate green leaves with finely serrate margins and good flexibility",
+        "Smooth, unblemished surface with no lesions or puckering"
+      ],
+      "prevention": [
+        "Prune annually in an open center (vase) shape to facilitate air and sun penetration",
+        "Maintain good orchard weed sanitation around trunk bases",
+        "Inspect foliage every two weeks during spring and early summer"
+      ],
+      "management": [
+        "No disease treatment needed",
+        "Sustain standard watering and orchard nutrition practices"
+      ],
+      "care_tips": [
+        "Thin fruit clusters early to avoid branch breakage and tree stress",
+        "Maintain uniform soil moisture during the final fruit swell period"
+      ]
+    },
+    "kn": {
+      "description": "ಪೀಚ್ ಎಲೆಯು ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಶಿಲೀಂಧ್ರ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಉದ್ದನೆಯ ಆಕರ್ಷಕ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಬೆಳವಣಿಗೆ",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ತೂತುಗಳು ಅಥವಾ ಸುರುಟಿಕೊಂಡ ಭಾಗಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಗಿಡದ ಒಳಭಾಗಕ್ಕೆ ಬಿಸಿಲು ಬೀಳುವಂತೆ ಬಟ್ಟಲಿನಾಕಾರದಲ್ಲಿ (ಓಪನ್ ಸೆಂಟರ್) ರೆಂಬೆ ಸವರಿ",
+        "ಬುಡದ ಸುತ್ತ ಕಳೆಗಳನ್ನು ತೆಗೆದು ಸ್ವಚ್ಛವಾಗಿಡಿ",
+        "ವಸಂತಕಾಲದಲ್ಲಿ ಗಿಡಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಸಾಮಾನ್ಯ ತೋಟಗಾರಿಕಾ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಕಾಯಿಗಳು ಅತಿಯಾಗಿ ಹಿಡಿದಾಗ ಸಣ್ಣ ಕಾಯಿಗಳನ್ನು ಸವರಿ ಮರದ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ಹಣ್ಣು ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ಬುಡಕ್ಕೆ ಸಮರ್ಪಕ ನೀರುಣಿಸಿ"
+      ]
+    }
+  },
+  "Peach___healthy": {
+    "plant_name": "Peach",
+    "plant_name_kn": "ಪೀಚ್",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The peach leaf appears healthy, elongated, with a lanceolate shape, rich green coloration, and no signs of bacterial shot-hole or fungal curl.",
+      "symptoms": [
+        "Lanceolate green leaves with finely serrate margins and good flexibility",
+        "Smooth, unblemished surface with no lesions or puckering"
+      ],
+      "prevention": [
+        "Prune annually in an open center (vase) shape to facilitate air and sun penetration",
+        "Maintain good orchard weed sanitation around trunk bases",
+        "Inspect foliage every two weeks during spring and early summer"
+      ],
+      "management": [
+        "No disease treatment needed",
+        "Sustain standard watering and orchard nutrition practices"
+      ],
+      "care_tips": [
+        "Thin fruit clusters early to avoid branch breakage and tree stress",
+        "Maintain uniform soil moisture during the final fruit swell period"
+      ]
+    },
+    "kn": {
+      "description": "ಪೀಚ್ ಎಲೆಯು ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಶಿಲೀಂಧ್ರ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಉದ್ದನೆಯ ಆಕರ್ಷಕ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಬೆಳವಣಿಗೆ",
+        "ಯಾವುದೇ ಚುಕ್ಕೆಗಳು, ತೂತುಗಳು ಅಥವಾ ಸುರುಟಿಕೊಂಡ ಭಾಗಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಗಿಡದ ಒಳಭಾಗಕ್ಕೆ ಬಿಸಿಲು ಬೀಳುವಂತೆ ಬಟ್ಟಲಿನಾಕಾರದಲ್ಲಿ (ಓಪನ್ ಸೆಂಟರ್) ರೆಂಬೆ ಸವರಿ",
+        "ಬುಡದ ಸುತ್ತ ಕಳೆಗಳನ್ನು ತೆಗೆದು ಸ್ವಚ್ಛವಾಗಿಡಿ",
+        "ವಸಂತಕಾಲದಲ್ಲಿ ಗಿಡಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಸಾಮಾನ್ಯ ತೋಟಗಾರಿಕಾ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಕಾಯಿಗಳು ಅತಿಯಾಗಿ ಹಿಡಿದಾಗ ಸಣ್ಣ ಕಾಯಿಗಳನ್ನು ಸವರಿ ಮರದ ಹೊರೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ಹಣ್ಣು ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ಬುಡಕ್ಕೆ ಸಮರ್ಪಕ ನೀರುಣಿಸಿ"
+      ]
+    }
+  },
+  "Bell Pepper with Bacterial Spot": {
+    "plant_name": "Bell Pepper",
+    "plant_name_kn": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas euvesicatoria), a common pathogen on peppers that causes circular to irregular water-soaked spots, defoliation, and fruit lesions.",
+      "symptoms": [
+        "Small, circular to irregular water-soaked spots on leaves that turn brown with yellow halos",
+        "Severe defoliation of lower and middle leaves during warm, rainy weather",
+        "Raised, scabby or wart-like spots developing on pepper fruit"
+      ],
+      "prevention": [
+        "Use certified disease-free, hot-water treated pepper seed or transplants",
+        "Rotate bell peppers with non-solanaceous crops (avoid tomatoes, potatoes, eggplants) for 2-3 years",
+        "Sanitize stakes, seed trays, and greenhouse tools before each growing season"
+      ],
+      "management": [
+        "Remove and destroy severely spotted individual plants if infection is caught very early",
+        "Never work or harvest within wet pepper plants; bacteria spread easily on hands and tools",
+        "Consult local extension or KVK for recommended preventive copper-bactericide regimens"
+      ],
+      "care_tips": [
+        "Use drip irrigation to keep pepper leaves completely dry",
+        "Apply clean straw or plastic mulch to prevent soil splashing onto foliage"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಕ್ಯಾಪ್ಸಿಕಂ ಅಥವಾ ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿಯ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚುಳ್ಳ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ಸಣ್ಣ ದುಂಡಗಿನ ಮಚ್ಚೆಗಳು",
+        "ಮಳೆಗಾಲದಲ್ಲಿ ಎಲೆಗಳು ಉದುರಿ ಗಿಡಗಳು ಬೋಳಾಗುವುದು",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಮೊಡವೆಯಂತಹ ಹುಣ್ಣುಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು"
+      ],
+      "prevention": [
+        "ಬಿಸಿ ನೀರಿನಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ರೋಗಮುಕ್ತ ಬೀಜಗಳನ್ನು ಅಥವಾ ಸಸಿಗಳನ್ನು ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಆಲೂಗಡ್ಡೆ ಹೊರತುಪಡಿಸಿ ಇತರ ಬೆಳೆಗಳೊಂದಿಗೆ ೨-೩ ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಕೃಷಿ ಪರಿಕರಗಳನ್ನು ಮತ್ತು ಸಸಿ ಟ್ರೇಗಳನ್ನು ಸೋಂಕುರಹಿತವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ, ರೋಗ ಕೈ ಮತ್ತು ಬಟ್ಟೆಗಳಿಂದ ಹರಡುತ್ತದೆ",
+        "ಹೆಚ್ಚು ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಎಲೆಗಳಿಗೆ ನೀರು ತಾಗದಂತೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿಯನ್ನು ಬಳಸಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗಾಣುಗಳು ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಪ್ಲಾಸ್ಟಿಕ್ ಅಥವಾ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "plant_name": "Bell Pepper",
+    "plant_name_kn": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas euvesicatoria), a common pathogen on peppers that causes circular to irregular water-soaked spots, defoliation, and fruit lesions.",
+      "symptoms": [
+        "Small, circular to irregular water-soaked spots on leaves that turn brown with yellow halos",
+        "Severe defoliation of lower and middle leaves during warm, rainy weather",
+        "Raised, scabby or wart-like spots developing on pepper fruit"
+      ],
+      "prevention": [
+        "Use certified disease-free, hot-water treated pepper seed or transplants",
+        "Rotate bell peppers with non-solanaceous crops (avoid tomatoes, potatoes, eggplants) for 2-3 years",
+        "Sanitize stakes, seed trays, and greenhouse tools before each growing season"
+      ],
+      "management": [
+        "Remove and destroy severely spotted individual plants if infection is caught very early",
+        "Never work or harvest within wet pepper plants; bacteria spread easily on hands and tools",
+        "Consult local extension or KVK for recommended preventive copper-bactericide regimens"
+      ],
+      "care_tips": [
+        "Use drip irrigation to keep pepper leaves completely dry",
+        "Apply clean straw or plastic mulch to prevent soil splashing onto foliage"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಕ್ಯಾಪ್ಸಿಕಂ ಅಥವಾ ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿಯ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಅಂಚುಳ್ಳ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣದ ಸಣ್ಣ ದುಂಡಗಿನ ಮಚ್ಚೆಗಳು",
+        "ಮಳೆಗಾಲದಲ್ಲಿ ಎಲೆಗಳು ಉದುರಿ ಗಿಡಗಳು ಬೋಳಾಗುವುದು",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಮೊಡವೆಯಂತಹ ಹುಣ್ಣುಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು"
+      ],
+      "prevention": [
+        "ಬಿಸಿ ನೀರಿನಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ರೋಗಮುಕ್ತ ಬೀಜಗಳನ್ನು ಅಥವಾ ಸಸಿಗಳನ್ನು ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಆಲೂಗಡ್ಡೆ ಹೊರತುಪಡಿಸಿ ಇತರ ಬೆಳೆಗಳೊಂದಿಗೆ ೨-೩ ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಕೃಷಿ ಪರಿಕರಗಳನ್ನು ಮತ್ತು ಸಸಿ ಟ್ರೇಗಳನ್ನು ಸೋಂಕುರಹಿತವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ, ರೋಗ ಕೈ ಮತ್ತು ಬಟ್ಟೆಗಳಿಂದ ಹರಡುತ್ತದೆ",
+        "ಹೆಚ್ಚು ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಸೂಕ್ತ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಎಲೆಗಳಿಗೆ ನೀರು ತಾಗದಂತೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿಯನ್ನು ಬಳಸಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗಾಣುಗಳು ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಪ್ಲಾಸ್ಟಿಕ್ ಅಥವಾ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Healthy Bell Pepper Plant": {
+    "plant_name": "Bell Pepper",
+    "plant_name_kn": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The bell pepper leaf exhibits healthy vigor, glossy surface texture, uniform green pigmentation, and no symptoms of bacterial or viral stress.",
+      "symptoms": [
+        "Uniform vibrant green leaves without spotting, curling, or mottling",
+        "Firm petioles and good upright growth architecture"
+      ],
+      "prevention": [
+        "Maintain weed-free beds around plants to reduce aphid and thrips pest reservoirs",
+        "Apply balanced organic fertilizer supporting steady fruit production",
+        "Scout leaf undersides weekly for early signs of mites or aphids"
+      ],
+      "management": [
+        "No curative intervention required",
+        "Maintain steady watering and stake plants as fruit load increases"
+      ],
+      "care_tips": [
+        "Maintain warm soil temperatures and water regularly during fruit set",
+        "Ensure calcium availability in soil to prevent blossom-end rot on fruits"
+      ]
+    },
+    "kn": {
+      "description": "ಕ್ಯಾಪ್ಸಿಕಂ ಎಲೆಯು ಉತ್ತಮ ಆರೋಗ್ಯದಲ್ಲಿದ್ದು, ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆಯಿಲ್ಲದೆ ಬೆಳೆದಿದೆ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಹಸಿರು ಎಲೆಗಳು, ಯಾವುದೇ ಸುರುಟುವಿಕೆ ಅಥವಾ ಚುಕ್ಕೆಗಳಿಲ್ಲ",
+        "ದೃಢವಾದ ಕಾಂಡ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ"
+      ],
+      "prevention": [
+        "ಹೇನು ಮತ್ತು ನುಸಿ ಕೀಟಗಳು ಹರಡದಂತೆ ಗಿಡದ ಸುತ್ತ ಕಳೆ ರಹಿತವಾಗಿಡಿ",
+        "ನಿಯಮಿತವಾಗಿ ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಔಷಧದ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಕಾಯಿಗಳು ಹೆಚ್ಚಾದಾಗ ಗಿಡ ಬಾಗದಂತೆ ಆಸರೆ ಕಡ್ಡಿಗಳನ್ನು ಕಟ್ಟಿ"
+      ],
+      "care_tips": [
+        "ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಸಮರ್ಪಕ ನೀರುಣಿಸಿ",
+        "ಕಾಯಿ ಕೊಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಲು ಮಣ್ಣಿನಲ್ಲಿ ಸುಣ್ಣ/ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "plant_name": "Bell Pepper",
+    "plant_name_kn": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The bell pepper leaf exhibits healthy vigor, glossy surface texture, uniform green pigmentation, and no symptoms of bacterial or viral stress.",
+      "symptoms": [
+        "Uniform vibrant green leaves without spotting, curling, or mottling",
+        "Firm petioles and good upright growth architecture"
+      ],
+      "prevention": [
+        "Maintain weed-free beds around plants to reduce aphid and thrips pest reservoirs",
+        "Apply balanced organic fertilizer supporting steady fruit production",
+        "Scout leaf undersides weekly for early signs of mites or aphids"
+      ],
+      "management": [
+        "No curative intervention required",
+        "Maintain steady watering and stake plants as fruit load increases"
+      ],
+      "care_tips": [
+        "Maintain warm soil temperatures and water regularly during fruit set",
+        "Ensure calcium availability in soil to prevent blossom-end rot on fruits"
+      ]
+    },
+    "kn": {
+      "description": "ಕ್ಯಾಪ್ಸಿಕಂ ಎಲೆಯು ಉತ್ತಮ ಆರೋಗ್ಯದಲ್ಲಿದ್ದು, ಯಾವುದೇ ರೋಗ ಅಥವಾ ಕೀಟಬಾಧೆಯಿಲ್ಲದೆ ಬೆಳೆದಿದೆ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಹಸಿರು ಎಲೆಗಳು, ಯಾವುದೇ ಸುರುಟುವಿಕೆ ಅಥವಾ ಚುಕ್ಕೆಗಳಿಲ್ಲ",
+        "ದೃಢವಾದ ಕಾಂಡ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ"
+      ],
+      "prevention": [
+        "ಹೇನು ಮತ್ತು ನುಸಿ ಕೀಟಗಳು ಹರಡದಂತೆ ಗಿಡದ ಸುತ್ತ ಕಳೆ ರಹಿತವಾಗಿಡಿ",
+        "ನಿಯಮಿತವಾಗಿ ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಕೀಟಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಔಷಧದ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಕಾಯಿಗಳು ಹೆಚ್ಚಾದಾಗ ಗಿಡ ಬಾಗದಂತೆ ಆಸರೆ ಕಡ್ಡಿಗಳನ್ನು ಕಟ್ಟಿ"
+      ],
+      "care_tips": [
+        "ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಸಮರ್ಪಕ ನೀರುಣಿಸಿ",
+        "ಕಾಯಿ ಕೊಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಲು ಮಣ್ಣಿನಲ್ಲಿ ಸುಣ್ಣ/ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Potato with Early Blight": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Early Blight",
+    "condition_name_kn": "ಆಲೂಗಡ್ಡೆ ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Early Blight (Alternaria solani), a widespread fungal disease creating concentric brown rings forming a 'target board' pattern on foliage.",
+      "symptoms": [
+        "Circular to irregular dark brown spots with characteristic concentric rings ('target' appearance)",
+        "Yellow chlorotic halos surrounding lesions on older lower leaves",
+        "Premature senescence and leaf drop progressing from bottom to top"
+      ],
+      "prevention": [
+        "Use certified disease-free seed tubers with high vigor",
+        "Rotate fields out of solanaceous crops (tomatoes, peppers, eggplants) for at least 2-3 years",
+        "Maintain optimal plant nutrition; plants stressed by low nitrogen or potassium are far more susceptible"
+      ],
+      "management": [
+        "Carefully remove severely blighted lower leaves to slow upward disease climb",
+        "Irrigate early in the morning so sun can dry the canopy before midday",
+        "Consult local agriculture extension or KVK for regional disease forecasting and control advice"
+      ],
+      "care_tips": [
+        "Hill soil properly around potato stems to protect developing tubers from fungal spores washing down",
+        "Avoid overhead sprinkler irrigation during late afternoon"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಆಲೂಗಡ್ಡೆಯ ಮುಂಗಾರು ಕರಕು ರೋಗದ (ಅರ್ಲಿ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಗುರಿ ಹಲಗೆಯಂತಹ (ಟಾರ್ಗೆಟ್ ಬೋರ್ಡ್) ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಒಂದರೊಳಗೊಂದು ಸುತ್ತಿಕೊಂಡ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳಲ್ಲಿ ಮಚ್ಚೆಗಳ ಸುತ್ತ ಹಳದಿ ವೃತ್ತ ಉಂಟಾಗುವುದು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುತ್ತಾ ರೋಗವು ಮೇಲ್ಭಾಗಕ್ಕೆ ಹರಡುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬೀಜದ ಆಲೂಗಡ್ಡೆಗಳನ್ನು ಮಾತ್ರ ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಬದನೆಕಾಯಿ ಹೊರತುಪಡಿಸಿ ಬೇರೆ ಬೆಳೆಗಳೊಂದಿಗೆ ೨-೩ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಪೋಷಕಾಂಶಗಳ ಸಮತೋಲನ ಕಾಪಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಬೆಳಗ್ಗೆ ಬೇಗ ನೀರುಣಿಸಿ, ಮಧ್ಯಾಹ್ನದೊಳಗೆ ಎಲೆಗಳು ಒಣಗುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗೆ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆಗಳಿಗೆ ಮಣ್ಣು ಮುಚ್ಚುವಂತೆ (ಮಣ್ಣು ಏರಿಸುವುದು) ಮಾಡಿ, ಶಿಲೀಂಧ್ರ ಗೆಡ್ಡೆಗೆ ತಾಗದಂತೆ ತಡೆಯಿರಿ",
+        "ಸಂಜೆ ಹೊತ್ತು ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚಿಮುಕಿಸಬೇಡಿ"
+      ]
+    }
+  },
+  "Potato___Early_blight": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Early Blight",
+    "condition_name_kn": "ಆಲೂಗಡ್ಡೆ ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Early Blight (Alternaria solani), a widespread fungal disease creating concentric brown rings forming a 'target board' pattern on foliage.",
+      "symptoms": [
+        "Circular to irregular dark brown spots with characteristic concentric rings ('target' appearance)",
+        "Yellow chlorotic halos surrounding lesions on older lower leaves",
+        "Premature senescence and leaf drop progressing from bottom to top"
+      ],
+      "prevention": [
+        "Use certified disease-free seed tubers with high vigor",
+        "Rotate fields out of solanaceous crops (tomatoes, peppers, eggplants) for at least 2-3 years",
+        "Maintain optimal plant nutrition; plants stressed by low nitrogen or potassium are far more susceptible"
+      ],
+      "management": [
+        "Carefully remove severely blighted lower leaves to slow upward disease climb",
+        "Irrigate early in the morning so sun can dry the canopy before midday",
+        "Consult local agriculture extension or KVK for regional disease forecasting and control advice"
+      ],
+      "care_tips": [
+        "Hill soil properly around potato stems to protect developing tubers from fungal spores washing down",
+        "Avoid overhead sprinkler irrigation during late afternoon"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಆಲೂಗಡ್ಡೆಯ ಮುಂಗಾರು ಕರಕು ರೋಗದ (ಅರ್ಲಿ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಗುರಿ ಹಲಗೆಯಂತಹ (ಟಾರ್ಗೆಟ್ ಬೋರ್ಡ್) ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಒಂದರೊಳಗೊಂದು ಸುತ್ತಿಕೊಂಡ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳಲ್ಲಿ ಮಚ್ಚೆಗಳ ಸುತ್ತ ಹಳದಿ ವೃತ್ತ ಉಂಟಾಗುವುದು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುತ್ತಾ ರೋಗವು ಮೇಲ್ಭಾಗಕ್ಕೆ ಹರಡುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬೀಜದ ಆಲೂಗಡ್ಡೆಗಳನ್ನು ಮಾತ್ರ ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಬದನೆಕಾಯಿ ಹೊರತುಪಡಿಸಿ ಬೇರೆ ಬೆಳೆಗಳೊಂದಿಗೆ ೨-೩ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಪೋಷಕಾಂಶಗಳ ಸಮತೋಲನ ಕಾಪಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಬೆಳಗ್ಗೆ ಬೇಗ ನೀರುಣಿಸಿ, ಮಧ್ಯಾಹ್ನದೊಳಗೆ ಎಲೆಗಳು ಒಣಗುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿರ್ವಹಣೆಗೆ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆಗಳಿಗೆ ಮಣ್ಣು ಮುಚ್ಚುವಂತೆ (ಮಣ್ಣು ಏರಿಸುವುದು) ಮಾಡಿ, ಶಿಲೀಂಧ್ರ ಗೆಡ್ಡೆಗೆ ತಾಗದಂತೆ ತಡೆಯಿರಿ",
+        "ಸಂಜೆ ಹೊತ್ತು ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚಿಮುಕಿಸಬೇಡಿ"
+      ]
+    }
+  },
+  "Potato with Late Blight": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Late Blight",
+    "condition_name_kn": "ಆಲೂಗಡ್ಡೆ ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Late Blight (Phytophthora infestans), a notorious, rapidly spreading oomycete water mold that can destroy potato foliage and tubers within days during cool, humid weather.",
+      "symptoms": [
+        "Large, irregular water-soaked dark greenish-brown to purplish-black lesions on leaf tips or margins",
+        "Delicate white fuzzy fungal-like growth on the undersides of lesions during humid or dewy conditions",
+        "Rapid collapse, rotting, and foul odor of foliage; brown dry rot inside harvested tubers"
+      ],
+      "prevention": [
+        "Plant only certified disease-free seed tubers; never plant cull or saved potatoes from blighted crops",
+        "Destroy all volunteer potato plants and cull piles in the vicinity before planting",
+        "Select resistant potato cultivars suited to your region"
+      ],
+      "management": [
+        "Immediately remove and deeply bury or bag infected plants to prevent airborne spore dissemination",
+        "Stop all overhead irrigation immediately; eliminate standing water",
+        "Contact local agricultural extension, district agriculture officer, or KVK immediately upon suspicion"
+      ],
+      "care_tips": [
+        "Hill potatoes well with at least 4-6 inches of soil to shield tubers from spore wash-down",
+        "Allow vines to die down completely for 2-3 weeks before harvesting tubers"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಆಲೂಗಡ್ಡೆಯ ಮಾರಕ ಹಿಂಗಾರು ಕರಕು ರೋಗದ (ಲೇಟ್ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ತಂಪಾದ ಮತ್ತು ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಈ ರೋಗವು ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇಡೀ ಬೆಳೆಯನ್ನು ನಾಶಪಡಿಸಬಲ್ಲದು.",
+      "symptoms": [
+        "ಎಲೆಯ ತುದಿ ಅಥವಾ ಅಂಚುಗಳಲ್ಲಿ ದೊಡ್ಡದಾದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಕಪ್ಪು-ಕಂದು ಕಲೆಗಳು",
+        "ಮುಂಜಾನೆಯ ತೇವಾಂಶದಲ್ಲಿ ಎಲೆಯ ಕೆಳಭಾಗದ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಹತ್ತಿಯಂತಹ ಬೂజు",
+        "ಎಲೆಗಳು ಮತ್ತು ಕಾಂಡಗಳು ಕೊಳೆತು ವಾಸನೆ ಬರುವುದು, ಗೆಡ್ಡೆಗಳು ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕೊಳೆಯುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗರಹಿತ ಬಿತ್ತನೆ ಆಲೂಗಡ್ಡೆಯನ್ನು ಮಾತ್ರ ನಾಟಿ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳು ಮತ್ತು ತಾನಾಗಿಯೇ ಬೆಳೆದ ಅನಗತ್ಯ ಆಲೂಗಡ್ಡೆ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ",
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ಕಂಡುಬಂದ ತಕ್ಷಣ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ಮೇಲಿನಿಂದ ನೀರು ಹಾಯಿಸುವುದನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸಿ",
+        "ತಕ್ಷಣವೇ ಸಮೀಪದ ಕೃಷಿ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಕ್ಕೆ (KVK) ಮಾಹಿತಿ ನೀಡಿ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆಗಳ ಮೇಲೆ ಶಿಲೀಂಧ್ರ ಬೀಳದಂತೆ ಬುಡಕ್ಕೆ ಕನಿಷ್ಠ ೪-೬ ಇಂಚು ದಪ್ಪವಾಗಿ ಮಣ್ಣು ಏರಿಸಿ",
+        "ಗೆಡ್ಡೆ ಅಗೆಯುವ ಮುನ್ನ ಗಿಡಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಣಗಲು ಬಿಡಿ"
+      ]
+    }
+  },
+  "Potato___Late_blight": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Late Blight",
+    "condition_name_kn": "ಆಲೂಗಡ್ಡೆ ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Late Blight (Phytophthora infestans), a notorious, rapidly spreading oomycete water mold that can destroy potato foliage and tubers within days during cool, humid weather.",
+      "symptoms": [
+        "Large, irregular water-soaked dark greenish-brown to purplish-black lesions on leaf tips or margins",
+        "Delicate white fuzzy fungal-like growth on the undersides of lesions during humid or dewy conditions",
+        "Rapid collapse, rotting, and foul odor of foliage; brown dry rot inside harvested tubers"
+      ],
+      "prevention": [
+        "Plant only certified disease-free seed tubers; never plant cull or saved potatoes from blighted crops",
+        "Destroy all volunteer potato plants and cull piles in the vicinity before planting",
+        "Select resistant potato cultivars suited to your region"
+      ],
+      "management": [
+        "Immediately remove and deeply bury or bag infected plants to prevent airborne spore dissemination",
+        "Stop all overhead irrigation immediately; eliminate standing water",
+        "Contact local agricultural extension, district agriculture officer, or KVK immediately upon suspicion"
+      ],
+      "care_tips": [
+        "Hill potatoes well with at least 4-6 inches of soil to shield tubers from spore wash-down",
+        "Allow vines to die down completely for 2-3 weeks before harvesting tubers"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಆಲೂಗಡ್ಡೆಯ ಮಾರಕ ಹಿಂಗಾರು ಕರಕು ರೋಗದ (ಲೇಟ್ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ತಂಪಾದ ಮತ್ತು ಆರ್ದ್ರ ವಾತಾವರಣದಲ್ಲಿ ಈ ರೋಗವು ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇಡೀ ಬೆಳೆಯನ್ನು ನಾಶಪಡಿಸಬಲ್ಲದು.",
+      "symptoms": [
+        "ಎಲೆಯ ತುದಿ ಅಥವಾ ಅಂಚುಗಳಲ್ಲಿ ದೊಡ್ಡದಾದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಕಪ್ಪು-ಕಂದು ಕಲೆಗಳು",
+        "ಮುಂಜಾನೆಯ ತೇವಾಂಶದಲ್ಲಿ ಎಲೆಯ ಕೆಳಭಾಗದ ಮಚ್ಚೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಹತ್ತಿಯಂತಹ ಬೂజు",
+        "ಎಲೆಗಳು ಮತ್ತು ಕಾಂಡಗಳು ಕೊಳೆತು ವಾಸನೆ ಬರುವುದು, ಗೆಡ್ಡೆಗಳು ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕೊಳೆಯುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗರಹಿತ ಬಿತ್ತನೆ ಆಲೂಗಡ್ಡೆಯನ್ನು ಮಾತ್ರ ನಾಟಿ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳು ಮತ್ತು ತಾನಾಗಿಯೇ ಬೆಳೆದ ಅನಗತ್ಯ ಆಲೂಗಡ್ಡೆ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ",
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ಕಂಡುಬಂದ ತಕ್ಷಣ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ಮೇಲಿನಿಂದ ನೀರು ಹಾಯಿಸುವುದನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸಿ",
+        "ತಕ್ಷಣವೇ ಸಮೀಪದ ಕೃಷಿ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಕ್ಕೆ (KVK) ಮಾಹಿತಿ ನೀಡಿ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆಗಳ ಮೇಲೆ ಶಿಲೀಂಧ್ರ ಬೀಳದಂತೆ ಬುಡಕ್ಕೆ ಕನಿಷ್ಠ ೪-೬ ಇಂಚು ದಪ್ಪವಾಗಿ ಮಣ್ಣು ಏರಿಸಿ",
+        "ಗೆಡ್ಡೆ ಅಗೆಯುವ ಮುನ್ನ ಗಿಡಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಣಗಲು ಬಿಡಿ"
+      ]
+    }
+  },
+  "Healthy Potato Plant": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The potato foliage shows excellent health, deep green pigmentation, lush compound leaf development, and no visual signs of early or late blight.",
+      "symptoms": [
+        "Full, healthy compound leaves with smooth margins and vibrant color",
+        "Absence of necrotic lesions, water-soaked margins, or white sporulation"
+      ],
+      "prevention": [
+        "Maintain uniform soil moisture, especially during tuber initiation and bulking",
+        "Hill potatoes 2-3 times during the vegetative season to keep tubers protected",
+        "Scout the field twice weekly during cool, moist weather spells"
+      ],
+      "management": [
+        "No disease treatment needed",
+        "Continue standard cultural crop maintenance"
+      ],
+      "care_tips": [
+        "Avoid water stress during tuber development to prevent tuber cracking or hollow heart",
+        "Ensure loose, well-aerated soil for optimal tuber expansion"
+      ]
+    },
+    "kn": {
+      "description": "ಆಲೂಗಡ್ಡೆ ಎಲೆಯು ಉತ್ತಮ ಹಸಿರಿನಿಂದ ಕೂಡಿದ್ದು ಸಂಪೂರ್ಣ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕರಕು ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧವಾಗಿ ಬೆಳೆದ ಸಂಯುಕ್ತ ಎಲೆಗಳು ಮತ್ತು ದೃಢವಾದ ಕಾಂಡ",
+        "ಯಾವುದೇ ಕಂದು ಮಚ್ಚೆಗಳು, ನೀರುಗುಳ್ಳೆಗಳು ಅಥವಾ ಬೂಜಿನ ರಚನೆಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಮಣ್ಣಿನಲ್ಲಿ ಸಮತೋಲಿತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ಬೆಳವಣಿಗೆಯ ಹಂತದಲ್ಲಿ ಗಿಡದ ಬುಡಕ್ಕೆ ೨-೩ ಬಾರಿ ಮಣ್ಣು ಏರಿಸಿ",
+        "ತಂಪಾದ ವಾತಾವರಣದಲ್ಲಿ ವಾರಕ್ಕೆ ಎರಡು ಬಾರಿ ಬೆಳೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಔಷಧದ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಸಾಮಾನ್ಯ ಕೃಷಿ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆ ಸೀಳುವುದನ್ನು ತಪ್ಪಿಸಲು ಹದವಾದ ನೀರಾವರಿ ನಿರ್ವಹಣೆ ಮಾಡಿ",
+        "ಗೆಡ್ಡೆಗಳು ಮುಕ್ತವಾಗಿ ಬೆಳೆಯಲು ಮಣ್ಣು ಸಡಿಲವಾಗಿರುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Potato___healthy": {
+    "plant_name": "Potato",
+    "plant_name_kn": "ಆಲೂಗಡ್ಡೆ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The potato foliage shows excellent health, deep green pigmentation, lush compound leaf development, and no visual signs of early or late blight.",
+      "symptoms": [
+        "Full, healthy compound leaves with smooth margins and vibrant color",
+        "Absence of necrotic lesions, water-soaked margins, or white sporulation"
+      ],
+      "prevention": [
+        "Maintain uniform soil moisture, especially during tuber initiation and bulking",
+        "Hill potatoes 2-3 times during the vegetative season to keep tubers protected",
+        "Scout the field twice weekly during cool, moist weather spells"
+      ],
+      "management": [
+        "No disease treatment needed",
+        "Continue standard cultural crop maintenance"
+      ],
+      "care_tips": [
+        "Avoid water stress during tuber development to prevent tuber cracking or hollow heart",
+        "Ensure loose, well-aerated soil for optimal tuber expansion"
+      ]
+    },
+    "kn": {
+      "description": "ಆಲೂಗಡ್ಡೆ ಎಲೆಯು ಉತ್ತಮ ಹಸಿರಿನಿಂದ ಕೂಡಿದ್ದು ಸಂಪೂರ್ಣ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕರಕು ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧವಾಗಿ ಬೆಳೆದ ಸಂಯುಕ್ತ ಎಲೆಗಳು ಮತ್ತು ದೃಢವಾದ ಕಾಂಡ",
+        "ಯಾವುದೇ ಕಂದು ಮಚ್ಚೆಗಳು, ನೀರುಗುಳ್ಳೆಗಳು ಅಥವಾ ಬೂಜಿನ ರಚನೆಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಮಣ್ಣಿನಲ್ಲಿ ಸಮತೋಲಿತ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಿ",
+        "ಬೆಳವಣಿಗೆಯ ಹಂತದಲ್ಲಿ ಗಿಡದ ಬುಡಕ್ಕೆ ೨-೩ ಬಾರಿ ಮಣ್ಣು ಏರಿಸಿ",
+        "ತಂಪಾದ ವಾತಾವರಣದಲ್ಲಿ ವಾರಕ್ಕೆ ಎರಡು ಬಾರಿ ಬೆಳೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಔಷಧದ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಸಾಮಾನ್ಯ ಕೃಷಿ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗೆಡ್ಡೆ ಸೀಳುವುದನ್ನು ತಪ್ಪಿಸಲು ಹದವಾದ ನೀರಾವರಿ ನಿರ್ವಹಣೆ ಮಾಡಿ",
+        "ಗೆಡ್ಡೆಗಳು ಮುಕ್ತವಾಗಿ ಬೆಳೆಯಲು ಮಣ್ಣು ಸಡಿಲವಾಗಿರುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Healthy Raspberry Plant": {
+    "plant_name": "Raspberry",
+    "plant_name_kn": "ರಾಸ್ಪ್ಬೆರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The raspberry leaf exhibits healthy characteristic pinnate structure, bright green coloration, white-felted undersides, and no fungal spots or cane blights.",
+      "symptoms": [
+        "Vibrant serrated leaves with typical light undersides and sturdy petioles",
+        "Clean stems and canes free from spur blight or anthracnose cankers"
+      ],
+      "prevention": [
+        "Trellis canes to keep foliage elevated and promote rapid airflow",
+        "Prune out floricanes (second-year fruited canes) immediately after harvest",
+        "Keep bed clear of fallen leaves and weeds"
+      ],
+      "management": [
+        "No treatment required; plant is in good condition",
+        "Maintain mulch layer to preserve shallow roots"
+      ],
+      "care_tips": [
+        "Provide 1-2 inches of water weekly during flowering and berry swell",
+        "Apply balanced organic compost in early spring before primocane emergence"
+      ]
+    },
+    "kn": {
+      "description": "ರಾಸ್ಪ್ಬೆರಿ ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರಾಗಿದ್ದು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಅಂಚಿನಲ್ಲಿ ಗರಗಸದಂತಹ ವಿನ್ಯಾಸವುಳ್ಳ ಸುಂದರ ಹಸಿರು ಎಲೆಗಳು",
+        "ಕಾಂಡಗಳ ಮೇಲೆ ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ಬಿರುಕುಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಬಳ್ಳಿಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಹಂದರ ಅಥವಾ ತಂತಿಯ ಆಸರೆ ನೀಡಿ",
+        "ಹಣ್ಣು ಕೊಯ್ದ ನಂತರ ಒಣಗಿದ ಹಳೆಯ ಕಾಂಡಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಗಿಡಗಳ ಬುಡದಲ್ಲಿ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬುಡಕ್ಕೆ ಸಾವಯವ ಹೊದಿಕೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಹೂವಾಡುವ ಮತ್ತು ಹಣ್ಣು ಬೆಳೆಯುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನೀರುಣಿಸಿ",
+        "ವಸಂತಕಾಲದಲ್ಲಿ ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Raspberry___healthy": {
+    "plant_name": "Raspberry",
+    "plant_name_kn": "ರಾಸ್ಪ್ಬೆರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The raspberry leaf exhibits healthy characteristic pinnate structure, bright green coloration, white-felted undersides, and no fungal spots or cane blights.",
+      "symptoms": [
+        "Vibrant serrated leaves with typical light undersides and sturdy petioles",
+        "Clean stems and canes free from spur blight or anthracnose cankers"
+      ],
+      "prevention": [
+        "Trellis canes to keep foliage elevated and promote rapid airflow",
+        "Prune out floricanes (second-year fruited canes) immediately after harvest",
+        "Keep bed clear of fallen leaves and weeds"
+      ],
+      "management": [
+        "No treatment required; plant is in good condition",
+        "Maintain mulch layer to preserve shallow roots"
+      ],
+      "care_tips": [
+        "Provide 1-2 inches of water weekly during flowering and berry swell",
+        "Apply balanced organic compost in early spring before primocane emergence"
+      ]
+    },
+    "kn": {
+      "description": "ರಾಸ್ಪ್ಬೆರಿ ಎಲೆಯು ಸಮೃದ್ಧ ಹಸಿರಾಗಿದ್ದು ಉತ್ತಮ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿದೆ. ಯಾವುದೇ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಅಂಚಿನಲ್ಲಿ ಗರಗಸದಂತಹ ವಿನ್ಯಾಸವುಳ್ಳ ಸುಂದರ ಹಸಿರು ಎಲೆಗಳು",
+        "ಕಾಂಡಗಳ ಮೇಲೆ ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ಬಿರುಕುಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಬಳ್ಳಿಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಹಂದರ ಅಥವಾ ತಂತಿಯ ಆಸರೆ ನೀಡಿ",
+        "ಹಣ್ಣು ಕೊಯ್ದ ನಂತರ ಒಣಗಿದ ಹಳೆಯ ಕಾಂಡಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಗಿಡಗಳ ಬುಡದಲ್ಲಿ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬುಡಕ್ಕೆ ಸಾವಯವ ಹೊದಿಕೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ಹೂವಾಡುವ ಮತ್ತು ಹಣ್ಣು ಬೆಳೆಯುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನೀರುಣಿಸಿ",
+        "ವಸಂತಕಾಲದಲ್ಲಿ ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Healthy Soybean Plant": {
+    "plant_name": "Soybean",
+    "plant_name_kn": "ಸೋಯಾಬೀನ್",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The soybean trifoliate leaf displays healthy deep green coloring, robust structural turgidity, and absence of bacterial pustules, frogeye leaf spots, or rust.",
+      "symptoms": [
+        "Well-developed trifoliate leaves with intact margins and uniform green color",
+        "No visual evidence of chlorosis, necrosis, or defoliation"
+      ],
+      "prevention": [
+        "Rotate crops with non-legumes (like corn or sorghum) to break soilborne pathogen cycles",
+        "Inoculate seeds with appropriate Bradyrhizobium bacteria for effective biological nitrogen fixation",
+        "Monitor canopy density and scout regularly through pod development stages"
+      ],
+      "management": [
+        "No disease control measures needed",
+        "Maintain standard weed control to prevent yield competition"
+      ],
+      "care_tips": [
+        "Ensure sufficient soil phosphorus and potassium based on regular soil test recommendations",
+        "Avoid mechanical cultivation during flowering to prevent pod abortion"
+      ]
+    },
+    "kn": {
+      "description": "ಸೋಯಾಬೀನ್ ಎಲೆಯು ಮೂರು ಎಲೆಗಳ ಗುಚ್ಛದೊಂದಿಗೆ ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧ ಹಸಿರು ಬಣ್ಣದ ಮೂರು ಎಲೆಗಳ ಸಂಯುಕ್ತ ರಚನೆ",
+        "ಯಾವುದೇ ಹಳದಿ ಕಲೆಗಳು, ತುಕ್ಕು ಅಥವಾ ಉದುರುವಿಕೆಯ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳದಂತಹ ಬೆಳೆಗಳೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಸಾರಜನಕ ಸ್ಥಿರೀಕರಣಕ್ಕಾಗಿ ಬೀಜೋಪಚಾರ ಮಾಡಿ ರೈಜೋಬಿಯಂ ಜೈವಿಕ ಗೊಬ್ಬರ ಬಳಸಿ",
+        "ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಬೆಳೆಯನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬೆಳೆಗೆ ಕಳೆ ಬಾಧೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ],
+      "care_tips": [
+        "ಮಣ್ಣಿನ ಪರೀಕ್ಷೆಗೆ ಅನುಗುಣವಾಗಿ ರಂಜಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ಹೂವಾಡುವ ಸಮಯದಲ್ಲಿ ಗಿಡಗಳಿಗೆ ತೊಂದರೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ]
+    }
+  },
+  "Soybean___healthy": {
+    "plant_name": "Soybean",
+    "plant_name_kn": "ಸೋಯಾಬೀನ್",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The soybean trifoliate leaf displays healthy deep green coloring, robust structural turgidity, and absence of bacterial pustules, frogeye leaf spots, or rust.",
+      "symptoms": [
+        "Well-developed trifoliate leaves with intact margins and uniform green color",
+        "No visual evidence of chlorosis, necrosis, or defoliation"
+      ],
+      "prevention": [
+        "Rotate crops with non-legumes (like corn or sorghum) to break soilborne pathogen cycles",
+        "Inoculate seeds with appropriate Bradyrhizobium bacteria for effective biological nitrogen fixation",
+        "Monitor canopy density and scout regularly through pod development stages"
+      ],
+      "management": [
+        "No disease control measures needed",
+        "Maintain standard weed control to prevent yield competition"
+      ],
+      "care_tips": [
+        "Ensure sufficient soil phosphorus and potassium based on regular soil test recommendations",
+        "Avoid mechanical cultivation during flowering to prevent pod abortion"
+      ]
+    },
+    "kn": {
+      "description": "ಸೋಯಾಬೀನ್ ಎಲೆಯು ಮೂರು ಎಲೆಗಳ ಗುಚ್ಛದೊಂದಿಗೆ ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧ ಹಸಿರು ಬಣ್ಣದ ಮೂರು ಎಲೆಗಳ ಸಂಯುಕ್ತ ರಚನೆ",
+        "ಯಾವುದೇ ಹಳದಿ ಕಲೆಗಳು, ತುಕ್ಕು ಅಥವಾ ಉದುರುವಿಕೆಯ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳದಂತಹ ಬೆಳೆಗಳೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಸಾರಜನಕ ಸ್ಥಿರೀಕರಣಕ್ಕಾಗಿ ಬೀಜೋಪಚಾರ ಮಾಡಿ ರೈಜೋಬಿಯಂ ಜೈವಿಕ ಗೊಬ್ಬರ ಬಳಸಿ",
+        "ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಬೆಳೆಯನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಬೆಳೆಗೆ ಕಳೆ ಬಾಧೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ],
+      "care_tips": [
+        "ಮಣ್ಣಿನ ಪರೀಕ್ಷೆಗೆ ಅನುಗುಣವಾಗಿ ರಂಜಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರ ನೀಡಿ",
+        "ಹೂವಾಡುವ ಸಮಯದಲ್ಲಿ ಗಿಡಗಳಿಗೆ ತೊಂದರೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ"
+      ]
+    }
+  },
+  "Squash with Powdery Mildew": {
+    "plant_name": "Squash",
+    "plant_name_kn": "ಕುಂಬಳ / ಸೋರೆ ಜಾತಿಯ ತರಕಾರಿ",
+    "condition_name": "Powdery Mildew",
+    "condition_name_kn": "ಬೂದಿ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Powdery Mildew (Podosphaera xanthii), a widespread fungal disease on cucurbits that coats leaves in powdery white talc-like patches, reducing vine vitality.",
+      "symptoms": [
+        "Circular white talc-like powdery spots on both upper and lower leaf surfaces and petioles",
+        "Spots expanding rapidly to cover entire leaf surfaces in dense white fungal growth",
+        "Heavily infected leaves turning yellow, then brown and dry like paper, exposing fruit to sunscald"
+      ],
+      "prevention": [
+        "Plant powdery mildew-resistant squash cultivars where available",
+        "Space squash hills generously (3-5 feet apart) to maximize sun exposure and wind penetration",
+        "Plant in full sun; powdery mildew flourishes in shaded, crowded microclimates"
+      ],
+      "management": [
+        "Prune out heavily coated older leaves near the base to open the canopy",
+        "Water strictly at the soil level using drip irrigation or soaker hoses",
+        "Consult local horticulture extension or KVK for organic biological sprays (such as neem or potassium bicarbonate)"
+      ],
+      "care_tips": [
+        "Avoid excessive nitrogen fertilization that fuels succulent, vulnerable leaf flushes",
+        "Mulch beds with straw to reduce humidity and keep fruit off bare soil"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಕುಂಬಳ ಅಥವಾ ಸೋರೆ ಜಾತಿಯ ಬೆಳೆಗಳ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿ ಸಿಂಪಡಿಸಿದಂತೆ ಕಂಡುಬರುವುದು ಇದರ ಮುಖ್ಯ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿಯಂತಹ ದುಂಡಗಿನ ಕಲೆಗಳು",
+        "ಕಲೆಗಳು ವೇಗವಾಗಿ ಹರಡಿ ಇಡೀ ಎಲೆಯನ್ನು ಬಿಳಿ ಬೂದಿಯಂತೆ ಆವರಿಸುವುದು",
+        "ಸೋಂಕಿತ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಕಾಗದದಂತೆ ಒಣಗಿ ಉದುರುವುದು, ಕಾಯಿಗಳು ಬಿಸಿಲಿಗೆ ಸುಡುವುದು"
+      ],
+      "prevention": [
+        "ಬೂದಿ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಬಳ್ಳಿಗಳ ನಡುವೆ ೩ ರಿಂದ ೫ ಅಡಿ ಅಂತರವಿಟ್ಟು ಗಾಳಿ ಮತ್ತು ಬಿಸಿಲು ಬೀಳುವಂತೆ ಮಾಡಿ",
+        "ಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಮಾತ್ರ ಬೆಳೆಸಿ"
+      ],
+      "management": [
+        "ಅತಿಯಾಗಿ ರೋಗ ಹರಡಿರುವ ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಜೈವಿಕ ನಿಯಂತ್ರಣದ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು (KVK) ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ನೀಡುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಕಾಯಿಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "plant_name": "Squash",
+    "plant_name_kn": "ಕುಂಬಳ / ಸೋರೆ ಜಾತಿಯ ತರಕಾರಿ",
+    "condition_name": "Powdery Mildew",
+    "condition_name_kn": "ಬೂದಿ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Powdery Mildew (Podosphaera xanthii), a widespread fungal disease on cucurbits that coats leaves in powdery white talc-like patches, reducing vine vitality.",
+      "symptoms": [
+        "Circular white talc-like powdery spots on both upper and lower leaf surfaces and petioles",
+        "Spots expanding rapidly to cover entire leaf surfaces in dense white fungal growth",
+        "Heavily infected leaves turning yellow, then brown and dry like paper, exposing fruit to sunscald"
+      ],
+      "prevention": [
+        "Plant powdery mildew-resistant squash cultivars where available",
+        "Space squash hills generously (3-5 feet apart) to maximize sun exposure and wind penetration",
+        "Plant in full sun; powdery mildew flourishes in shaded, crowded microclimates"
+      ],
+      "management": [
+        "Prune out heavily coated older leaves near the base to open the canopy",
+        "Water strictly at the soil level using drip irrigation or soaker hoses",
+        "Consult local horticulture extension or KVK for organic biological sprays (such as neem or potassium bicarbonate)"
+      ],
+      "care_tips": [
+        "Avoid excessive nitrogen fertilization that fuels succulent, vulnerable leaf flushes",
+        "Mulch beds with straw to reduce humidity and keep fruit off bare soil"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಕುಂಬಳ ಅಥವಾ ಸೋರೆ ಜಾತಿಯ ಬೆಳೆಗಳ ಬೂದಿ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿ ಸಿಂಪಡಿಸಿದಂತೆ ಕಂಡುಬರುವುದು ಇದರ ಮುಖ್ಯ ಲಕ್ಷಣ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬಣ್ಣದ ಪುಡಿಯಂತಹ ದುಂಡಗಿನ ಕಲೆಗಳು",
+        "ಕಲೆಗಳು ವೇಗವಾಗಿ ಹರಡಿ ಇಡೀ ಎಲೆಯನ್ನು ಬಿಳಿ ಬೂದಿಯಂತೆ ಆವರಿಸುವುದು",
+        "ಸೋಂಕಿತ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಕಾಗದದಂತೆ ಒಣಗಿ ಉದುರುವುದು, ಕಾಯಿಗಳು ಬಿಸಿಲಿಗೆ ಸುಡುವುದು"
+      ],
+      "prevention": [
+        "ಬೂದಿ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಬಳ್ಳಿಗಳ ನಡುವೆ ೩ ರಿಂದ ೫ ಅಡಿ ಅಂತರವಿಟ್ಟು ಗಾಳಿ ಮತ್ತು ಬಿಸಿಲು ಬೀಳುವಂತೆ ಮಾಡಿ",
+        "ಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಮಾತ್ರ ಬೆಳೆಸಿ"
+      ],
+      "management": [
+        "ಅತಿಯಾಗಿ ರೋಗ ಹರಡಿರುವ ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಜೈವಿಕ ನಿಯಂತ್ರಣದ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು (KVK) ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಅತಿಯಾದ ಸಾರಜನಕ ಗೊಬ್ಬರ ನೀಡುವುದನ್ನು ತಪ್ಪಿಸಿ",
+        "ಕಾಯಿಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Strawberry with Leaf Scorch": {
+    "plant_name": "Strawberry",
+    "plant_name_kn": "ಸ್ಟ್ರಾಬೆರಿ",
+    "condition_name": "Leaf Scorch",
+    "condition_name_kn": "ಸ್ಟ್ರಾಬೆರಿ ಎಲೆ ಸುಟ್ಟ ರೋಗ (ಲೀಫ್ ಸ್ಕಾರ್ಚ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Strawberry Leaf Scorch (Diplocarpon earlianum). It causes numerous small, irregular purple to dark brown blotches that can coalesce, making leaves appear scorched by fire.",
+      "symptoms": [
+        "Numerous small, purplish to dark brown angular blotches on upper leaf surfaces",
+        "Unlike leaf spot, scorch spots lack a distinct white or light center",
+        "Leaves turning brown, curling upwards at the margins, and taking on a burnt or scorched appearance"
+      ],
+      "prevention": [
+        "Plant certified disease-free strawberry crowns from reliable nurseries",
+        "Select scorch-resistant or tolerant strawberry varieties",
+        "Renovate June-bearing strawberry beds immediately after harvest by mowing old foliage above the crowns"
+      ],
+      "management": [
+        "Remove and dispose of spotted older leaves during routine bed maintenance",
+        "Irrigate using drip tape underneath plastic mulch; avoid overhead watering",
+        "Consult local berry extension specialists for approved biological prevention guidelines"
+      ],
+      "care_tips": [
+        "Ensure strawberry rows are well-spaced and kept narrow (12-18 inches) for rapid drying",
+        "Maintain weed-free beds to limit humidity around the low-lying canopy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸ್ಟ್ರಾಬೆರಿಯ ಎಲೆ ಸುಟ್ಟ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ನೇರಳೆ-ಕಂದು ಕಲೆಗಳು ಉಂಟಾಗಿ, ಎಲೆಯು ಬೆಂಕಿಯಲ್ಲಿ ಸುಟ್ಟಂತೆ ಕಾಣುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಅಸಂಖ್ಯಾತ ಸಣ್ಣ ನೇರಳೆ ಅಥವಾ ಕಡು ಕಂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು",
+        "ಚುಕ್ಕೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳ ಅಂಚುಗಳು ಮೇಲಕ್ಕೆ ಸುರುಟಿಕೊಂಡು ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+        "ಎಲೆಯು ಬೆಂಕಿಯಲ್ಲಿ ಸುಟ್ಟು ಕರಕಲಾದಂತೆ ಒಣಗುವುದು"
+      ],
+      "prevention": [
+        "ನಂಬಿಕಾರ್ಹ ನರ್ಸರಿಯಿಂದ ಪಡೆದ ರೋಗಮುಕ್ತ ಸ್ಟ್ರಾಬೆರಿ ಸಸಿಗಳನ್ನು ನೆಡಿ",
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಹಳೆಯ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಸವರಿ ಬೆಳೆಯ ಪುನಶ್ಚೇತನ ಮಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಕಿತ್ತು ತೋಟದಿಂದ ಹೊರಹಾಕಿ",
+        "ಪ್ಲಾಸ್ಟಿಕ್ ಮಲ್ಚಿಂಗ್ ಕೆಳಗೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾಲುಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರವಿರಲಿ, ಎಲೆಗಳು ಬೇಗ ಒಣಗುವಂತೆ ಗಾಳಿಯಾಡಲಿ",
+        "ಗಿಡಗಳ ಸುತ್ತ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ]
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "plant_name": "Strawberry",
+    "plant_name_kn": "ಸ್ಟ್ರಾಬೆರಿ",
+    "condition_name": "Leaf Scorch",
+    "condition_name_kn": "ಸ್ಟ್ರಾಬೆರಿ ಎಲೆ ಸುಟ್ಟ ರೋಗ (ಲೀಫ್ ಸ್ಕಾರ್ಚ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Strawberry Leaf Scorch (Diplocarpon earlianum). It causes numerous small, irregular purple to dark brown blotches that can coalesce, making leaves appear scorched by fire.",
+      "symptoms": [
+        "Numerous small, purplish to dark brown angular blotches on upper leaf surfaces",
+        "Unlike leaf spot, scorch spots lack a distinct white or light center",
+        "Leaves turning brown, curling upwards at the margins, and taking on a burnt or scorched appearance"
+      ],
+      "prevention": [
+        "Plant certified disease-free strawberry crowns from reliable nurseries",
+        "Select scorch-resistant or tolerant strawberry varieties",
+        "Renovate June-bearing strawberry beds immediately after harvest by mowing old foliage above the crowns"
+      ],
+      "management": [
+        "Remove and dispose of spotted older leaves during routine bed maintenance",
+        "Irrigate using drip tape underneath plastic mulch; avoid overhead watering",
+        "Consult local berry extension specialists for approved biological prevention guidelines"
+      ],
+      "care_tips": [
+        "Ensure strawberry rows are well-spaced and kept narrow (12-18 inches) for rapid drying",
+        "Maintain weed-free beds to limit humidity around the low-lying canopy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಸ್ಟ್ರಾಬೆರಿಯ ಎಲೆ ಸುಟ್ಟ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ನೇರಳೆ-ಕಂದು ಕಲೆಗಳು ಉಂಟಾಗಿ, ಎಲೆಯು ಬೆಂಕಿಯಲ್ಲಿ ಸುಟ್ಟಂತೆ ಕಾಣುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಅಸಂಖ್ಯಾತ ಸಣ್ಣ ನೇರಳೆ ಅಥವಾ ಕಡು ಕಂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು",
+        "ಚುಕ್ಕೆಗಳು ಒಂದಾಗಿ ಎಲೆಗಳ ಅಂಚುಗಳು ಮೇಲಕ್ಕೆ ಸುರುಟಿಕೊಂಡು ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು",
+        "ಎಲೆಯು ಬೆಂಕಿಯಲ್ಲಿ ಸುಟ್ಟು ಕರಕಲಾದಂತೆ ಒಣಗುವುದು"
+      ],
+      "prevention": [
+        "ನಂಬಿಕಾರ್ಹ ನರ್ಸರಿಯಿಂದ ಪಡೆದ ರೋಗಮುಕ್ತ ಸ್ಟ್ರಾಬೆರಿ ಸಸಿಗಳನ್ನು ನೆಡಿ",
+        "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಹಳೆಯ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಸವರಿ ಬೆಳೆಯ ಪುನಶ್ಚೇತನ ಮಾಡಿ"
+      ],
+      "management": [
+        "ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಕಿತ್ತು ತೋಟದಿಂದ ಹೊರಹಾಕಿ",
+        "ಪ್ಲಾಸ್ಟಿಕ್ ಮಲ್ಚಿಂಗ್ ಕೆಳಗೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ತೋಟಗಾರಿಕಾ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಸಾಲುಗಳ ನಡುವೆ ಸೂಕ್ತ ಅಂತರವಿರಲಿ, ಎಲೆಗಳು ಬೇಗ ಒಣಗುವಂತೆ ಗಾಳಿಯಾಡಲಿ",
+        "ಗಿಡಗಳ ಸುತ್ತ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ]
+    }
+  },
+  "Healthy Strawberry Plant": {
+    "plant_name": "Strawberry",
+    "plant_name_kn": "ಸ್ಟ್ರಾಬೆರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The strawberry trifoliate leaf is in excellent condition, showing deep emerald color, well-defined serrations, and no evidence of fungal spotting or scorch.",
+      "symptoms": [
+        "Deep green glossy leaflets with healthy toothed margins and upright stems",
+        "Clean leaf crowns free of rot, lesions, or webbing"
+      ],
+      "prevention": [
+        "Maintain clean straw or plastic mulch to keep foliage and berries off bare soil",
+        "Drip irrigate directly to the root zone to keep leaves dry",
+        "Scout crowns and leaf undersides weekly for two-spotted spider mites"
+      ],
+      "management": [
+        "No disease control measures required",
+        "Remove excess runner plants to maintain crown vigor in mother plants"
+      ],
+      "care_tips": [
+        "Provide steady moisture during flowering and fruit ripening",
+        "Feed with balanced organic berry fertilizer in split applications"
+      ]
+    },
+    "kn": {
+      "description": "ಸ್ಟ್ರಾಬೆರಿ ಎಲೆಯು ಉತ್ತಮ ಹಸಿರಿನಿಂದ ಕೂಡಿದ್ದು ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಕಡು ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ದೃಢವಾದ ತೊಟ್ಟುಗಳು",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು ಅಥವಾ ಕೀಟಬಾಧೆಯಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಹಣ್ಣು ಮತ್ತು ಎಲೆಗಳು ಮಣ್ಣಿಗೆ ತಾಗದಂತೆ ಒಣಹುಲ್ಲು ಅಥವಾ ಮಲ್ಚಿಂಗ್ ಶೀಟ್ ಬಳಸಿ",
+        "ಬೇರಿಗೆ ಮಾತ್ರ ಹನಿ ನೀರುಣಿಸಿ ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ನುಸಿ ಕೀಟಗಳಿಗಾಗಿ ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಗಿಡದ ಶಕ್ತಿ ಉಳಿಸಲು ಹೆಚ್ಚುವರಿ ಕವಲುಗಳನ್ನು (ರನ್ನರ್ಸ್) ತೆಗೆದುಹಾಕಿ"
+      ],
+      "care_tips": [
+        "ಹೂವು ಮತ್ತು ಕಾಯಿ ಬಲಿಯುವ ಸಮಯದಲ್ಲಿ ಹದವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಸ್ಟ್ರಾಬೆರಿಗೆ ಸೂಕ್ತವಾದ ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Strawberry___healthy": {
+    "plant_name": "Strawberry",
+    "plant_name_kn": "ಸ್ಟ್ರಾಬೆರಿ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The strawberry trifoliate leaf is in excellent condition, showing deep emerald color, well-defined serrations, and no evidence of fungal spotting or scorch.",
+      "symptoms": [
+        "Deep green glossy leaflets with healthy toothed margins and upright stems",
+        "Clean leaf crowns free of rot, lesions, or webbing"
+      ],
+      "prevention": [
+        "Maintain clean straw or plastic mulch to keep foliage and berries off bare soil",
+        "Drip irrigate directly to the root zone to keep leaves dry",
+        "Scout crowns and leaf undersides weekly for two-spotted spider mites"
+      ],
+      "management": [
+        "No disease control measures required",
+        "Remove excess runner plants to maintain crown vigor in mother plants"
+      ],
+      "care_tips": [
+        "Provide steady moisture during flowering and fruit ripening",
+        "Feed with balanced organic berry fertilizer in split applications"
+      ]
+    },
+    "kn": {
+      "description": "ಸ್ಟ್ರಾಬೆರಿ ಎಲೆಯು ಉತ್ತಮ ಹಸಿರಿನಿಂದ ಕೂಡಿದ್ದು ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕಲೆಗಳು ಅಥವಾ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ.",
+      "symptoms": [
+        "ಹೊಳಪಿನ ಕಡು ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ದೃಢವಾದ ತೊಟ್ಟುಗಳು",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಸುಟ್ಟ ಗುರುತುಗಳು ಅಥವಾ ಕೀಟಬಾಧೆಯಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಹಣ್ಣು ಮತ್ತು ಎಲೆಗಳು ಮಣ್ಣಿಗೆ ತಾಗದಂತೆ ಒಣಹುಲ್ಲು ಅಥವಾ ಮಲ್ಚಿಂಗ್ ಶೀಟ್ ಬಳಸಿ",
+        "ಬೇರಿಗೆ ಮಾತ್ರ ಹನಿ ನೀರುಣಿಸಿ ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ನುಸಿ ಕೀಟಗಳಿಗಾಗಿ ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ಗಿಡದ ಶಕ್ತಿ ಉಳಿಸಲು ಹೆಚ್ಚುವರಿ ಕವಲುಗಳನ್ನು (ರನ್ನರ್ಸ್) ತೆಗೆದುಹಾಕಿ"
+      ],
+      "care_tips": [
+        "ಹೂವು ಮತ್ತು ಕಾಯಿ ಬಲಿಯುವ ಸಮಯದಲ್ಲಿ ಹದವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಸ್ಟ್ರಾಬೆರಿಗೆ ಸೂಕ್ತವಾದ ಸಮತೋಲಿತ ಸಾವಯವ ಗೊಬ್ಬರ ನೀಡಿ"
+      ]
+    }
+  },
+  "Tomato with Bacterial Spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas spp.). It creates small, dark, water-soaked spots on foliage and raised scabby spots on green tomato fruits, causing severe defoliation during humid rainy periods.",
+      "symptoms": [
+        "Small (less than 3 mm), dark brown to black circular lesions often surrounded by a yellow halo",
+        "Leaf spots appearing greasy or water-soaked initially on leaf undersides",
+        "Severe leaf yellowing and leaf drop leaving fruit exposed to sunscald",
+        "Raised, scabby, black blister-like spots on green tomatoes"
+      ],
+      "prevention": [
+        "Use certified disease-free, tested seed and disease-free nursery transplants",
+        "Rotate away from solanaceous crops (tomatoes, peppers, potatoes) for at least 2-3 seasons",
+        "Avoid working in or harvesting the field when foliage is damp with rain or dew"
+      ],
+      "management": [
+        "Remove and bag severely infected plants immediately if infection is localized",
+        "Water exclusively at the base using drip irrigation; never use overhead sprinklers",
+        "Consult local agricultural extension or KVK for recommended preventive copper-mancozeb tank mixes"
+      ],
+      "care_tips": [
+        "Stake and prune indeterminate tomatoes to keep foliage at least 12 inches off the ground",
+        "Apply clean mulch around the base of plants to prevent rain splash from soil"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಗಿಡದ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಕಪ್ಪು-ಕಂದು ಬಣ್ಣದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು (ಸುತ್ತಲೂ ಹಳದಿ ವೃತ್ತ)",
+        "ಎಲೆಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಆರಂಭದಲ್ಲಿ ಜಿಡ್ಡಿನಂತಹ ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು",
+        "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಿ ಗಿಡ ಬೋಳಾಗುವುದು, ಕಾಯಿಗಳು ಬಿಸಿಲಿಗೆ ಹಾಳಾಗುವುದು",
+        "ಹಸಿರು ಕಾಯಿಗಳ ಮೇಲೆ ಕಪ್ಪು ಬಣ್ಣದ ಒರಟಾದ ಮೊಡವೆಯಂತಹ ಕಲೆಗಳು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬೀಜ ಮತ್ತು ಸಸಿಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಮೆಣಸಿನಕಾಯಿ, ಆಲೂಗಡ್ಡೆ ಬೆಳೆಗಳಿಲ್ಲದೆ ೨-೩ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ತೇವಾಂಶವಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಸಮೀಪದ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಎಲೆಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಎತ್ತರದಲ್ಲಿರಿಸಿ",
+        "ಮಣ್ಣಿನಿಂದ ನೀರು ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಬುಡಕ್ಕೆ ಪ್ಲಾಸ್ಟಿಕ್ ಅಥವಾ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Bacterial Spot",
+    "condition_name_kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Bacterial Spot (Xanthomonas spp.). It creates small, dark, water-soaked spots on foliage and raised scabby spots on green tomato fruits, causing severe defoliation during humid rainy periods.",
+      "symptoms": [
+        "Small (less than 3 mm), dark brown to black circular lesions often surrounded by a yellow halo",
+        "Leaf spots appearing greasy or water-soaked initially on leaf undersides",
+        "Severe leaf yellowing and leaf drop leaving fruit exposed to sunscald",
+        "Raised, scabby, black blister-like spots on green tomatoes"
+      ],
+      "prevention": [
+        "Use certified disease-free, tested seed and disease-free nursery transplants",
+        "Rotate away from solanaceous crops (tomatoes, peppers, potatoes) for at least 2-3 seasons",
+        "Avoid working in or harvesting the field when foliage is damp with rain or dew"
+      ],
+      "management": [
+        "Remove and bag severely infected plants immediately if infection is localized",
+        "Water exclusively at the base using drip irrigation; never use overhead sprinklers",
+        "Consult local agricultural extension or KVK for recommended preventive copper-mancozeb tank mixes"
+      ],
+      "care_tips": [
+        "Stake and prune indeterminate tomatoes to keep foliage at least 12 inches off the ground",
+        "Apply clean mulch around the base of plants to prevent rain splash from soil"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಗಿಡದ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ಹುಣ್ಣುಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಕಪ್ಪು-ಕಂದು ಬಣ್ಣದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಚುಕ್ಕೆಗಳು (ಸುತ್ತಲೂ ಹಳದಿ ವೃತ್ತ)",
+        "ಎಲೆಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಆರಂಭದಲ್ಲಿ ಜಿಡ್ಡಿನಂತಹ ಮಚ್ಚೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುವುದು",
+        "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಿ ಗಿಡ ಬೋಳಾಗುವುದು, ಕಾಯಿಗಳು ಬಿಸಿಲಿಗೆ ಹಾಳಾಗುವುದು",
+        "ಹಸಿರು ಕಾಯಿಗಳ ಮೇಲೆ ಕಪ್ಪು ಬಣ್ಣದ ಒರಟಾದ ಮೊಡವೆಯಂತಹ ಕಲೆಗಳು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬೀಜ ಮತ್ತು ಸಸಿಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ",
+        "ಟೊಮೆಟೊ, ಮೆಣಸಿನಕಾಯಿ, ಆಲೂಗಡ್ಡೆ ಬೆಳೆಗಳಿಲ್ಲದೆ ೨-೩ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ತೇವಾಂಶವಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ"
+      ],
+      "management": [
+        "ರೋಗ ತೀವ್ರವಾಗಿರುವ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಚೆಲ್ಲಬೇಡಿ",
+        "ಹೆಚ್ಚಿನ ರೋಗ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಸಮೀಪದ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಎಲೆಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಎತ್ತರದಲ್ಲಿರಿಸಿ",
+        "ಮಣ್ಣಿನಿಂದ ನೀರು ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಬುಡಕ್ಕೆ ಪ್ಲಾಸ್ಟಿಕ್ ಅಥವಾ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ"
+      ]
+    }
+  },
+  "Tomato with Early Blight": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Early Blight",
+    "condition_name_kn": "ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Early Blight (Alternaria linariae/solani). It causes dark brown circular lesions with concentric ridges forming a 'target board' pattern, typically starting on older foliage near the ground.",
+      "symptoms": [
+        "Dark brown to black circular spots with distinct concentric rings (target board pattern)",
+        "Yellow chlorotic halo surrounding expanding lesions on lower leaves",
+        "Lower foliage yellowing, drying up, and dropping off, exposing fruit to sunscald",
+        "Dark, sunken, leathery cankers forming at the stem-end of fruit"
+      ],
+      "prevention": [
+        "Rotate tomatoes with non-solanaceous crops for a minimum of 2-3 years",
+        "Select tomato varieties possessing tolerance or resistance to early blight",
+        "Prune off the lowest 12-18 inches of leaves once plants reach 3-4 feet in height"
+      ],
+      "management": [
+        "Promptly remove and discard infected lower leaves as soon as first spots appear",
+        "Avoid overhead irrigation; water only the root zone in early morning",
+        "Consult local horticulture extension specialists or KVK for protective fungicide schedules"
+      ],
+      "care_tips": [
+        "Stake, cage, or trellis tomatoes to maximize airflow throughout the canopy",
+        "Apply an organic mulch layer (straw or wood shavings) to prevent soil splashing"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಮುಂಗಾರು ಕರಕು ರೋಗದ (ಅರ್ಲಿ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು (ಗುರಿ ಹಲಗೆಯ ವಿನ್ಯಾಸ) ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಒಂದರೊಳಗೊಂದು ಸುತ್ತಿಕೊಂಡ ವೃತ್ತಾಕಾರದ ಕಂದು-ಕಪ್ಪು ಮಚ್ಚೆಗಳು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಮಚ್ಚೆಗಳ ಸುತ್ತ ಹಳದಿ ವೃತ್ತ ಉಂಟಾಗುವುದು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಒಣಗಿ ಉದುರಿ ಗಿಡ ಬೋಳಾಗುವುದು",
+        "ಕಾಯಿಗಳ ತೊಟ್ಟಿನ ಭಾಗದಲ್ಲಿ ಕಪ್ಪು ಕುಗ್ಗಿದ ಚರ್ಮದಂತಹ ಕಲೆಗಳು"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ನಂತರ ದ್ವಿದಳ ಧಾನ್ಯ ಅಥವಾ ಜೋಳದ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಕರಕು ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಗಿಡ ೩-೪ ಅಡಿ ಬೆಳೆದ ನಂತರ ಕೆಳಗಿನ ೧ ಅಡಿ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ"
+      ],
+      "management": [
+        "ರೋಗ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಕೆಳಗಿನ ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಬುಡಕ್ಕೆ ಮಾತ್ರ ಹನಿ ನೀರುಣಿಸಿ, ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ಸೂಕ್ತ ಔಷಧೋಪಚಾರದ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ KVK ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ನೀಡಿ ಗಾಳಿಯಾಡುವಂತೆ ಕಟ್ಟಿ",
+        "ಮಣ್ಣಿನಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಹಾಕಿ"
+      ]
+    }
+  },
+  "Tomato___Early_blight": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Early Blight",
+    "condition_name_kn": "ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Early Blight (Alternaria linariae/solani). It causes dark brown circular lesions with concentric ridges forming a 'target board' pattern, typically starting on older foliage near the ground.",
+      "symptoms": [
+        "Dark brown to black circular spots with distinct concentric rings (target board pattern)",
+        "Yellow chlorotic halo surrounding expanding lesions on lower leaves",
+        "Lower foliage yellowing, drying up, and dropping off, exposing fruit to sunscald",
+        "Dark, sunken, leathery cankers forming at the stem-end of fruit"
+      ],
+      "prevention": [
+        "Rotate tomatoes with non-solanaceous crops for a minimum of 2-3 years",
+        "Select tomato varieties possessing tolerance or resistance to early blight",
+        "Prune off the lowest 12-18 inches of leaves once plants reach 3-4 feet in height"
+      ],
+      "management": [
+        "Promptly remove and discard infected lower leaves as soon as first spots appear",
+        "Avoid overhead irrigation; water only the root zone in early morning",
+        "Consult local horticulture extension specialists or KVK for protective fungicide schedules"
+      ],
+      "care_tips": [
+        "Stake, cage, or trellis tomatoes to maximize airflow throughout the canopy",
+        "Apply an organic mulch layer (straw or wood shavings) to prevent soil splashing"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಮುಂಗಾರು ಕರಕು ರೋಗದ (ಅರ್ಲಿ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ವೃತ್ತಾಕಾರದ ಕಂದು ಮಚ್ಚೆಗಳು (ಗುರಿ ಹಲಗೆಯ ವಿನ್ಯಾಸ) ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಒಂದರೊಳಗೊಂದು ಸುತ್ತಿಕೊಂಡ ವೃತ್ತಾಕಾರದ ಕಂದು-ಕಪ್ಪು ಮಚ್ಚೆಗಳು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಮಚ್ಚೆಗಳ ಸುತ್ತ ಹಳದಿ ವೃತ್ತ ಉಂಟಾಗುವುದು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಒಣಗಿ ಉದುರಿ ಗಿಡ ಬೋಳಾಗುವುದು",
+        "ಕಾಯಿಗಳ ತೊಟ್ಟಿನ ಭಾಗದಲ್ಲಿ ಕಪ್ಪು ಕುಗ್ಗಿದ ಚರ್ಮದಂತಹ ಕಲೆಗಳು"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ನಂತರ ದ್ವಿದಳ ಧಾನ್ಯ ಅಥವಾ ಜೋಳದ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಕರಕು ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಗಿಡ ೩-೪ ಅಡಿ ಬೆಳೆದ ನಂತರ ಕೆಳಗಿನ ೧ ಅಡಿ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ"
+      ],
+      "management": [
+        "ರೋಗ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಕೆಳಗಿನ ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ",
+        "ಬುಡಕ್ಕೆ ಮಾತ್ರ ಹನಿ ನೀರುಣಿಸಿ, ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ಸೂಕ್ತ ಔಷಧೋಪಚಾರದ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ KVK ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ನೀಡಿ ಗಾಳಿಯಾಡುವಂತೆ ಕಟ್ಟಿ",
+        "ಮಣ್ಣಿನಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಹಾಕಿ"
+      ]
+    }
+  },
+  "Tomato with Late Blight": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Late Blight",
+    "condition_name_kn": "ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Late Blight (Phytophthora infestans), a destructive, highly contagious oomycete that causes large greasy water-soaked lesions, white mildew fuzz, and rapid plant collapse in cool wet conditions.",
+      "symptoms": [
+        "Large, irregular water-soaked pale to dark greenish-black lesions on leaves and stems",
+        "White, frosty fungal-like sporulation visible on the undersides of lesions in high humidity",
+        "Stems developing dark brown to black greasy cankers, leading to whole vine collapse",
+        "Fruit developing firm, dark brown, bumpy, greasy patches that rot rapidly"
+      ],
+      "prevention": [
+        "Plant certified disease-free transplants; destroy volunteer tomato and potato plants",
+        "Select late blight-resistant cultivars (carrying Ph-2 and Ph-3 genes)",
+        "Avoid planting tomatoes close to potato fields"
+      ],
+      "management": [
+        "Immediately pull and destroy entire infected plants if late blight is confirmed",
+        "Never compost late-blight infected plant debris; seal in bags or deeply bury far from fields",
+        "Contact local agricultural extension, district horticulture office, or KVK immediately"
+      ],
+      "care_tips": [
+        "Plant in full sun with generous spacing (24-36 inches) to speed morning foliage drying",
+        "Water only at soil level and avoid irrigating on cloudy, high-humidity days"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಹಿಂಗಾರು ಕರಕು ರೋಗದ (ಲೇಟ್ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ತಂಪು ಮತ್ತು ಮಳೆಯ ವಾತಾವರಣದಲ್ಲಿ ಈ ರೋಗವು ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇಡೀ ಬೆಳೆಯನ್ನು ನಾಶಮಾಡಬಲ್ಲ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ರೋಗವಾಗಿದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳು ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ದೊಡ್ಡದಾದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಕಪ್ಪು-ಕಂದು ಜಿಡ್ಡಿನ ಕಲೆಗಳು",
+        "ಮುಂಜಾನೆಯ ತೇವಾಂಶದಲ್ಲಿ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬಣ್ಣದ ಹತ್ತಿಯಂತಹ ಬೂಜು ಕಾಣಿಸುವುದು",
+        "ಕಾಂಡಗಳು ಕಪ್ಪಾಗಿ ಕೊಳೆತು ಇಡೀ ಗಿಡವೇ ಒಣಗಿ ನೆಲಕ್ಕುರುಳುವುದು",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಕಂದು ಕಲೆಗಳು ಉಂಟಾಗಿ ಕಾಯಿ ಕೊಳೆಯುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗರಹಿತ ಸಸಿಗಳನ್ನು ಬಳಸಿ, ತಾನಾಗಿಯೇ ಹುಟ್ಟಿದ ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಟೊಮೆಟೊ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ",
+        "ಲೇಟ್ ಬ್ಲೈಟ್ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಸಿ",
+        "ಆಲೂಗಡ್ಡೆ ತೋಟದ ಪಕ್ಕದಲ್ಲಿ ಟೊಮೆಟೊ ಬೆಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಬೇರುಸಹಿತ ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ ಅಥವಾ ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಯಾವುದೇ ಕಾರಣಕ್ಕೂ ಗೊಬ್ಬರದ ಗುಂಡಿಗೆ ಹಾಕಬೇಡಿ",
+        "ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ಕೃಷಿ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಕ್ಕೆ (KVK) ಮಾಹಿತಿ ನೀಡಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳ ನಡುವೆ ೨ ರಿಂದ ೩ ಅಡಿ ಅಂತರವಿಟ್ಟು ಸಾಕಷ್ಟು ಬಿಸಿಲು ಬೀಳುವಂತೆ ಮಾಡಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ಕೇವಲ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ"
+      ]
+    }
+  },
+  "Tomato___Late_blight": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Late Blight",
+    "condition_name_kn": "ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Late Blight (Phytophthora infestans), a destructive, highly contagious oomycete that causes large greasy water-soaked lesions, white mildew fuzz, and rapid plant collapse in cool wet conditions.",
+      "symptoms": [
+        "Large, irregular water-soaked pale to dark greenish-black lesions on leaves and stems",
+        "White, frosty fungal-like sporulation visible on the undersides of lesions in high humidity",
+        "Stems developing dark brown to black greasy cankers, leading to whole vine collapse",
+        "Fruit developing firm, dark brown, bumpy, greasy patches that rot rapidly"
+      ],
+      "prevention": [
+        "Plant certified disease-free transplants; destroy volunteer tomato and potato plants",
+        "Select late blight-resistant cultivars (carrying Ph-2 and Ph-3 genes)",
+        "Avoid planting tomatoes close to potato fields"
+      ],
+      "management": [
+        "Immediately pull and destroy entire infected plants if late blight is confirmed",
+        "Never compost late-blight infected plant debris; seal in bags or deeply bury far from fields",
+        "Contact local agricultural extension, district horticulture office, or KVK immediately"
+      ],
+      "care_tips": [
+        "Plant in full sun with generous spacing (24-36 inches) to speed morning foliage drying",
+        "Water only at soil level and avoid irrigating on cloudy, high-humidity days"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಹಿಂಗಾರು ಕರಕು ರೋಗದ (ಲೇಟ್ ಬ್ಲೈಟ್) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ತಂಪು ಮತ್ತು ಮಳೆಯ ವಾತಾವರಣದಲ್ಲಿ ಈ ರೋಗವು ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇಡೀ ಬೆಳೆಯನ್ನು ನಾಶಮಾಡಬಲ್ಲ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ರೋಗವಾಗಿದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳು ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ದೊಡ್ಡದಾದ ನೀರುಗುಳ್ಳೆಯಂತಹ ಕಪ್ಪು-ಕಂದು ಜಿಡ್ಡಿನ ಕಲೆಗಳು",
+        "ಮುಂಜಾನೆಯ ತೇವಾಂಶದಲ್ಲಿ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಬಣ್ಣದ ಹತ್ತಿಯಂತಹ ಬೂಜು ಕಾಣಿಸುವುದು",
+        "ಕಾಂಡಗಳು ಕಪ್ಪಾಗಿ ಕೊಳೆತು ಇಡೀ ಗಿಡವೇ ಒಣಗಿ ನೆಲಕ್ಕುರುಳುವುದು",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಒರಟಾದ ಕಂದು ಕಲೆಗಳು ಉಂಟಾಗಿ ಕಾಯಿ ಕೊಳೆಯುವುದು"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗರಹಿತ ಸಸಿಗಳನ್ನು ಬಳಸಿ, ತಾನಾಗಿಯೇ ಹುಟ್ಟಿದ ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಟೊಮೆಟೊ ಗಿಡಗಳನ್ನು ನಾಶಪಡಿಸಿ",
+        "ಲೇಟ್ ಬ್ಲೈಟ್ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಸಿ",
+        "ಆಲೂಗಡ್ಡೆ ತೋಟದ ಪಕ್ಕದಲ್ಲಿ ಟೊಮೆಟೊ ಬೆಳೆಯುವುದನ್ನು ತಪ್ಪಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಬೇರುಸಹಿತ ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ ಅಥವಾ ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಯಾವುದೇ ಕಾರಣಕ್ಕೂ ಗೊಬ್ಬರದ ಗುಂಡಿಗೆ ಹಾಕಬೇಡಿ",
+        "ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ಕೃಷಿ ಇಲಾಖೆ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಕ್ಕೆ (KVK) ಮಾಹಿತಿ ನೀಡಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳ ನಡುವೆ ೨ ರಿಂದ ೩ ಅಡಿ ಅಂತರವಿಟ್ಟು ಸಾಕಷ್ಟು ಬಿಸಿಲು ಬೀಳುವಂತೆ ಮಾಡಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ಕೇವಲ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ"
+      ]
+    }
+  },
+  "Tomato with Leaf Mold": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Leaf Mold",
+    "condition_name_kn": "ಎಲೆ ಬೂಜು ರೋಗ (ಲೀಫ್ ಮೋಲ್ಡ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Leaf Mold (Passalora fulva / Cladosporium fulvum), a fungal infection common in high-humidity greenhouses and polyhouses, characterized by pale yellow upper leaf spots and velvety olive-brown mold beneath.",
+      "symptoms": [
+        "Pale green to yellow spots with indefinite margins on upper leaf surfaces",
+        "Dense, velvety olive-green to brown mold growth on corresponding leaf undersides",
+        "Infected leaves curling, withering, and dying, often remaining attached to the vine"
+      ],
+      "prevention": [
+        "Reduce humidity inside greenhouses or polyhouses below 85% with continuous ventilation",
+        "Plant tomato cultivars bred with high genetic resistance (Cf genes) to leaf mold",
+        "Space plants widely to allow warm air to circulate freely through the interior canopy"
+      ],
+      "management": [
+        "Prune out infected lower leaves and increase greenhouse exhaust fan venting",
+        "Water strictly by drip irrigation to prevent standing surface puddles",
+        "Consult agricultural extension advisors for approved biological fungicidal applications"
+      ],
+      "care_tips": [
+        "Increase greenhouse night heating slightly if needed to prevent dew formation on leaves",
+        "Keep greenhouse structure clean and wash walls between crop cycles"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಎಲೆ ಬೂಜು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ವಿಶೇಷವಾಗಿ ಹಸಿರುಮನೆ ಅಥವಾ ಪಾಲಿಹೌಸ್‌ಗಳಲ್ಲಿ ಅಧಿಕ ತೇವಾಂಶವಿದ್ದಾಗ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಕಂದು ಬಣ್ಣದ ಬೂಜು ಬೆಳೆಯುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಮಸುಕಾದ ಹಳದಿ ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ದಟ್ಟವಾದ ಆಲಿವ್-ಹಸಿರು ಅಥವಾ ಕಂದು ಬಣ್ಣದ ವೆಲ್ವೆಟ್‌ನಂತಹ ಬೂಜು",
+        "ಎಲೆಗಳು ಒಣಗಿ ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಗಿಡದಲ್ಲೇ ಜೋತುಬೀಳುವುದು"
+      ],
+      "prevention": [
+        "ಪಾಲಿಹೌಸ್ ಅಥವಾ ಹಸಿರುಮನೆಯಲ್ಲಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ ತೇವಾಂಶವನ್ನು ಶೇ. ೮೫ ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಿಸಿ",
+        "ಎಲೆ ಬೂಜು ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಗಿಡಗಳ ನಡುವೆ ಸಾಕಷ್ಟು ಅಂತರವಿಟ್ಟು ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿಯಾಡಲು ಬಿಡಿ"
+      ],
+      "management": [
+        "ಸೋಂಕಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆದು ಪಾಲಿಹೌಸ್‌ನಿಂದ ಹೊರಹಾಕಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಮಾತ್ರ ನೀರುಣಿಸಿ, ನೆಲದ ಮೇಲೆ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ರಾತ್ರಿ ವೇಳೆ ಎಲೆಗಳ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳದಂತೆ ಪಾಲಿಹೌಸ್ ತಾಪಮಾನ ನಿರ್ವಹಿಸಿ",
+        "ಬೆಳೆ ಕಟಾವಿನ ನಂತರ ಪಾಲಿಹೌಸ್ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ ಸೋಂಕುರಹಿತವಾಗಿಡಿ"
+      ]
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Leaf Mold",
+    "condition_name_kn": "ಎಲೆ ಬೂಜು ರೋಗ (ಲೀಫ್ ಮೋಲ್ಡ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Leaf Mold (Passalora fulva / Cladosporium fulvum), a fungal infection common in high-humidity greenhouses and polyhouses, characterized by pale yellow upper leaf spots and velvety olive-brown mold beneath.",
+      "symptoms": [
+        "Pale green to yellow spots with indefinite margins on upper leaf surfaces",
+        "Dense, velvety olive-green to brown mold growth on corresponding leaf undersides",
+        "Infected leaves curling, withering, and dying, often remaining attached to the vine"
+      ],
+      "prevention": [
+        "Reduce humidity inside greenhouses or polyhouses below 85% with continuous ventilation",
+        "Plant tomato cultivars bred with high genetic resistance (Cf genes) to leaf mold",
+        "Space plants widely to allow warm air to circulate freely through the interior canopy"
+      ],
+      "management": [
+        "Prune out infected lower leaves and increase greenhouse exhaust fan venting",
+        "Water strictly by drip irrigation to prevent standing surface puddles",
+        "Consult agricultural extension advisors for approved biological fungicidal applications"
+      ],
+      "care_tips": [
+        "Increase greenhouse night heating slightly if needed to prevent dew formation on leaves",
+        "Keep greenhouse structure clean and wash walls between crop cycles"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಎಲೆ ಬೂಜು ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ವಿಶೇಷವಾಗಿ ಹಸಿರುಮನೆ ಅಥವಾ ಪಾಲಿಹೌಸ್‌ಗಳಲ್ಲಿ ಅಧಿಕ ತೇವಾಂಶವಿದ್ದಾಗ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಆಲಿವ್-ಕಂದು ಬಣ್ಣದ ಬೂಜು ಬೆಳೆಯುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಮಸುಕಾದ ಹಳದಿ ಬಣ್ಣದ ಮಚ್ಚೆಗಳು",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ದಟ್ಟವಾದ ಆಲಿವ್-ಹಸಿರು ಅಥವಾ ಕಂದು ಬಣ್ಣದ ವೆಲ್ವೆಟ್‌ನಂತಹ ಬೂಜು",
+        "ಎಲೆಗಳು ಒಣಗಿ ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಗಿಡದಲ್ಲೇ ಜೋತುಬೀಳುವುದು"
+      ],
+      "prevention": [
+        "ಪಾಲಿಹೌಸ್ ಅಥವಾ ಹಸಿರುಮನೆಯಲ್ಲಿ ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ ತೇವಾಂಶವನ್ನು ಶೇ. ೮೫ ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಿಸಿ",
+        "ಎಲೆ ಬೂಜು ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+        "ಗಿಡಗಳ ನಡುವೆ ಸಾಕಷ್ಟು ಅಂತರವಿಟ್ಟು ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿಯಾಡಲು ಬಿಡಿ"
+      ],
+      "management": [
+        "ಸೋಂಕಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆದು ಪಾಲಿಹೌಸ್‌ನಿಂದ ಹೊರಹಾಕಿ",
+        "ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಮಾತ್ರ ನೀರುಣಿಸಿ, ನೆಲದ ಮೇಲೆ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ರಾತ್ರಿ ವೇಳೆ ಎಲೆಗಳ ಮೇಲೆ ಇಬ್ಬನಿ ಬೀಳದಂತೆ ಪಾಲಿಹೌಸ್ ತಾಪಮಾನ ನಿರ್ವಹಿಸಿ",
+        "ಬೆಳೆ ಕಟಾವಿನ ನಂತರ ಪಾಲಿಹೌಸ್ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ ಸೋಂಕುರಹಿತವಾಗಿಡಿ"
+      ]
+    }
+  },
+  "Tomato with Septoria Leaf Spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Septoria Leaf Spot",
+    "condition_name_kn": "ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Septoria Leaf Spot (Septoria lycopersici). It produces numerous small circular spots with grayish-white centers and dark margins, dotted with tiny black fruiting bodies.",
+      "symptoms": [
+        "Numerous small circular spots (1-3 mm) with dark brown margins and sunken grayish-white centers",
+        "Tiny pepper-like black specks (pycnidia) clearly visible inside the center of mature spots",
+        "Progressive yellowing and premature leaf drop moving from lowest leaves upwards"
+      ],
+      "prevention": [
+        "Rotate crops away from solanaceous plants for a minimum of 2 seasons",
+        "Clean up and burn or deeply bury all tomato plant residue in autumn",
+        "Eradicate nearby horsenettle and nightshade weeds which act as alternate hosts"
+      ],
+      "management": [
+        "Prune off heavily spotted lower leaves as soon as first spots appear near ground level",
+        "Water with drip irrigation only; avoid wetting foliage with overhead hose sprays",
+        "Seek guidance from agricultural extension or KVK for recommended preventive protective sprays"
+      ],
+      "care_tips": [
+        "Stake plants and mulch soil thoroughly to create a physical barrier against soil-splashed spores",
+        "Ensure generous in-row plant spacing (24 inches) to promote rapid leaf drying"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಬೂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು ಉಂಟಾಗಿ, ಮಧ್ಯದಲ್ಲಿ ಸಣ್ಣ ಕಪ್ಪು ಕಣಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿರುವ ಸಣ್ಣ ದುಂಡಗಿನ ಬೂದು-ಬಿಳಿ ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು (೧-೩ ಮಿ.ಮೀ)",
+        "ಚುಕ್ಕೆಗಳ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಮೆಣಸಿನ ಕಾಳಿನ ಪುಡಿಯಂತಹ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಅಕಾಲಿಕವಾಗಿ ಉದುರುತ್ತಾ ಹೋಗುವುದು"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ನಂತರ ಇತರ ಬೆಳೆಗಳೊಂದಿಗೆ ಕನಿಷ್ಠ ೨ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತಲಿನ ಕಳೆಗಿಡಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ"
+      ],
+      "management": [
+        "ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಚುಕ್ಕೆಗಳು ಕಂಡ ತಕ್ಷಣ ಆ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ಸೂಕ್ತ ಶಿಲೀಂಧ್ರನಾಶಕದ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಮತ್ತು ಮಣ್ಣಿನಿಂದ ರೋಗ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ಎಲೆಗಳು ಬೇಗ ಒಣಗುವಂತೆ ಗಿಡಗಳ ನಡುವೆ ಕನಿಷ್ಠ ೨ ಅಡಿ ಅಂತರವಿರಲಿ"
+      ]
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Septoria Leaf Spot",
+    "condition_name_kn": "ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Septoria Leaf Spot (Septoria lycopersici). It produces numerous small circular spots with grayish-white centers and dark margins, dotted with tiny black fruiting bodies.",
+      "symptoms": [
+        "Numerous small circular spots (1-3 mm) with dark brown margins and sunken grayish-white centers",
+        "Tiny pepper-like black specks (pycnidia) clearly visible inside the center of mature spots",
+        "Progressive yellowing and premature leaf drop moving from lowest leaves upwards"
+      ],
+      "prevention": [
+        "Rotate crops away from solanaceous plants for a minimum of 2 seasons",
+        "Clean up and burn or deeply bury all tomato plant residue in autumn",
+        "Eradicate nearby horsenettle and nightshade weeds which act as alternate hosts"
+      ],
+      "management": [
+        "Prune off heavily spotted lower leaves as soon as first spots appear near ground level",
+        "Water with drip irrigation only; avoid wetting foliage with overhead hose sprays",
+        "Seek guidance from agricultural extension or KVK for recommended preventive protective sprays"
+      ],
+      "care_tips": [
+        "Stake plants and mulch soil thoroughly to create a physical barrier against soil-splashed spores",
+        "Ensure generous in-row plant spacing (24 inches) to promote rapid leaf drying"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಬೂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು ಉಂಟಾಗಿ, ಮಧ್ಯದಲ್ಲಿ ಸಣ್ಣ ಕಪ್ಪು ಕಣಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿರುವ ಸಣ್ಣ ದುಂಡಗಿನ ಬೂದು-ಬಿಳಿ ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು (೧-೩ ಮಿ.ಮೀ)",
+        "ಚುಕ್ಕೆಗಳ ಮಧ್ಯಭಾಗದಲ್ಲಿ ಮೆಣಸಿನ ಕಾಳಿನ ಪುಡಿಯಂತಹ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು",
+        "ಕೆಳಗಿನ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಅಕಾಲಿಕವಾಗಿ ಉದುರುತ್ತಾ ಹೋಗುವುದು"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ನಂತರ ಇತರ ಬೆಳೆಗಳೊಂದಿಗೆ ಕನಿಷ್ಠ ೨ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ಆಳವಾಗಿ ಹೂತುಹಾಕಿ",
+        "ತೋಟದ ಸುತ್ತಮುತ್ತಲಿನ ಕಳೆಗಿಡಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ"
+      ],
+      "management": [
+        "ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಚುಕ್ಕೆಗಳು ಕಂಡ ತಕ್ಷಣ ಆ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ತೆಗೆಯಿರಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ",
+        "ಸೂಕ್ತ ಶಿಲೀಂಧ್ರನಾಶಕದ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಮತ್ತು ಮಣ್ಣಿನಿಂದ ರೋಗ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ಎಲೆಗಳು ಬೇಗ ಒಣಗುವಂತೆ ಗಿಡಗಳ ನಡುವೆ ಕನಿಷ್ಠ ೨ ಅಡಿ ಅಂತರವಿರಲಿ"
+      ]
+    }
+  },
+  "Tomato with Spider Mites or Two-spotted Spider Mite": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Spider Mites",
+    "condition_name_kn": "ಕೆಂಪು ನುಸಿ ಕೀಟ ಬಾಧೆ (ಸ್ಪೈಡರ್ ಮೈಟ್ಸ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate an infestation of Two-Spotted Spider Mites (Tetranychus urticae). These microscopic arachnids suck sap from leaf cells, producing yellow stippling, bronzing, and delicate silk webbing.",
+      "symptoms": [
+        "Fine yellow or white stippling (speckling) across the upper leaf surface",
+        "Fine silky webbing on leaf undersides, growing tips, and leaf axils",
+        "Leaves turning bronze, yellow, drying out, and dropping under severe pressure",
+        "Tiny moving dots visible on leaf undersides under a 10x hand lens"
+      ],
+      "prevention": [
+        "Avoid dry, dusty field conditions; hose down farm paths to reduce dust which favors mites",
+        "Conserve natural predators like predatory mites (Phytoseiidae) and lady beetles by avoiding broad-spectrum sprays",
+        "Maintain adequate irrigation; water-stressed plants are significantly more vulnerable"
+      ],
+      "management": [
+        "Knock down localized mite colonies with strong water sprays directed at leaf undersides in the morning",
+        "Apply organic insecticidal soap or horticultural mineral oil, coating leaf undersides thoroughly",
+        "Consult local extension or KVK for predatory mite release strategies in greenhouses"
+      ],
+      "care_tips": [
+        "Mulch beds to reduce heat and dust around lower foliage",
+        "Inspect the undersides of young leaves weekly with a magnifying glass"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಗಿಡಕ್ಕೆ ಕೆಂಪು ನುಸಿ ಕೀಟಗಳು (ಸ್ಪೈಡರ್ ಮೈಟ್ಸ್) ತಗುಲಿರುವ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಈ ಸೂಕ್ಷ್ಮ ಕೀಟಗಳು ಎಲೆಯ ರಸವನ್ನು ಹೀರಿ ಎಲೆಗಳನ್ನು ಹಳದಿಯಾಗಿಸುತ್ತವೆ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಜೇಡರ ಬಲೆಗಳನ್ನು ನಿರ್ಮಿಸುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಹಳದಿ ಅಥವಾ ಬಿಳಿ ಚುಕ್ಕೆಗಳ ವಿನ್ಯಾಸ (ಸ್ಟಿಪ್ಲಿಂಗ್)",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಮತ್ತು ಚಿಗುರುಗಳಲ್ಲಿ ಸೂಕ್ಷ್ಮವಾದ ರೇಷ್ಮೆಯಂತಹ ಜೇಡರ ಬಲೆಗಳು",
+        "ಎಲೆಗಳು ತಾಮ್ರ ಅಥವಾ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಒಣಗುವುದು",
+        "ಭೂತಗನ್ನಡಿಯಿಂದ ನೋಡಿದಾಗ ಎಲೆಯ ಕೆಳಗೆ ಚಲಿಸುವ ಸಣ್ಣ ಕೆಂಪು/ಹಳದಿ ಕೀಟಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ಧೂಳು ಮತ್ತು ಒಣ ಹವೆ ನುಸಿ ಕೀಟಗಳಿಗೆ ಅನುಕೂಲಕರವಾದ್ದರಿಂದ ತೋಟದಲ್ಲಿ ಧೂಳು ಏಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಮಿತ್ರ ಕೀಟಗಳನ್ನು (ಜೀರುಂಡೆಗಳು) ರಕ್ಷಿಸಲು ಅತಿಯಾದ ಕೀಟನಾಶಕ ಸಿಂಪಡಿಸಬೇಡಿ",
+        "ಗಿಡಗಳಿಗೆ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ಹದವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿ"
+      ],
+      "management": [
+        "ಬೆಳಗ್ಗೆ ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ರಭಸವಾಗಿ ನೀರು ಸಿಂಪಡಿಸಿ ನುಸಿಗಳನ್ನು ತೊಳೆಯಿರಿ",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಸಾಬೂನಿನ ದ್ರಾವಣವನ್ನು ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ಚೆನ್ನಾಗಿ ಸಿಂಪಡಿಸಿ",
+        "ಹೆಚ್ಚಿನ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ಬುಡಕ್ಕೆ ಹೊದಿಕೆ ಹಾಕಿ ಧೂಳು ಮತ್ತು ಶಾಖವನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಭೂತಗನ್ನಡಿಯಿಂದ ಪರೀಕ್ಷಿಸಿ"
+      ]
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Spider Mites",
+    "condition_name_kn": "ಕೆಂಪು ನುಸಿ ಕೀಟ ಬಾಧೆ (ಸ್ಪೈಡರ್ ಮೈಟ್ಸ್)",
+    "is_healthy": false,
+    "en": {
+      "description": "Signs may indicate an infestation of Two-Spotted Spider Mites (Tetranychus urticae). These microscopic arachnids suck sap from leaf cells, producing yellow stippling, bronzing, and delicate silk webbing.",
+      "symptoms": [
+        "Fine yellow or white stippling (speckling) across the upper leaf surface",
+        "Fine silky webbing on leaf undersides, growing tips, and leaf axils",
+        "Leaves turning bronze, yellow, drying out, and dropping under severe pressure",
+        "Tiny moving dots visible on leaf undersides under a 10x hand lens"
+      ],
+      "prevention": [
+        "Avoid dry, dusty field conditions; hose down farm paths to reduce dust which favors mites",
+        "Conserve natural predators like predatory mites (Phytoseiidae) and lady beetles by avoiding broad-spectrum sprays",
+        "Maintain adequate irrigation; water-stressed plants are significantly more vulnerable"
+      ],
+      "management": [
+        "Knock down localized mite colonies with strong water sprays directed at leaf undersides in the morning",
+        "Apply organic insecticidal soap or horticultural mineral oil, coating leaf undersides thoroughly",
+        "Consult local extension or KVK for predatory mite release strategies in greenhouses"
+      ],
+      "care_tips": [
+        "Mulch beds to reduce heat and dust around lower foliage",
+        "Inspect the undersides of young leaves weekly with a magnifying glass"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಗಿಡಕ್ಕೆ ಕೆಂಪು ನುಸಿ ಕೀಟಗಳು (ಸ್ಪೈಡರ್ ಮೈಟ್ಸ್) ತಗುಲಿರುವ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಈ ಸೂಕ್ಷ್ಮ ಕೀಟಗಳು ಎಲೆಯ ರಸವನ್ನು ಹೀರಿ ಎಲೆಗಳನ್ನು ಹಳದಿಯಾಗಿಸುತ್ತವೆ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಜೇಡರ ಬಲೆಗಳನ್ನು ನಿರ್ಮಿಸುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಹಳದಿ ಅಥವಾ ಬಿಳಿ ಚುಕ್ಕೆಗಳ ವಿನ್ಯಾಸ (ಸ್ಟಿಪ್ಲಿಂಗ್)",
+        "ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಮತ್ತು ಚಿಗುರುಗಳಲ್ಲಿ ಸೂಕ್ಷ್ಮವಾದ ರೇಷ್ಮೆಯಂತಹ ಜೇಡರ ಬಲೆಗಳು",
+        "ಎಲೆಗಳು ತಾಮ್ರ ಅಥವಾ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಒಣಗುವುದು",
+        "ಭೂತಗನ್ನಡಿಯಿಂದ ನೋಡಿದಾಗ ಎಲೆಯ ಕೆಳಗೆ ಚಲಿಸುವ ಸಣ್ಣ ಕೆಂಪು/ಹಳದಿ ಕೀಟಗಳು ಕಾಣಿಸುವುದು"
+      ],
+      "prevention": [
+        "ಧೂಳು ಮತ್ತು ಒಣ ಹವೆ ನುಸಿ ಕೀಟಗಳಿಗೆ ಅನುಕೂಲಕರವಾದ್ದರಿಂದ ತೋಟದಲ್ಲಿ ಧೂಳು ಏಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ",
+        "ಮಿತ್ರ ಕೀಟಗಳನ್ನು (ಜೀರುಂಡೆಗಳು) ರಕ್ಷಿಸಲು ಅತಿಯಾದ ಕೀಟನಾಶಕ ಸಿಂಪಡಿಸಬೇಡಿ",
+        "ಗಿಡಗಳಿಗೆ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ಹದವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿ"
+      ],
+      "management": [
+        "ಬೆಳಗ್ಗೆ ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ರಭಸವಾಗಿ ನೀರು ಸಿಂಪಡಿಸಿ ನುಸಿಗಳನ್ನು ತೊಳೆಯಿರಿ",
+        "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಸಾಬೂನಿನ ದ್ರಾವಣವನ್ನು ಎಲೆಯ ಕೆಳಭಾಗಕ್ಕೆ ಚೆನ್ನಾಗಿ ಸಿಂಪಡಿಸಿ",
+        "ಹೆಚ್ಚಿನ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡದ ಬುಡಕ್ಕೆ ಹೊದಿಕೆ ಹಾಕಿ ಧೂಳು ಮತ್ತು ಶಾಖವನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+        "ವಾರಕ್ಕೊಮ್ಮೆ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು ಭೂತಗನ್ನಡಿಯಿಂದ ಪರೀಕ್ಷಿಸಿ"
+      ]
+    }
+  },
+  "Tomato with Target Spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Target Spot",
+    "condition_name_kn": "ಟಾರ್ಗೆಟ್ ಸ್ಪಾಟ್ ಶಿಲೀಂಧ್ರ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Target Spot (Corynespora cassiicola). It produces pinpoint brown spots that expand into circular lesions with light brown centers and faint concentric rings on foliage and fruit.",
+      "symptoms": [
+        "Small brown circular spots with pale brown to tan centers and dark margins",
+        "Faint concentric rings forming within mature spots, resembling a target pattern",
+        "Lesions on green and ripe fruit appearing sunken with dark concentric circles",
+        "Extensive defoliation within dense canopy centers"
+      ],
+      "prevention": [
+        "Avoid planting near old tomato, pepper, or cucumber crops that may harbor spores",
+        "Improve canopy airflow with diligent suckering and wide in-row spacing",
+        "Rake, destroy, or bury post-harvest tomato vines promptly"
+      ],
+      "management": [
+        "Prune out infected lower and inner leaves to promote internal light penetration",
+        "Water strictly using drip irrigation to keep upper canopy dry",
+        "Seek advice from local agriculture extension or KVK for regional disease management options"
+      ],
+      "care_tips": [
+        "Stake plants securely and maintain clean mulch under rows",
+        "Avoid working in tomato fields during early morning when leaves are dewy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಟಾರ್ಗೆಟ್ ಸ್ಪಾಟ್ ಶಿಲೀಂಧ್ರ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ತಿಳಿ ಕಂದು ಬಣ್ಣದ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಕಂದು ಮಧ್ಯಭಾಗವುಳ್ಳ ಸಣ್ಣ ದುಂಡಗಿನ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಮಚ್ಚೆಗಳ ಒಳಗೆ ಸೂಕ್ಷ್ಮವಾದ ವೃತ್ತಾಕಾರದ ಗೆರೆಗಳು (ಟಾರ್ಗೆಟ್ ಆಕಾರ)",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಕುಗ್ಗಿದ ಕಂದು ಬಣ್ಣದ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು",
+        "ಗಿಡದ ಒಳಭಾಗದ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಹಳೆಯ ಬೆಳೆಗಳ ಹತ್ತಿರ ಹೊಸ ಟೊಮೆಟೊ ಸಸಿಗಳನ್ನು ನೆಡಬೇಡಿ",
+        "ಗಿಡಗಳಿಗೆ ಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಚೆನ್ನಾಗಿ ಸಿಗುವಂತೆ ಅಂತರವಿಟ್ಟು ಬೆಳೆಸಿ",
+        "ಬೆಳೆ ಮುಗಿದ ನಂತರ ಹಳೆಯ ಗಿಡಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ನಾಶಪಡಿಸಿ"
+      ],
+      "management": [
+        "ಒಳಭಾಗದ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ KVK ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಮತ್ತು ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ಇಬ್ಬನಿ ಇರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ"
+      ]
+    }
+  },
+  "Tomato___Target_Spot": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Target Spot",
+    "condition_name_kn": "ಟಾರ್ಗೆಟ್ ಸ್ಪಾಟ್ ಶಿಲೀಂಧ್ರ ರೋಗ",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Target Spot (Corynespora cassiicola). It produces pinpoint brown spots that expand into circular lesions with light brown centers and faint concentric rings on foliage and fruit.",
+      "symptoms": [
+        "Small brown circular spots with pale brown to tan centers and dark margins",
+        "Faint concentric rings forming within mature spots, resembling a target pattern",
+        "Lesions on green and ripe fruit appearing sunken with dark concentric circles",
+        "Extensive defoliation within dense canopy centers"
+      ],
+      "prevention": [
+        "Avoid planting near old tomato, pepper, or cucumber crops that may harbor spores",
+        "Improve canopy airflow with diligent suckering and wide in-row spacing",
+        "Rake, destroy, or bury post-harvest tomato vines promptly"
+      ],
+      "management": [
+        "Prune out infected lower and inner leaves to promote internal light penetration",
+        "Water strictly using drip irrigation to keep upper canopy dry",
+        "Seek advice from local agriculture extension or KVK for regional disease management options"
+      ],
+      "care_tips": [
+        "Stake plants securely and maintain clean mulch under rows",
+        "Avoid working in tomato fields during early morning when leaves are dewy"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಟಾರ್ಗೆಟ್ ಸ್ಪಾಟ್ ಶಿಲೀಂಧ್ರ ರೋಗದ ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಎಲೆಗಳು ಮತ್ತು ಕಾಯಿಗಳ ಮೇಲೆ ತಿಳಿ ಕಂದು ಬಣ್ಣದ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು ಉಂಟಾಗುತ್ತವೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಕಂದು ಮಧ್ಯಭಾಗವುಳ್ಳ ಸಣ್ಣ ದುಂಡಗಿನ ಕಂದು ಮಚ್ಚೆಗಳು",
+        "ಮಚ್ಚೆಗಳ ಒಳಗೆ ಸೂಕ್ಷ್ಮವಾದ ವೃತ್ತಾಕಾರದ ಗೆರೆಗಳು (ಟಾರ್ಗೆಟ್ ಆಕಾರ)",
+        "ಕಾಯಿಗಳ ಮೇಲೆ ಕುಗ್ಗಿದ ಕಂದು ಬಣ್ಣದ ವೃತ್ತಾಕಾರದ ಕಲೆಗಳು",
+        "ಗಿಡದ ಒಳಭಾಗದ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುವುದು"
+      ],
+      "prevention": [
+        "ಹಳೆಯ ಬೆಳೆಗಳ ಹತ್ತಿರ ಹೊಸ ಟೊಮೆಟೊ ಸಸಿಗಳನ್ನು ನೆಡಬೇಡಿ",
+        "ಗಿಡಗಳಿಗೆ ಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಚೆನ್ನಾಗಿ ಸಿಗುವಂತೆ ಅಂತರವಿಟ್ಟು ಬೆಳೆಸಿ",
+        "ಬೆಳೆ ಮುಗಿದ ನಂತರ ಹಳೆಯ ಗಿಡಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ನಾಶಪಡಿಸಿ"
+      ],
+      "management": [
+        "ಒಳಭಾಗದ ರೋಗಪೀಡಿತ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ KVK ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಗಿಡಗಳಿಗೆ ಆಸರೆ ಕಡ್ಡಿ ಕಟ್ಟಿ ಮತ್ತು ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ಎಲೆಗಳ ಮೇಲೆ ಇಬ್ಬನಿ ಇರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ"
+      ]
+    }
+  },
+  "Tomato Yellow Leaf Curl Virus": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Tomato Yellow Leaf Curl Virus",
+    "condition_name_kn": "ಟೊಮೆಟೊ ಎಲೆ ಸುರುಟು ಹಳದಿ ನಂಜು ರೋಗ (TYLCV)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Tomato Yellow Leaf Curl Virus (TYLCV), a destructive begomovirus transmitted exclusively by the sweetpotato whitefly (Bemisia tabaci). It stunts plants and severely halts fruit set.",
+      "symptoms": [
+        "Upward curling, cupping, and crumpling of young expanding leaves",
+        "Pronounced yellowing (chlorosis) along leaf margins and between veins",
+        "Severe stunting of shoots, giving plants an erect, bushy, dwarfed appearance",
+        "Flower drop and dramatic reduction in fruit production"
+      ],
+      "prevention": [
+        "Plant TYLCV-resistant tomato hybrids (carrying Ty resistance genes)",
+        "Use 50-mesh insect screening in nurseries and greenhouses to exclude whiteflies",
+        "Install yellow sticky traps to monitor whitefly vector populations early"
+      ],
+      "management": [
+        "Rogue out and destroy infected viral plants immediately in sealed bags to reduce field inoculum",
+        "Control whitefly vectors using reflective silver mulches and botanical soaps/oils",
+        "Contact local agricultural extension or KVK for regional whitefly vector management advice"
+      ],
+      "care_tips": [
+        "Keep greenhouse surroundings free from alternate weed hosts like nightshade and mallow",
+        "Ensure clean transplants from certified vector-free nurseries"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಎಲೆ ಸುರುಟು ಹಳದಿ ನಂಜು ರೋಗದ (TYLCV) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಬಿಳಿ ನೊಣಗಳಿಂದ (ವೈಟ್‌ಫ್ಲೈ) ಹರಡುವ ವೈರಸ್ ರೋಗವಾಗಿದ್ದು, ಗಿಡದ ಬೆಳವಣಿಗೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಬಟ್ಟಲಿನಂತೆ ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಗಿಡ ಗಿಡ್ಡವಾಗುವುದು",
+        "ಎಲೆಯ ಅಂಚುಗಳು ಮತ್ತು ನರಗಳ ನಡುವೆ ತೀವ್ರ ಹಳದಿ ಬಣ್ಣ ಉಂಟಾಗುವುದು",
+        "ಗಿಡದ ತುದಿ ಪೊದೆಯಂತೆ ಗಿಡ್ಡವಾಗಿ ನಿಲ್ಲುವುದು (ಬೆಳವಣಿಗೆ ಕುಂಠಿತ)",
+        "ಹೂವುಗಳು ಉದುರಿ ಕಾಯಿ ಕಟ್ಟುವುದು ಸಂಪೂರ್ಣವಾಗಿ ಕಡಿಮೆಯಾಗುವುದು"
+      ],
+      "prevention": [
+        "ವೈರಸ್ ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ನರ್ಸರಿಗಳಲ್ಲಿ ಬಿಳಿ ನೊಣಗಳು ಬರದಂತೆ ಕೀಟ ನಿರೋಧಕ ಬಲೆಗಳನ್ನು (೫೦ ಮೆಶ್) ಬಳಸಿ",
+        "ಬಿಳಿ ನೊಣಗಳನ್ನು ಗುರುತಿಸಲು ತೋಟದಲ್ಲಿ ಹಳದಿ ಜಿಗುಟು ಬಲೆಗಳನ್ನು (ಯೆಲ್ಲೋ ಸ್ಟಿಕಿ ಟ್ರ್ಯಾಪ್ಸ್) ಅಳವಡಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣವೇ ಕಿತ್ತು ಪ್ಲಾಸ್ಟಿಕ್ ಚೀಲದಲ್ಲಿ ಹಾಕಿ ನಾಶಪಡಿಸಿ",
+        "ಬಿಳಿ ನೊಣಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಬೆಳ್ಳಿ ಬಣ್ಣದ ಮಲ್ಚಿಂಗ್ ಶೀಟ್ ಮತ್ತು ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ತೋಟದ ಸುತ್ತಮುತ್ತ ಬಿಳಿ ನೊಣಗಳಿಗೆ ಆಶ್ರಯ ನೀಡುವ ಕಳೆಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಕೀಟಮುಕ್ತ ನರ್ಸರಿಗಳಿಂದ ಮಾತ್ರ ಆರೋಗ್ಯಕರ ಸಸಿಗಳನ್ನು ಖರೀದಿಸಿ"
+      ]
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Tomato Yellow Leaf Curl Virus",
+    "condition_name_kn": "ಟೊಮೆಟೊ ಎಲೆ ಸುರುಟು ಹಳದಿ ನಂಜು ರೋಗ (TYLCV)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Tomato Yellow Leaf Curl Virus (TYLCV), a destructive begomovirus transmitted exclusively by the sweetpotato whitefly (Bemisia tabaci). It stunts plants and severely halts fruit set.",
+      "symptoms": [
+        "Upward curling, cupping, and crumpling of young expanding leaves",
+        "Pronounced yellowing (chlorosis) along leaf margins and between veins",
+        "Severe stunting of shoots, giving plants an erect, bushy, dwarfed appearance",
+        "Flower drop and dramatic reduction in fruit production"
+      ],
+      "prevention": [
+        "Plant TYLCV-resistant tomato hybrids (carrying Ty resistance genes)",
+        "Use 50-mesh insect screening in nurseries and greenhouses to exclude whiteflies",
+        "Install yellow sticky traps to monitor whitefly vector populations early"
+      ],
+      "management": [
+        "Rogue out and destroy infected viral plants immediately in sealed bags to reduce field inoculum",
+        "Control whitefly vectors using reflective silver mulches and botanical soaps/oils",
+        "Contact local agricultural extension or KVK for regional whitefly vector management advice"
+      ],
+      "care_tips": [
+        "Keep greenhouse surroundings free from alternate weed hosts like nightshade and mallow",
+        "Ensure clean transplants from certified vector-free nurseries"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಎಲೆ ಸುರುಟು ಹಳದಿ ನಂಜು ರೋಗದ (TYLCV) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಬಿಳಿ ನೊಣಗಳಿಂದ (ವೈಟ್‌ಫ್ಲೈ) ಹರಡುವ ವೈರಸ್ ರೋಗವಾಗಿದ್ದು, ಗಿಡದ ಬೆಳವಣಿಗೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಬಟ್ಟಲಿನಂತೆ ಸುರುಟಿಕೊಳ್ಳುವುದು ಮತ್ತು ಗಿಡ ಗಿಡ್ಡವಾಗುವುದು",
+        "ಎಲೆಯ ಅಂಚುಗಳು ಮತ್ತು ನರಗಳ ನಡುವೆ ತೀವ್ರ ಹಳದಿ ಬಣ್ಣ ಉಂಟಾಗುವುದು",
+        "ಗಿಡದ ತುದಿ ಪೊದೆಯಂತೆ ಗಿಡ್ಡವಾಗಿ ನಿಲ್ಲುವುದು (ಬೆಳವಣಿಗೆ ಕುಂಠಿತ)",
+        "ಹೂವುಗಳು ಉದುರಿ ಕಾಯಿ ಕಟ್ಟುವುದು ಸಂಪೂರ್ಣವಾಗಿ ಕಡಿಮೆಯಾಗುವುದು"
+      ],
+      "prevention": [
+        "ವೈರಸ್ ರೋಗ ನಿರೋಧಕ ಶಕ್ತಿಯುಳ್ಳ ಹೈಬ್ರಿಡ್ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ",
+        "ನರ್ಸರಿಗಳಲ್ಲಿ ಬಿಳಿ ನೊಣಗಳು ಬರದಂತೆ ಕೀಟ ನಿರೋಧಕ ಬಲೆಗಳನ್ನು (೫೦ ಮೆಶ್) ಬಳಸಿ",
+        "ಬಿಳಿ ನೊಣಗಳನ್ನು ಗುರುತಿಸಲು ತೋಟದಲ್ಲಿ ಹಳದಿ ಜಿಗುಟು ಬಲೆಗಳನ್ನು (ಯೆಲ್ಲೋ ಸ್ಟಿಕಿ ಟ್ರ್ಯಾಪ್ಸ್) ಅಳವಡಿಸಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣವೇ ಕಿತ್ತು ಪ್ಲಾಸ್ಟಿಕ್ ಚೀಲದಲ್ಲಿ ಹಾಕಿ ನಾಶಪಡಿಸಿ",
+        "ಬಿಳಿ ನೊಣಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಬೆಳ್ಳಿ ಬಣ್ಣದ ಮಲ್ಚಿಂಗ್ ಶೀಟ್ ಮತ್ತು ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ",
+        "ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ತೋಟದ ಸುತ್ತಮುತ್ತ ಬಿಳಿ ನೊಣಗಳಿಗೆ ಆಶ್ರಯ ನೀಡುವ ಕಳೆಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ",
+        "ಕೀಟಮುಕ್ತ ನರ್ಸರಿಗಳಿಂದ ಮಾತ್ರ ಆರೋಗ್ಯಕರ ಸಸಿಗಳನ್ನು ಖರೀದಿಸಿ"
+      ]
+    }
+  },
+  "Tomato Mosaic Virus": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Tomato Mosaic Virus",
+    "condition_name_kn": "ಟೊಮೆಟೊ ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗ (ToMV)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Tomato Mosaic Virus (ToMV), a stable, mechanically transmitted tobamovirus that causes mottled light and dark green patterns on leaves, distortion, and internal fruit browning.",
+      "symptoms": [
+        "Mottled light and dark green mosaic pattern on leaf surfaces",
+        "Leaf distortion, blistering, curling, or fern-like 'shoestring' narrowing of leaflets",
+        "Stunted plant growth and uneven ripening with internal brown browning inside fruit"
+      ],
+      "prevention": [
+        "Plant certified ToMV-resistant tomato cultivars (labeled Tm-1, Tm-2, or Tm-2^2)",
+        "Use certified virus-free seed treated with heat or trisodium phosphate",
+        "Wash hands with soap and disinfect pruning shears in 10% nonfat dry milk or bleach solution"
+      ],
+      "management": [
+        "Immediately rogue out and destroy infected plants; do not compost",
+        "Prohibit tobacco use near plants (tobacco mosaic virus can be spread by smokers' hands)",
+        "Consult local extension services or KVK for hygiene and sanitation protocols"
+      ],
+      "care_tips": [
+        "Disinfect stakes and tomato cages before reusing in subsequent seasons",
+        "Avoid handling plants during morning dew to prevent mechanical sap transmission"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗದ (ToMV) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಯಾಂತ್ರಿಕವಾಗಿ ಮತ್ತು ಕೈಗಳಿಂದ ಸುಲಭವಾಗಿ ಹರಡುವ ವೈರಸ್ ರೋಗವಾಗಿದ್ದು, ಎಲೆಗಳ ಮೇಲೆ ಹಸಿರು-ಹಳದಿ ಚದುರಂಗದಂತಹ ಕಲೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಹಸಿರು ಮತ್ತು ಕಡು ಹಸಿರು ಬಣ್ಣದ ಚಿತ್ರ-ವಿಚಿತ್ರ ಮೊಸಾಯಿಕ್ ಕಲೆಗಳು",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು, ಬೊಕ್ಕೆಗಳಾಗುವುದು ಅಥವಾ ದಾರದಂತೆ ಕಿರಿದಾಗುವುದು",
+        "ಗಿಡದ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುವುದು ಮತ್ತು ಹಣ್ಣಿನ ಒಳಭಾಗ ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು"
+      ],
+      "prevention": [
+        "ಮೊಸಾಯಿಕ್ ವೈರಸ್ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬೆಳೆಸಿ",
+        "ಸಂಸ್ಕರಿಸಿದ ರೋಗಮುಕ್ತ ಬೀಜಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ",
+        "ಕೆಲಸ ಮಾಡುವ ಮುನ್ನ ಕೈಗಳನ್ನು ಸಾಬೂನಿನಿಂದ ತೊಳೆಯಿರಿ ಮತ್ತು ಕತ್ತರಿಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣವೇ ಕಿತ್ತು ತೋಟದಿಂದ ದೂರದಲ್ಲಿ ನಾಶಪಡಿಸಿ",
+        "ತೋಟದಲ್ಲಿ ಧೂಮಪಾನ ಅಥವಾ ತಂಬಾಕು ಬಳಕೆಯನ್ನು ಕಡ್ಡಾಯವಾಗಿ ನಿಷೇಧಿಸಿ (ಕೈಗಳಿಂದ ವೈರಸ್ ಹರಡುತ್ತದೆ)",
+        "ಹೆಚ್ಚಿನ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಹಿಂದಿನ ವರ್ಷ ಬಳಸಿದ ಆಸರೆ ಕಡ್ಡಿಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಸೋಂಕುರಹಿತಗೊಳಿಸಿ ಬಳಸಿ",
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ಗಿಡಗಳನ್ನು ಮುಟ್ಟಬೇಡಿ"
+      ]
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Tomato Mosaic Virus",
+    "condition_name_kn": "ಟೊಮೆಟೊ ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗ (ToMV)",
+    "is_healthy": false,
+    "en": {
+      "description": "Symptoms may indicate Tomato Mosaic Virus (ToMV), a stable, mechanically transmitted tobamovirus that causes mottled light and dark green patterns on leaves, distortion, and internal fruit browning.",
+      "symptoms": [
+        "Mottled light and dark green mosaic pattern on leaf surfaces",
+        "Leaf distortion, blistering, curling, or fern-like 'shoestring' narrowing of leaflets",
+        "Stunted plant growth and uneven ripening with internal brown browning inside fruit"
+      ],
+      "prevention": [
+        "Plant certified ToMV-resistant tomato cultivars (labeled Tm-1, Tm-2, or Tm-2^2)",
+        "Use certified virus-free seed treated with heat or trisodium phosphate",
+        "Wash hands with soap and disinfect pruning shears in 10% nonfat dry milk or bleach solution"
+      ],
+      "management": [
+        "Immediately rogue out and destroy infected plants; do not compost",
+        "Prohibit tobacco use near plants (tobacco mosaic virus can be spread by smokers' hands)",
+        "Consult local extension services or KVK for hygiene and sanitation protocols"
+      ],
+      "care_tips": [
+        "Disinfect stakes and tomato cages before reusing in subsequent seasons",
+        "Avoid handling plants during morning dew to prevent mechanical sap transmission"
+      ]
+    },
+    "kn": {
+      "description": "ಇದು ಟೊಮೆಟೊ ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗದ (ToMV) ಲಕ್ಷಣವಾಗಿರಬಹುದು. ಇದು ಯಾಂತ್ರಿಕವಾಗಿ ಮತ್ತು ಕೈಗಳಿಂದ ಸುಲಭವಾಗಿ ಹರಡುವ ವೈರಸ್ ರೋಗವಾಗಿದ್ದು, ಎಲೆಗಳ ಮೇಲೆ ಹಸಿರು-ಹಳದಿ ಚದುರಂಗದಂತಹ ಕಲೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "symptoms": [
+        "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಹಸಿರು ಮತ್ತು ಕಡು ಹಸಿರು ಬಣ್ಣದ ಚಿತ್ರ-ವಿಚಿತ್ರ ಮೊಸಾಯಿಕ್ ಕಲೆಗಳು",
+        "ಎಲೆಗಳು ಸುರುಟಿಕೊಳ್ಳುವುದು, ಬೊಕ್ಕೆಗಳಾಗುವುದು ಅಥವಾ ದಾರದಂತೆ ಕಿರಿದಾಗುವುದು",
+        "ಗಿಡದ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುವುದು ಮತ್ತು ಹಣ್ಣಿನ ಒಳಭಾಗ ಕಂದುಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು"
+      ],
+      "prevention": [
+        "ಮೊಸಾಯಿಕ್ ವೈರಸ್ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬೆಳೆಸಿ",
+        "ಸಂಸ್ಕರಿಸಿದ ರೋಗಮುಕ್ತ ಬೀಜಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ",
+        "ಕೆಲಸ ಮಾಡುವ ಮುನ್ನ ಕೈಗಳನ್ನು ಸಾಬೂನಿನಿಂದ ತೊಳೆಯಿರಿ ಮತ್ತು ಕತ್ತರಿಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ"
+      ],
+      "management": [
+        "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣವೇ ಕಿತ್ತು ತೋಟದಿಂದ ದೂರದಲ್ಲಿ ನಾಶಪಡಿಸಿ",
+        "ತೋಟದಲ್ಲಿ ಧೂಮಪಾನ ಅಥವಾ ತಂಬಾಕು ಬಳಕೆಯನ್ನು ಕಡ್ಡಾಯವಾಗಿ ನಿಷೇಧಿಸಿ (ಕೈಗಳಿಂದ ವೈರಸ್ ಹರಡುತ್ತದೆ)",
+        "ಹೆಚ್ಚಿನ ಸಲಹೆಗಾಗಿ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ"
+      ],
+      "care_tips": [
+        "ಹಿಂದಿನ ವರ್ಷ ಬಳಸಿದ ಆಸರೆ ಕಡ್ಡಿಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಸೋಂಕುರಹಿತಗೊಳಿಸಿ ಬಳಸಿ",
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ಗಿಡಗಳನ್ನು ಮುಟ್ಟಬೇಡಿ"
+      ]
+    }
+  },
+  "Healthy Tomato Plant": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The tomato leaf sample shows excellent health, deep green coloration, well-formed serrated leaflets, and complete freedom from fungal spots, blights, or viral symptoms.",
+      "symptoms": [
+        "Rich green foliage with crisp edges, normal turgor, and characteristic aromatic glandular hairs",
+        "Absence of circular spots, water-soaking, curling, or mosaic mottling"
+      ],
+      "prevention": [
+        "Prune lower suckers to maintain single or double leader stems for optimal air circulation",
+        "Mulch beds with straw to prevent soil splashing onto foliage during rainfall",
+        "Scout the canopy twice weekly for early signs of hornworms, mites, or leaf spots"
+      ],
+      "management": [
+        "No curative intervention required",
+        "Maintain steady watering and consistent calcium nutrition"
+      ],
+      "care_tips": [
+        "Water deeply at soil level 1-2 times weekly rather than frequent shallow watering",
+        "Ensure steady calcium to protect expanding fruit from blossom end rot"
+      ]
+    },
+    "kn": {
+      "description": "ಟೊಮೆಟೊ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ, ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಸುಗಂಧಯುಕ್ತ ರೋಮಗಳು",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಸುರುಟುವಿಕೆ ಅಥವಾ ಮೊಸಾಯಿಕ್ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆಗಾಗಿ ಕೆಳಗಿನ ಸಣ್ಣ ಕವಲುಗಳನ್ನು (ಸಕ್ಕರ್ಸ್) ಸವರಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗಾಣು ಸಿಡಿಯದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ವಾರಕ್ಕೆ ಎರಡು ಬಾರಿ ಬೆಳೆಯನ್ನು ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ನಿಯಮಿತ ನೀರು ಮತ್ತು ಪೋಷಕಾಂಶ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ವಾರಕ್ಕೆ ಒಂದು ಅಥವಾ ಎರಡು ಬಾರಿ ಬುಡಕ್ಕೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಕಾಯಿಗಳ ತುದಿಕೊಳೆ ರೋಗ ಬರದಂತೆ ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  },
+  "Tomato___healthy": {
+    "plant_name": "Tomato",
+    "plant_name_kn": "ಟೊಮೆಟೊ",
+    "condition_name": "Healthy",
+    "condition_name_kn": "ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿ",
+    "is_healthy": true,
+    "en": {
+      "description": "The tomato leaf sample shows excellent health, deep green coloration, well-formed serrated leaflets, and complete freedom from fungal spots, blights, or viral symptoms.",
+      "symptoms": [
+        "Rich green foliage with crisp edges, normal turgor, and characteristic aromatic glandular hairs",
+        "Absence of circular spots, water-soaking, curling, or mosaic mottling"
+      ],
+      "prevention": [
+        "Prune lower suckers to maintain single or double leader stems for optimal air circulation",
+        "Mulch beds with straw to prevent soil splashing onto foliage during rainfall",
+        "Scout the canopy twice weekly for early signs of hornworms, mites, or leaf spots"
+      ],
+      "management": [
+        "No curative intervention required",
+        "Maintain steady watering and consistent calcium nutrition"
+      ],
+      "care_tips": [
+        "Water deeply at soil level 1-2 times weekly rather than frequent shallow watering",
+        "Ensure steady calcium to protect expanding fruit from blossom end rot"
+      ]
+    },
+    "kn": {
+      "description": "ಟೊಮೆಟೊ ಎಲೆಯು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಶಿಲೀಂಧ್ರ, ಬ್ಯಾಕ್ಟೀರಿಯಾ ಅಥವಾ ಕೀಟಬಾಧೆಯ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "symptoms": [
+        "ಸಮೃದ್ಧ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಸುಗಂಧಯುಕ್ತ ರೋಮಗಳು",
+        "ಯಾವುದೇ ಕಲೆಗಳು, ಸುರುಟುವಿಕೆ ಅಥವಾ ಮೊಸಾಯಿಕ್ ರೋಗದ ಲಕ್ಷಣಗಳಿಲ್ಲ"
+      ],
+      "prevention": [
+        "ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆಗಾಗಿ ಕೆಳಗಿನ ಸಣ್ಣ ಕವಲುಗಳನ್ನು (ಸಕ್ಕರ್ಸ್) ಸವರಿ",
+        "ಮಣ್ಣಿನಿಂದ ರೋಗಾಣು ಸಿಡಿಯದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ",
+        "ವಾರಕ್ಕೆ ಎರಡು ಬಾರಿ ಬೆಳೆಯನ್ನು ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ"
+      ],
+      "management": [
+        "ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯ ಅಗತ್ಯವಿಲ್ಲ",
+        "ನಿಯಮಿತ ನೀರು ಮತ್ತು ಪೋಷಕಾಂಶ ನಿರ್ವಹಣೆ ಮುಂದುವರಿಸಿ"
+      ],
+      "care_tips": [
+        "ವಾರಕ್ಕೆ ಒಂದು ಅಥವಾ ಎರಡು ಬಾರಿ ಬುಡಕ್ಕೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ",
+        "ಕಾಯಿಗಳ ತುದಿಕೊಳೆ ರೋಗ ಬರದಂತೆ ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ"
+      ]
+    }
+  }
+}

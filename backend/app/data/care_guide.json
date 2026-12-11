@@ -1,0 +1,613 @@
+[
+  {
+    "plant_name": "Apple",
+    "content_en": {
+      "overview": "Apples (Malus domestica) are temperate fruit trees that thrive in cold winters and moderate summers. They require cross-pollination from different varieties and well-drained, fertile soil with a pH of 6.0 to 6.8.",
+      "care_instructions": [
+        "Sunlight: Plant in full sunlight receiving at least 6-8 hours of direct rays daily.",
+        "Watering: Young trees require 1-2 inches of water per week; mature trees need deep irrigation during fruit development.",
+        "Pruning: Prune annually during late winter dormancy to an open center or modified central leader structure.",
+        "Soil: Deep, well-draining loamy soil with plenty of organic matter; avoid standing water."
+      ],
+      "common_diseases": [
+        "Apple Scab (Venturia inaequalis)",
+        "Black Rot (Diplodia seriata)",
+        "Cedar Apple Rust (Gymnosporangium juniperi-virginianae)",
+        "Fire Blight (Erwinia amylovora)",
+        "Powdery Mildew (Podosphaera leucotricha)"
+      ],
+      "prevention": [
+        "Rake and destroy fallen leaves during autumn to prevent overwintering fungal spores.",
+        "Prune regularly to ensure sunlight and air reach all interior canopy leaves.",
+        "Select disease-resistant rootstocks and scion varieties suited to your chill hour zone.",
+        "Water using drip irrigation; keep the trunk and foliage dry."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಸೇಬು (ಮಾಲಸ್ ಡೊಮೆಸ್ಟಿಕಾ) ಶೀತ ವಲಯದ ಪ್ರಮುಖ ಹಣ್ಣಿನ ಮರವಾಗಿದ್ದು, ಚಳಿಗಾಲದ ತಂಪಾದ ಹವೆ ಮತ್ತು ಸಾಧಾರಣ ಬೇಸಿಗೆಯಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತದೆ. ಮಣ್ಣಿನ ರಸಸಾರ (pH 6.0 - 6.8) ಇರುವ ಫಲವತ್ತಾದ ಮಣ್ಣಿನಲ್ಲಿ ಸಮೃದ್ಧ ಇಳುವರಿ ನೀಡುತ್ತದೆ.",
+      "care_instructions": [
+        "ಸೂರ್ಯನ ಬೆಳಕು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬ ರಿಂದ ೮ ಗಂಟೆಗಳ ನೇರ ಬಿಸಿಲು ಬೀಳುವ ಜಾಗದಲ್ಲಿ ನೆಡಿ.",
+        "ನೀರಾವರಿ: ಸಣ್ಣ ಗಿಡಗಳಿಗೆ ವಾರಕ್ಕೆ ನಿಯಮಿತ ನೀರು ನೀಡಿ; ಮರಗಳು ಹಣ್ಣು ಬಿಡುವಾಗ ಬುಡಕ್ಕೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ.",
+        "ಸವರುವಿಕೆ: ಚಳಿಗಾಲದಲ್ಲಿ ಮರದ ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿ-ಬೆಳಕು ಸಿಗುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ನಿರ್ವಹಿಸಿ.",
+        "ಮಣ್ಣು: ನೀರು ಸರಾಗವಾಗಿ ಬಸಿದುಹೋಗುವ ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು ಸೂಕ್ತ."
+      ],
+      "common_diseases": [
+        "ಸೇಬು ಸ್ಕ್ಯಾಬ್ ರೋಗ",
+        "ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+        "ಸೀಡರ್ ಆಪಲ್ ತುಕ್ಕು ರೋಗ",
+        "ಬೆಂಕಿ ಕರಕು ರೋಗ (ಫೈರ್ ಬ್ಲೈಟ್)",
+        "ಬೂದಿ ರೋಗ"
+      ],
+      "prevention": [
+        "ಚಳಿಗಾಲದಲ್ಲಿ ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ನಾಶಪಡಿಸಿ ಶಿಲೀಂಧ್ರ ಹರಡುವುದನ್ನು ತಡೆಯಿರಿ.",
+        "ಗಿಡದ ಎಲ್ಲಾ ಭಾಗಗಳಿಗೂ ಬಿಸಿಲು ತಾಗುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+        "ಸ್ಥಳೀಯ ಹವಾಗುಣಕ್ಕೆ ಹೊಂದಿಕೊಳ್ಳುವ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+        "ಹನಿ ನೀರಾವರಿ ಬಳಸಿ ಬುಡಕ್ಕೆ ಮಾತ್ರ ನೀರುಣಿಸಿ, ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Blueberry",
+    "content_en": {
+      "overview": "Blueberries (Vaccinium spp.) are acid-loving perennial shrubs that produce nutritious, antioxidant-rich berries. They require highly acidic, organic soils and consistent root moisture.",
+      "care_instructions": [
+        "Sunlight: Requires full sun to partial shade (at least 6 hours of sunlight for abundant fruit).",
+        "Soil pH: Strict requirement for acidic soil (pH 4.5 to 5.5); incorporate peat moss or elemental sulfur.",
+        "Watering: Maintain consistent shallow moisture with rainwater or acidified water; avoid drying out.",
+        "Mulch: Apply 3-4 inches of pine needles, wood shavings, or pine bark mulch continuously."
+      ],
+      "common_diseases": [
+        "Mummy Berry (Monilinia vaccinii-corymbosi)",
+        "Phomopsis Twig Blight",
+        "Anthracnose Fruit Rot",
+        "Botrytis Blight"
+      ],
+      "prevention": [
+        "Maintain acidic soil and high organic matter to support natural disease immunity.",
+        "Prune out older canes (over 4-5 years old) annually to stimulate productive young wood.",
+        "Rake up fallen debris and mulch over mummified berries before spring bud break."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಬ್ಲೂಬೆರ್ರಿ ಆಮ್ಲೀಯ ಮಣ್ಣನ್ನು ಇಷ್ಟಪಡುವ ಪೌಷ್ಟಿಕ ಹಣ್ಣಿನ ಪೊದೆ ಗಿಡವಾಗಿದೆ. ಅತ್ಯುತ್ತಮ ಇಳುವರಿಗಾಗಿ ಆಮ್ಲೀಯ ಮಣ್ಣು (pH 4.5 - 5.5) ಮತ್ತು ನಿರಂತರ ತೇವಾಂಶ ಅತ್ಯಗತ್ಯ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬ ಗಂಟೆಗಳ ಬಿಸಿಲು ಅಗತ್ಯ.",
+        "ಮಣ್ಣಿನ ರಸಸಾರ: ಆಮ್ಲೀಯ ಮಣ್ಣು (pH 4.5 ರಿಂದ 5.5) ಇರಬೇಕು; ಪೈನ್ ಮರದ ತೊಗಟೆ ಅಥವಾ ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ.",
+        "ನೀರಾವರಿ: ಬೇರುಗಳು ಮೇಲ್ಮೈಯಲ್ಲಿರುವುದರಿಂದ ಮಣ್ಣು ಒಣಗದಂತೆ ನಿಯಮಿತವಾಗಿ ಹದವಾಗಿ ನೀರುಣಿಸಿ.",
+        "ಹೊದಿಕೆ: ಬುಡಕ್ಕೆ ಪೈನ್ ಸೂಜಿಗಳು ಅಥವಾ ಮರದ ಪುಡಿಯ ಹೊದಿಕೆ ಹಾಕಿ."
+      ],
+      "common_diseases": [
+        "ಮಮ್ಮಿ ಬೆರ್ರಿ ಕೊಳೆ ರೋಗ",
+        "ರೆಂಬೆ ಕರಕು ರೋಗ",
+        "ಆಂಥ್ರಾಕ್ನೋಸ್ ಹಣ್ಣು ಕೊಳೆ ರೋಗ"
+      ],
+      "prevention": [
+        "ಮಣ್ಣಿನ ಆಮ್ಲೀಯತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ.",
+        "ಹಳೆಯ ಮತ್ತು ಒಣಗಿದ ರೆಂಬೆಗಳನ್ನು ವಾರ್ಷಿಕವಾಗಿ ಸವರಿ ಹೊಸ ಚಿಗುರುಗಳಿಗೆ ಉತ್ತೇಜನ ನೀಡಿ.",
+        "ಗಿಡದ ಬುಡದಲ್ಲಿ ಬಿದ್ದ ಒಣ ಹಣ್ಣು ಮತ್ತು ಎಲೆಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Cherry",
+    "content_en": {
+      "overview": "Cherries (Prunus avium and Prunus cerasus) are deciduous stone fruit trees producing sweet or tart cherries. They flourish in deep, well-draining soils with adequate winter chilling.",
+      "care_instructions": [
+        "Sunlight: Full sun with good air circulation to dry foliage rapidly.",
+        "Watering: Deep watering every 10-14 days during dry periods; reduce watering as harvest nears to avoid fruit splitting.",
+        "Pruning: Prune in late summer or late winter during dry periods to avoid bacterial infection.",
+        "Soil: Deep, well-drained sandy loam with a neutral to slightly acidic pH (6.0 to 7.0)."
+      ],
+      "common_diseases": [
+        "Powdery Mildew (Podosphaera clandestina)",
+        "Brown Rot (Monilinia fructicola)",
+        "Cherry Leaf Spot (Blumeriella jaapii)",
+        "Bacterial Canker (Pseudomonas syringae)"
+      ],
+      "prevention": [
+        "Thin canopy branches annually to allow sunlight and breeze to penetrate fully.",
+        "Clean up and safely destroy fallen leaves and mummified cherries after harvest.",
+        "Avoid pruning in wet weather to shield against bacterial canker transmission."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಚೆರ್ರಿ ರುಚಿಕರವಾದ ಹಣ್ಣು ನೀಡುವ ಸುಂದರ ಮರವಾಗಿದ್ದು, ಉತ್ತಮ ಬಸಿಗಾಲುವೆಯುಳ್ಳ ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ಹಾಗೂ ತಂಪಾದ ಹವಾಗುಣದಲ್ಲಿ ಸಮೃದ್ಧವಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆ ಅಗತ್ಯ.",
+        "ನೀರಾವರಿ: ಒಣ ಹವೆಯಲ್ಲಿ ೧೦-೧೪ ದಿನಗಳಿಗೊಮ್ಮೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ; ಹಣ್ಣು ಕೊಯ್ಲಿನ ಸಮಯದಲ್ಲಿ ಹಣ್ಣು ಬಿರಿಯದಂತೆ ನೀರನ್ನು ಮಿತವಾಗಿಡಿ.",
+        "ಸವರುವಿಕೆ: ಒಣ ವಾತಾವರಣದಲ್ಲಿ ರೋಗಗ್ರಸ್ತ ರೆಂಬೆಗಳನ್ನು ಸವರಿ ಗಿಡವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+        "ಮಣ್ಣು: ನೀರು ನಿಲ್ಲದ ಫಲವತ್ತಾದ ಮರಳು ಗೋಡು ಮಣ್ಣು ಸೂಕ್ತ."
+      ],
+      "common_diseases": [
+        "ಬೂದಿ ರೋಗ",
+        "ಕಂದು ಕೊಳೆ ರೋಗ",
+        "ಚೆರ್ರಿ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಹುಣ್ಣು ರೋಗ"
+      ],
+      "prevention": [
+        "ಗಿಡದ ಒಳಭಾಗಕ್ಕೆ ಗಾಳಿ-ಬೆಳಕು ಆಡುವಂತೆ ರೆಂಬೆಗಳನ್ನು ಸವರಿ.",
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳು ಮತ್ತು ಕೊಳೆತ ಹಣ್ಣುಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದುಹಾಕಿ.",
+        "ಮಳೆ ಅಥವಾ ತೇವದ ಸಮಯದಲ್ಲಿ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಬೇಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Corn",
+    "content_en": {
+      "overview": "Corn or Maize (Zea mays) is a fast-growing, heavy-feeding warm-season grain crop. It requires fertile soil, plenty of heat, high nitrogen, and abundant moisture throughout pollination.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 8 hours of unfiltered sunlight per day).",
+        "Planting Layout: Plant in blocks of at least 4 rows rather than a single long row to ensure wind pollination.",
+        "Fertilization: Heavy feeder requiring ample nitrogen at planting and side-dressed at knee-high stage.",
+        "Watering: Critical water need during silking and tasseling; maintain 1.5 inches of water per week."
+      ],
+      "common_diseases": [
+        "Gray Leaf Spot (Cercospora zeae-maydis)",
+        "Common Rust (Puccinia sorghi)",
+        "Northern Corn Leaf Blight (Exserohilum turcicum)",
+        "Corn Smut (Ustilago maydis)"
+      ],
+      "prevention": [
+        "Rotate with legumes (soybeans, cowpeas) every season to minimize soilborne fungal load.",
+        "Plant disease-resistant certified hybrid seeds adapted to your region.",
+        "Incorporate crop residues deeply post-harvest to speed fungal breakdown."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಮೆಕ್ಕೆಜೋಳ (ಜಿಯಾ ಮೇಸ್) ವೇಗವಾಗಿ ಬೆಳೆಯುವ ಪ್ರಮುಖ ಆಹಾರ ಧಾನ್ಯದ ಬೆಳೆಯಾಗಿದೆ. ಇದಕ್ಕೆ ಫಲವತ್ತಾದ ಮಣ್ಣು, ಸಾಕಷ್ಟು ಬಿಸಿಲು, ಸಮೃದ್ಧ ಸಾರಜನಕ ಮತ್ತು ಪರಾಗಸ್ಪರ್ಶದ ಸಮಯದಲ್ಲಿ ಉತ್ತಮ ತೇವಾಂಶ ಅಗತ್ಯ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೮ ಗಂಟೆಗಳ ಕಾಲ ಸಂಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಬೇಕು.",
+        "ನಾಟಿ ವಿನ್ಯಾಸ: ಉತ್ತಮ ಗಾಳಿ ಪರಾಗಸ್ಪರ್ಶಕ್ಕಾಗಿ ಒಂದೇ ಉದ್ದ ಸಾಲಿನಲ್ಲಿ ನೆಡುವ ಬದಲು ಚೌಕಾಕಾರದ ಸಾಲುಗಳಲ್ಲಿ ಬಿತ್ತನೆ ಮಾಡಿ.",
+        "ಗೊಬ್ಬರ: ಆರಂಭದಲ್ಲಿ ಮತ್ತು ಮೊಣಕಾಲು ಎತ್ತರ ಬೆಳೆದಾಗ ಶಿಫಾರಸು ಮಾಡಿದ ಸಾರಜನಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರ ನೀಡಿ.",
+        "ನೀರಾವರಿ: ಹೂವಾಡುವ ಮತ್ತು ತೆನೆ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      ],
+      "common_diseases": [
+        "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+        "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ",
+        "ಉತ್ತರ ಎಲೆ ಕರಕು ರೋಗ",
+        "ಕಾಡಿಗೆ ರೋಗ (ಕಾರ್ನ್ ಸ್ಮಟ್)"
+      ],
+      "prevention": [
+        "ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ (ಸೋಯಾಬೀನ್, ಹೆಸರು) ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ರೋಗ ನಿರೋಧಕ ಗುಣಮಟ್ಟದ ಹೈಬ್ರಿಡ್ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ.",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಹಳೆಯ ಕೃಷಿ ತ್ಯಾಜ್ಯವನ್ನು ಆಳವಾಗಿ ಉಳುಮೆ ಮಾಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Grape",
+    "content_en": {
+      "overview": "Grapes (Vitis vinifera and hybrids) are woody climbing vines that produce table fruit, raisins, and wine. They thrive on sturdy trellises in sunny locations with good drainage.",
+      "care_instructions": [
+        "Sunlight: Requires full sun throughout the growing season.",
+        "Trellising: Train vines onto a sturdy post-and-wire trellis to support vigorous shoot growth.",
+        "Pruning: Heavy annual dormant pruning in late winter is critical; remove 85-90% of the previous year's canes.",
+        "Watering: Deep, infrequent watering; prioritize drip irrigation directly to roots."
+      ],
+      "common_diseases": [
+        "Black Rot (Guignardia bidwellii)",
+        "Esca / Black Measles complex",
+        "Isariopsis Leaf Blight",
+        "Downy Mildew (Plasmopara viticola)",
+        "Powdery Mildew (Erysiphe necator)"
+      ],
+      "prevention": [
+        "Keep the vine canopy open with summer shoot positioning to accelerate drying after rain.",
+        "Remove and bury mummified grape clusters and pruned canes during dormancy.",
+        "Elevate clusters well above soil level on high trellis wires."
+      ]
+    },
+    "content_kn": {
+      "overview": "ದ್ರಾಕ್ಷಿ ಹಂದರದಲ್ಲಿ ಬೆಳೆಯುವ ಜನಪ್ರಿಯ ಹಣ್ಣಿನ ಬಳ್ಳಿಯಾಗಿದ್ದು, ಉತ್ತಮ ಬಿಸಿಲು ಮತ್ತು ನೀರು ಬಸಿದುಹೋಗುವ ಮಣ್ಣಿನಲ್ಲಿ ಸಮೃದ್ಧ ಇಳುವರಿ ನೀಡುತ್ತದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ಇಡೀ ದಿನ ಸಂಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಅಗತ್ಯ.",
+        "ಹಂದರ: ಬಳ್ಳಿಗಳನ್ನು ಗಟ್ಟಿಯಾದ ತಂತಿ ಹಂದರದ ಮೇಲೆ ಹಬ್ಬಿಸಿ ನಿರ್ವಹಿಸಿ.",
+        "ಸವರುವಿಕೆ: ಚಳಿಗಾಲದ ಕೊನೆಯಲ್ಲಿ ಹಳೆಯ ಬಳ್ಳಿಗಳನ್ನು ಸವರಿ ಹೊಸ ಫಲವತ್ತಾದ ಕವಲುಗಳಿಗೆ ಜಾಗ ಮಾಡಿಕೊಡಿ.",
+        "ನೀರಾವರಿ: ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ಆಳವಾಗಿ ನೀರುಣಿಸಿ."
+      ],
+      "common_diseases": [
+        "ಕಪ್ಪು ಕೊಳೆ ರೋಗ",
+        "ಎಸ್ಕಾ (ಬ್ಲ್ಯಾಕ್ ಮೀಸಲ್ಸ್)",
+        "ಎಲೆ ಕರಕು ರೋಗ",
+        "ಬೂದಿ ರೋಗ ಮತ್ತು ಡೌನಿ ಮಿಲ್ಡ್ಯೂ"
+      ],
+      "prevention": [
+        "ಗೊಂಚಲುಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಗಾಳಿ-ಬೆಳಕು ಸಿಗುವಂತೆ ಬಳ್ಳಿಯ ಎಲೆಗಳನ್ನು ಸವರಿ.",
+        "ಒಣಗಿದ ಹಣ್ಣುಗಳು ಮತ್ತು ಸೋಂಕಿತ ಬಳ್ಳಿಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ನಾಶಪಡಿಸಿ.",
+        "ನೆಲದ ತೇವಾಂಶ ತಾಗದಂತೆ ಗೊಂಚಲುಗಳನ್ನು ಎತ್ತರದಲ್ಲಿರಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Orange",
+    "content_en": {
+      "overview": "Oranges (Citrus sinensis) are evergreen subtropical citrus trees cherished for juicy, vitamin C-rich fruits. They require subtropical warmth, full sun, and well-draining sandy loam.",
+      "care_instructions": [
+        "Sunlight: Minimum of 8 hours of bright, direct sunlight daily.",
+        "Watering: Deep watering every 7-14 days; allow the top 2-3 inches of soil to dry between waterings.",
+        "Fertilization: Feed regularly with citrus-specific fertilizers rich in nitrogen, iron, zinc, and magnesium.",
+        "Soil: Well-aerated sandy loam with a pH of 6.0 to 7.5; citrus cannot tolerate wet feet."
+      ],
+      "common_diseases": [
+        "Citrus Greening / Huanglongbing (Candidatus Liberibacter asiaticus)",
+        "Citrus Canker (Xanthomonas axonopodis)",
+        "Phytophthora Gummosis and Root Rot",
+        "Citrus Black Spot (Phyllosticta citricarpa)"
+      ],
+      "prevention": [
+        "Buy only certified disease-free citrus saplings from screened state-registered nurseries.",
+        "Actively control Asian citrus psyllid insects to halt greening disease transmission.",
+        "Never let irrigation water touch the tree trunk to prevent fungal gummosis."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಕಿತ್ತಳೆ (ಸಿಟ್ರಸ್ ಸೈನೆನ್ಸಿಸ್) ಸಿ-ವಿಟಮಿನ್ ಸಮೃದ್ಧವಾಗಿರುವ ಪ್ರಮುಖ ಸಿಟ್ರಸ್ ಹಣ್ಣಿನ ಮರವಾಗಿದೆ. ಬೆಚ್ಚನೆಯ ಹವಾಗುಣ, ಸಂಪೂರ್ಣ ಬಿಸಿಲು ಮತ್ತು ಉತ್ತಮ ಬಸಿಗಾಲುವೆಯುಳ್ಳ ಮಣ್ಣು ಇದಕ್ಕೆ ಅತ್ಯಗತ್ಯ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೮ ಗಂಟೆಗಳ ಕಾಲ ನೇರ ಬಿಸಿಲು ಅಗತ್ಯ.",
+        "ನೀರಾವರಿ: ೭ ರಿಂದ ೧೪ ದಿನಗಳಿಗೊಮ್ಮೆ ಬುಡಕ್ಕೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ; ಮಣ್ಣಿನ ಮೇಲ್ಭಾಗ ಒಣಗಿದ ನಂತರವೇ ಮತ್ತೆ ನೀರು ನೀಡಿ.",
+        "ಗೊಬ್ಬರ: ಸಾರಜನಕ, ಕಬ್ಬಿಣ, ಸತು ಮತ್ತು ಮೆಗ್ನೀಸಿಯಮ್ ಯುಕ್ತ ಸಿಟ್ರಸ್ ವಿಶೇಷ ಗೊಬ್ಬರಗಳನ್ನು ನೀಡಿ.",
+        "ಮಣ್ಣು: ಬುಡದಲ್ಲಿ ನೀರು ನಿಲ್ಲದ ಫಲವತ್ತಾದ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು ಸೂಕ್ತ."
+      ],
+      "common_diseases": [
+        "ಸಿಟ್ರಸ್ ಗ್ರೀನಿಂಗ್ (ಹಳದಿ ರೋಗ)",
+        "ಸಿಟ್ರಸ್ ಕ್ಯಾಂಕರ್ ರೋಗ",
+        "ಅಂಟು ರೋಗ ಮತ್ತು ಬೇರು ಕೊಳೆ ರೋಗ"
+      ],
+      "prevention": [
+        "ನೋಂದಾಯಿತ ನರ್ಸರಿಗಳಿಂದ ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಸಸಿಗಳನ್ನು ಮಾತ್ರ ನಾಟಿ ಮಾಡಿ.",
+        "ರೋಗ ಹರಡುವ ಸಿಟ್ರಸ್ ಸಿಲ್ಲಾ ಕೀಟಗಳನ್ನು ಆರಂಭದಲ್ಲೇ ನಿಯಂತ್ರಿಸಿ.",
+        "ಮರದ ಮುಖ್ಯ ಕಾಂಡಕ್ಕೆ ನೀರು ತಾಗದಂತೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿಯನ್ನು ಬಳಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Peach",
+    "content_en": {
+      "overview": "Peaches (Prunus persica) are fast-growing stone fruit trees native to temperate regions. They produce succulent sweet fruit and require winter chilling hours and meticulous pest/disease scouting.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 6-8 hours daily).",
+        "Pruning: Prune heavily each spring to an open center (vase) shape with 3-4 primary scaffold branches.",
+        "Watering: Regular deep watering during fruit swelling; avoid drought stress.",
+        "Fruit Thinning: Thin young peaches to 6-8 inches apart when marble-sized to ensure large, healthy fruit."
+      ],
+      "common_diseases": [
+        "Bacterial Spot (Xanthomonas arboricola pv. pruni)",
+        "Peach Leaf Curl (Taphrina deformans)",
+        "Brown Rot (Monilinia fructicola)",
+        "Cytospora Canker"
+      ],
+      "prevention": [
+        "Plant peach cultivars with verified resistance to bacterial spot and leaf curl.",
+        "Prune during dry, sunny weather to avoid introducing bacterial and fungal spores into cuts.",
+        "Rake up and destroy fallen infected leaves and mummified fruits."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಪೀಚ್ ಮರವು ರುಚಿಕರವಾದ ತಿರುಳುಳ್ಳ ಹಣ್ಣುಗಳನ್ನು ನೀಡುವ ಸಮಶೀತೋಷ್ಣ ವಲಯದ ಮರವಾಗಿದೆ. ಇದಕ್ಕೆ ಚಳಿಗಾಲದ ತಂಪು ಮತ್ತು ಉತ್ತಮ ಸೂರ್ಯನ ಬೆಳಕು ಬೇಕು.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬-೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಬೇಕು.",
+        "ಸವರುವಿಕೆ: ವಸಂತಕಾಲದಲ್ಲಿ ಮರದ ಒಳಭಾಗಕ್ಕೆ ಬಿಸಿಲು ಬೀಳುವಂತೆ ಬಟ್ಟಲಿನಾಕಾರದಲ್ಲಿ (ಓಪನ್ ಸೆಂಟರ್) ರೆಂಬೆ ಸವರಿ.",
+        "ನೀರಾವರಿ: ಕಾಯಿ ಬಲಿಯುವ ಸಮಯದಲ್ಲಿ ಬುಡಕ್ಕೆ ಹದವಾಗಿ ನೀರುಣಿಸಿ.",
+        "ಕಾಯಿ ಸವರುವಿಕೆ: ಹಣ್ಣುಗಳು ದೊಡ್ಡದಾಗಿ ಬೆಳೆಯಲು ಸಣ್ಣ ಕಾಯಿಗಳಿರುವಾಗಲೇ ೬-೮ ಇಂಚಿಗೆ ಒಂದರಂತೆ ಕಾಯಿ ಬಿಟ್ಟು ಉಳಿದವನ್ನು ತೆಗೆಯಿರಿ."
+      ],
+      "common_diseases": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+        "ಪೀಚ್ ಎಲೆ ಸುರುಟು ರೋಗ",
+        "ಕಂದು ಕೊಳೆ ರೋಗ"
+      ],
+      "prevention": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+        "ಒಣ ಮತ್ತು ಬಿಸಿಲಿನ ದಿನಗಳಲ್ಲಿ ಮಾತ್ರ ರೆಂಬೆಗಳನ್ನು ಸವರಿ.",
+        "ಉದುರಿದ ಒಣ ಎಲೆಗಳನ್ನು ಮತ್ತು ಹಣ್ಣುಗಳನ್ನು ತೋಟದಿಂದ ತೆಗೆದು ನಾಶಪಡಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Bell Pepper",
+    "content_en": {
+      "overview": "Bell Peppers (Capsicum annuum) are warm-season vegetables that yield sweet, crisp, hollow fruits in green, red, yellow, and orange. They need warm soil, consistent moisture, and staking.",
+      "care_instructions": [
+        "Sunlight: Full sun (6-8 hours daily).",
+        "Temperature: Best growth between 21°C and 29°C (70°F to 85°F); blossoms drop when temperatures exceed 32°C (90°F).",
+        "Watering: Keep soil evenly moist; use drip irrigation to prevent blossom-end rot.",
+        "Support: Stake or cage plants early to prevent heavy fruit loads from snapping branches."
+      ],
+      "common_diseases": [
+        "Bacterial Spot (Xanthomonas euvesicatoria)",
+        "Phytophthora Blight",
+        "Anthracnose Fruit Rot",
+        "Tobacco Mosaic Virus"
+      ],
+      "prevention": [
+        "Rotate bell peppers with non-solanaceous crops for 2-3 years.",
+        "Mulch beds with straw or plastic film to prevent soil splash onto leaves.",
+        "Do not handle plants or cultivate when leaves are wet with rain or dew."
+      ]
+    },
+    "content_kn": {
+      "overview": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ ಅಥವಾ ಕ್ಯಾಪ್ಸಿಕಂ (ಕ್ಯಾಪ್ಸಿಕಂ ಆನ್ಯುಮ್) ಪೌಷ್ಟಿಕ ತರಕಾರಿಯಾಗಿದ್ದು, ಬೆಚ್ಚನೆಯ ವಾತಾವರಣ ಮತ್ತು ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರವಿರುವ ಮಣ್ಣಿನಲ್ಲಿ ಉತ್ತಮ ಇಳುವರಿ ನೀಡುತ್ತದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ೬ ರಿಂದ ೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಅಗತ್ಯ.",
+        "ತಾಪಮಾನ: ೨೧°C ನಿಂದ ೨೯°C ತಾಪಮಾನದಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಬೆಳವಣಿಗೆ; ಅತಿಯಾದ ಶಾಖದಲ್ಲಿ ಹೂವುಗಳು ಉದುರುತ್ತವೆ.",
+        "ನೀರಾವರಿ: ಮಣ್ಣಿನಲ್ಲಿ ನಿರಂತರ ಹದವಾದ ತೇವಾಂಶವಿರಲಿ; ಹನಿ ನೀರಾವರಿ ಸೂಕ್ತ.",
+        "ಆಸರೆ: ಕಾಯಿಗಳ ಭಾರಕ್ಕೆ ರೆಂಬೆಗಳು ಮುರಿಯದಂತೆ ಸಣ್ಣ ಕಡ್ಡಿಗಳಿಂದ ಆಸರೆ ಕಟ್ಟಿ."
+      ],
+      "common_diseases": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+        "ಫೈಟೊಪ್ಥೊರಾ ಕರಕು ರೋಗ",
+        "ಆಂಥ್ರಾಕ್ನೋಸ್ ಹಣ್ಣು ಕೊಳೆ ರೋಗ",
+        "ತಂಬಾಕು ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗ"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ಹೊರತುಪಡಿಸಿ ಇತರ ಬೆಳೆಗಳೊಂದಿಗೆ ೨-೩ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಮಣ್ಣಿನಿಂದ ನೀರು ಎಲೆಗಳಿಗೆ ಸಿಡಿಯದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ.",
+        "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ತೋಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Potato",
+    "content_en": {
+      "overview": "Potatoes (Solanum tuberosum) are cool-season tuberous root crops of immense global food value. They require loose, well-draining soil, regular hilling, and consistent irrigation during tuber expansion.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 6-8 hours daily).",
+        "Hilling: Hill soil 4-6 inches around stems when plants reach 8 inches tall, repeating 2-3 times to prevent greening of tubers.",
+        "Watering: Consistent moisture (1-2 inches per week); reduce watering as vines die back prior to harvest.",
+        "Soil: Loose, well-draining sandy loam rich in organic matter with a pH of 5.5 to 6.5."
+      ],
+      "common_diseases": [
+        "Early Blight (Alternaria solani)",
+        "Late Blight (Phytophthora infestans)",
+        "Common Scab (Streptomyces scabies)",
+        "Blackleg and Soft Rot (Pectobacterium spp.)"
+      ],
+      "prevention": [
+        "Always plant certified disease-free seed potatoes.",
+        "Rotate planting ground with grains or legumes on a 3-4 year cycle.",
+        "Hill plants thoroughly to form a protective soil shield over developing tubers against rain-washed spores."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಆಲೂಗಡ್ಡೆ (ಸೊಲಾನಮ್ ಟ್ಯೂಬರೋಸಮ್) ಜಗತ್ತಿನ ಪ್ರಮುಖ ಆಹಾರ ಬೆಳೆಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಸಡಿಲವಾದ ಮಣ್ಣು, ತಂಪಾದ ವಾತಾವರಣ ಮತ್ತು ಗೆಡ್ಡೆ ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ಸೂಕ್ತ ನೀರಾವರಿ ಇದಕ್ಕೆ ಅತ್ಯಗತ್ಯ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬-೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಬೇಕು.",
+        "ಮಣ್ಣು ಏರಿಸುವುದು: ಗಿಡ ೮ ಇಂಚು ಬೆಳೆದಾಗ ಬುಡಕ್ಕೆ ೪-೬ ಇಂಚು ಮಣ್ಣು ಏರಿಸಿ, ಗೆಡ್ಡೆಗಳು ಬಿಸಿಲಿಗೆ ಹಸಿರಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+        "ನೀರಾವರಿ: ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನೀರುಣಿಸಿ; ಕೊಯ್ಲಿಗೆ ೨ ವಾರ ಮುಂಚಿತವಾಗಿ ನೀರು ನಿಲ್ಲಿಸಿ.",
+        "ಮಣ್ಣು: ಸಡಿಲವಾದ ನೀರು ಬಸಿದುಹೋಗುವ ಫಲವತ್ತಾದ ಮರಳು ಗೋಡು ಮಣ್ಣು ಸೂಕ್ತ."
+      ],
+      "common_diseases": [
+        "ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+        "ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+        "ಗೆಡ್ಡೆ ಸ್ಕ್ಯಾಬ್ ರೋಗ",
+        "ಕಾಂಡ ಮತ್ತು ಗೆಡ್ಡೆ ಕೊಳೆ ರೋಗ"
+      ],
+      "prevention": [
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಬೀಜದ ಆಲೂಗಡ್ಡೆಗಳನ್ನು ಮಾತ್ರ ಬಿತ್ತನೆಗೆ ಬಳಸಿ.",
+        "ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ ೩-೪ ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಗೆಡ್ಡೆಗಳ ಮೇಲೆ ರೋಗದ ಬೀಜಕಗಳು ಬೀಳದಂತೆ ಬುಡಕ್ಕೆ ಚೆನ್ನಾಗಿ ಮಣ್ಣು ಏರಿಸಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Raspberry",
+    "content_en": {
+      "overview": "Raspberries (Rubus idaeus) are perennial cane berries producing delicate, sweet-tart fruit. They grow on biennial canes (primocanes in year one, floricanes in year two) that require trellising.",
+      "care_instructions": [
+        "Sunlight: Full sun (6-8 hours daily) for maximum fruit sweetness.",
+        "Trellising: Support canes with a T-trellis or post-and-wire system to maintain airflow.",
+        "Pruning: For summer-bearers, prune out fruited canes (floricanes) immediately after harvest; for everbearers, prune according to your desired crop cycle.",
+        "Watering: Maintain 1-2 inches of water per week; ensure drip irrigation to avoid wet fruit and foliage."
+      ],
+      "common_diseases": [
+        "Spur Blight (Didymella applanata)",
+        "Cane Blight (Paraconiothyrium fuckelii)",
+        "Raspberry Bushy Dwarf Virus",
+        "Phytophthora Root Rot"
+      ],
+      "prevention": [
+        "Space rows generously (8-10 feet) and trellis canes to foster prompt wind drying.",
+        "Prune out old floricanes promptly to eliminate disease reservoirs.",
+        "Plant on raised beds if native soil has sluggish internal drainage."
+      ]
+    },
+    "content_kn": {
+      "overview": "ರಾಸ್ಪ್ಬೆರಿ ಅತ್ಯಂತ ರುಚಿಕರವಾದ ಬೆರ್ರಿ ಹಣ್ಣಾಗಿದ್ದು, ಹಂದರ ಅಥವಾ ತಂತಿ ಆಸರೆಯಲ್ಲಿ ಉತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ. ತಂಪಾದ ಹವಾಗುಣ ಮತ್ತು ಫಲವತ್ತಾದ ಸಾವಯವ ಮಣ್ಣು ಇದಕ್ಕೆ ಹಿತಕರ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ೬ ರಿಂದ ೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಅಗತ್ಯ.",
+        "ತಂತಿ ಆಸರೆ: ಬಳ್ಳಿಗಳು ನೆಲಕ್ಕೆ ಬೀಳದಂತೆ ತಂತಿ ಹಂದರದ ಆಸರೆ ನೀಡಿ.",
+        "ಸವರುವಿಕೆ: ಹಣ್ಣು ಕೊಯ್ದ ನಂತರ ಹಳೆಯ ಒಣಗಿದ ಕಾಂಡಗಳನ್ನು ಕತ್ತರಿಸಿ ಹೊಸ ಚಿಗುರುಗಳಿಗೆ ಅವಕಾಶ ಮಾಡಿಕೊಡಿ.",
+        "ನೀರಾವರಿ: ಹಣ್ಣು ಮತ್ತು ಎಲೆಗಳು ಒದ್ದೆಯಾಗದಂತೆ ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ ಬಳಸಿ."
+      ],
+      "common_diseases": [
+        "ಕಾಂಡ ಕರಕು ರೋಗ",
+        "ಬೇರು ಕೊಳೆ ರೋಗ",
+        "ರಾಸ್ಪ್ಬೆರಿ ಕುಂಠಿತ ನಂಜು ರೋಗ"
+      ],
+      "prevention": [
+        "ಸಾಲುಗಳ ನಡುವೆ ಗಾಳಿಯಾಡುವಂತೆ ಸರಿಯಾದ ಅಂತರವಿಡಿ.",
+        "ಕೊಯ್ಲಿನ ನಂತರ ಹಳೆಯ ಕಾಂಡಗಳನ್ನು ತಕ್ಷಣವೇ ಕತ್ತರಿಸಿ ತೋಟದಿಂದ ಹೊರಹಾಕಿ.",
+        "ನೀರು ನಿಲ್ಲದಂತೆ ದಿಬ್ಬಗಳ (ರೈಸ್ಡ್ ಬೆಡ್ಸ್) ಮೇಲೆ ನಾಟಿ ಮಾಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Soybean",
+    "content_en": {
+      "overview": "Soybeans (Glycine max) are globally essential legume crops that fix atmospheric nitrogen via symbiotic root nodules. They yield high-protein seeds used for food, oil, and livestock feed.",
+      "care_instructions": [
+        "Sunlight: Full sun throughout the growing season.",
+        "Inoculation: Inoculate seed with Bradyrhizobium japonicum before planting in fields without recent soybean history.",
+        "Planting Depth: Plant seeds 1 to 1.5 inches deep into warm soil (at least 13°C / 55°F).",
+        "Watering: Most crucial during pod development and seed fill (R3-R6 growth stages)."
+      ],
+      "common_diseases": [
+        "Frogeye Leaf Spot (Cercospora sojina)",
+        "Soybean Rust (Phakopsora pachyrhizi)",
+        "Septoria Brown Spot (Septoria glycines)",
+        "Sudden Death Syndrome (Fusarium virguliforme)"
+      ],
+      "prevention": [
+        "Rotate with non-legumes such as corn or grain sorghum to suppress fungal spore loads.",
+        "Select certified disease-resistant seed varieties with high yield potential.",
+        "Manage crop residue to balance soil conservation with pathogen decomposition."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಸೋಯಾಬೀನ್ (ಗ್ಲೈಸೀನ್ ಮ್ಯಾಕ್ಸ್) ಪ್ರೋಟೀನ್ ಸಮೃದ್ಧವಾಗಿರುವ ಪ್ರಮುಖ ಎಣ್ಣೆಕಾಳು ಮತ್ತು ದ್ವಿದಳ ಧಾನ್ಯದ ಬೆಳೆಯಾಗಿದೆ. ಇದು ತನ್ನ ಬೇರುಗಳಲ್ಲಿ ವಾತಾವರಣದ ಸಾರಜನಕವನ್ನು ಸ್ಥಿರೀಕರಿಸಿ ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ಸಂಪೂರ್ಣ ಸೂರ್ಯನ ಬೆಳಕು ಅಗತ್ಯ.",
+        "ಬೀಜೋಪಚಾರ: ಬಿತ್ತನೆಗೆ ಮುನ್ನ ರೈಜೋಬಿಯಂ ಜೈವಿಕ ಗೊಬ್ಬರದಿಂದ ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+        "ಬಿತ್ತನೆ ಆಳ: ಹದವಾದ ತೇವಾಂಶವಿರುವ ಮಣ್ಣಿನಲ್ಲಿ ೧ ರಿಂದ ೧.೫ ಇಂಚು ಆಳದಲ್ಲಿ ಬಿತ್ತನೆ ಮಾಡಿ.",
+        "ನೀರಾವರಿ: ಹೂವಾಡುವ ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      ],
+      "common_diseases": [
+        "ಕಪ್ಪೆ-ಕಣ್ಣಿನ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+        "ಸೋಯಾಬೀನ್ ತುಕ್ಕು ರೋಗ",
+        "ಸೆಪ್ಟೋರಿಯಾ ಕಂದು ಚುಕ್ಕೆ ರೋಗ",
+        "ಆಕಸ್ಮಿಕ ಸಾವು ರೋಗ (ಸಡನ್ ಡೆತ್ ಸಿಂಡ್ರೋಮ್)"
+      ],
+      "prevention": [
+        "ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳದಂತಹ ಬೆಳೆಗಳೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಪ್ರಮಾಣೀಕೃತ ರೋಗ ನಿರೋಧಕ ಬೀಜಗಳನ್ನು ಬಿತ್ತನೆಗೆ ಬಳಸಿ.",
+        "ಹಳೆಯ ಬೆಳೆಯ ಉಳಿಕೆಗಳನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಸೇರಿಸಿ ಕೊಳೆಯುವಂತೆ ಮಾಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Squash",
+    "content_en": {
+      "overview": "Squash (Cucurbita spp.) comprises summer squash (zucchini, yellow crookneck) and winter squash (butternut, acorn, pumpkin). They are vigorous, large-leafed annuals that require space and heat.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 6-8 hours daily).",
+        "Watering: 1-2 inches per week; water deeply at the base to avoid wetting large leaves.",
+        "Soil: Rich, well-draining soil with plenty of well-rotted compost (pH 6.0 to 6.8).",
+        "Pollination: Ensure bee activity or hand-pollinate female flowers (identified by miniature fruit at flower base)."
+      ],
+      "common_diseases": [
+        "Powdery Mildew (Podosphaera xanthii)",
+        "Downy Mildew (Pseudoperonospora cubensis)",
+        "Bacterial Wilt (Erwinia tracheiphila)",
+        "Squash Mosaic Virus"
+      ],
+      "prevention": [
+        "Plant powdery mildew-resistant squash varieties.",
+        "Space squash generously (3-5 feet between hills) to ensure ample sunlight and air penetration.",
+        "Mulch with straw to keep developing squash fruit off wet soil."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಕುಂಬಳ ಮತ್ತು ಸೋರೆ ಜಾತಿಯ ಬೆಳೆಗಳು (ಕುಕುರ್ಬಿಟಾ ಪ್ರಭೇದಗಳು) ವೇಗವಾಗಿ ಹಬ್ಬುವ ಬಳ್ಳಿ ತರಕಾರಿಗಳಾಗಿದ್ದು, ಸಾಕಷ್ಟು ಜಾಗ, ಬಿಸಿಲು ಮತ್ತು ಸಾವಯವ ಗೊಬ್ಬರವನ್ನು ಬಯಸುತ್ತವೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬ ರಿಂದ ೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಬೇಕು.",
+        "ನೀರಾವರಿ: ವಾರಕ್ಕೆ ನಿಯಮಿತವಾಗಿ ಬುಡಕ್ಕೆ ಆಳವಾಗಿ ನೀರುಣಿಸಿ, ಎಲೆಗಳ ಮೇಲೆ ನೀರು ಬೀಳದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+        "ಮಣ್ಣು: ಸಮೃದ್ಧ ಸಾವಯವ ಗೊಬ್ಬರವಿರುವ ಗೋಡು ಮಣ್ಣು ಸೂಕ್ತ.",
+        "ಪರಾಗಸ್ಪರ್ಶ: ಜೇನುನೊಣಗಳ ಚಲನವಲನಕ್ಕೆ ಅನುವು ಮಾಡಿಕೊಡಿ ಅಥವಾ ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಕೈಯಿಂದ ಪರಾಗಸ್ಪರ್ಶ ಮಾಡಿ."
+      ],
+      "common_diseases": [
+        "ಬೂದಿ ರೋಗ (ಪೌಡರಿ ಮಿಲ್ಡ್ಯೂ)",
+        "ಡೌನಿ ಮಿಲ್ಡ್ಯೂ ರೋಗ",
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಸೊರಗು ರೋಗ",
+        "ಕುಂಬಳ ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗ"
+      ],
+      "prevention": [
+        "ಬೂದಿ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಸಿ.",
+        "ಬಳ್ಳಿಗಳ ನಡುವೆ ೩ ರಿಂದ ೫ ಅಡಿ ಅಂತರವಿಟ್ಟು ಗಾಳಿಯಾಡಲು ಜಾಗ ಬಿಡಿ.",
+        "ಕಾಯಿಗಳು ಕೊಳೆಯದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ ನೆಲದಿಂದ ಎತ್ತರದಲ್ಲಿಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Strawberry",
+    "content_en": {
+      "overview": "Strawberries (Fragaria x ananassa) are low-growing perennial herbs that produce sweet, aromatic aggregate fruits. They thrive in raised beds or matted rows with good drainage and consistent moisture.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 6-8 hours daily).",
+        "Planting Depth: Plant crowns at soil level; burying the crown causes rot, while exposed roots dry out.",
+        "Mulching: Mulch with clean straw or black plastic to preserve soil moisture and keep berries clean.",
+        "Watering: Provide 1-1.5 inches of water weekly; use drip irrigation underneath mulch."
+      ],
+      "common_diseases": [
+        "Leaf Scorch (Diplocarpon earlianum)",
+        "Leaf Spot (Mycosphaerella fragariae)",
+        "Gray Mold / Botrytis Fruit Rot",
+        "Red Stele Root Rot (Phytophthora fragariae)"
+      ],
+      "prevention": [
+        "Plant certified disease-free dormant crowns from reputable nurseries.",
+        "Renew beds annually and replace planting stock every 3-4 years.",
+        "Ensure rows are narrow and weed-free to maximize sunlight and breeze."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಸ್ಟ್ರಾಬೆರಿ ಜನಪ್ರಿಯ ಮತ್ತು ಆಕರ್ಷಕ ಹಣ್ಣಿನ ಗಿಡವಾಗಿದ್ದು, ದಿಬ್ಬಗಳ (ರೈಸ್ಡ್ ಬೆಡ್ಸ್) ಮೇಲೆ ಹಾಗೂ ಮಲ್ಚಿಂಗ್ ಶೀಟ್ ಬಳಸಿ ಬೆಳೆಯಲು ಅತ್ಯಂತ ಸೂಕ್ತವಾಗಿದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೬-೮ ಗಂಟೆಗಳ ಬಿಸಿಲು ಬೇಕು.",
+        "ನಾಟಿ ಆಳ: ಗಿಡದ ಮುಕುಟ (ಕ್ರೌನ್) ಭಾಗ ಮಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿರಬೇಕು; ಅತಿಯಾಗಿ ಹೂಳಬೇಡಿ ಅಥವಾ ಬೇರುಗಳನ್ನು ಹೊರಗಿಡಬೇಡಿ.",
+        "ಹೊದಿಕೆ: ಹಣ್ಣುಗಳು ಕೊಳೆಯದಂತೆ ಪ್ಲಾಸ್ಟಿಕ್ ಮಲ್ಚಿಂಗ್ ಅಥವಾ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ.",
+        "ನೀರಾವರಿ: ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬೇರಿಗೆ ಮಾತ್ರ ಹದವಾಗಿ ನೀರುಣಿಸಿ."
+      ],
+      "common_diseases": [
+        "ಎಲೆ ಸುಟ್ಟ ರೋಗ (ಲೀಫ್ ಸ್ಕಾರ್ಚ್)",
+        "ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+        "ಬೂದು ಬೂಜು ಹಣ್ಣು ಕೊಳೆ ರೋಗ",
+        "ಕೆಂಪು ಬೇರು ಕೊಳೆ ರೋಗ"
+      ],
+      "prevention": [
+        "ವಿಶ್ವಾಸಾರ್ಹ ನರ್ಸರಿಗಳಿಂದ ರೋಗಮುಕ್ತ ಸಸಿಗಳನ್ನು ಖರೀದಿಸಿ.",
+        "ಪ್ರತಿ ೩-೪ ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಹಳೆಯ ಗಿಡಗಳನ್ನು ಬದಲಾಯಿಸಿ ಹೊಸ ಸಸಿಗಳನ್ನು ನೆಡಿ.",
+        "ಸಾಲುಗಳ ನಡುವೆ ಕಳೆ ಬೆಳೆಯದಂತೆ ಸ್ವಚ್ಛವಾಗಿಡಿ."
+      ]
+    }
+  },
+  {
+    "plant_name": "Tomato",
+    "content_en": {
+      "overview": "Tomatoes (Solanum lycopersicum) are warm-season garden staples belonging to the Solanaceae family. They require warm soil, consistent moisture, calcium-rich nutrition, and staking for optimal yield.",
+      "care_instructions": [
+        "Sunlight: Full sun (at least 8 hours of unfiltered sunlight per day).",
+        "Support: Stake, cage, or trellis early to elevate foliage and fruit off the soil.",
+        "Pruning: Pinch out suckers on indeterminate varieties to focus energy on main fruiting branches.",
+        "Watering: Deep, consistent watering at soil level; uneven watering leads to fruit cracking and blossom-end rot."
+      ],
+      "common_diseases": [
+        "Bacterial Spot (Xanthomonas spp.)",
+        "Early Blight (Alternaria linariae)",
+        "Late Blight (Phytophthora infestans)",
+        "Septoria Leaf Spot (Septoria lycopersici)",
+        "Leaf Mold (Passalora fulva)",
+        "Tomato Yellow Leaf Curl Virus (TYLCV)",
+        "Tomato Mosaic Virus (ToMV)"
+      ],
+      "prevention": [
+        "Rotate with non-solanaceous crops on a 3-4 year cycle.",
+        "Prune the lower 12 inches of foliage once plants reach 3 feet tall to prevent soil splash.",
+        "Water strictly using drip irrigation in the morning; keep the canopy dry.",
+        "Apply an organic mulch layer around the root zone."
+      ]
+    },
+    "content_kn": {
+      "overview": "ಟೊಮೆಟೊ (ಸೊಲಾನಮ್ ಲೈಕೋಪರ್ಸಿಕಮ್) ಪ್ರತಿಯೊಬ್ಬರ ಅಡುಗೆಮನೆಯ ಪ್ರಮುಖ ತರಕಾರಿಯಾಗಿದ್ದು, ಬೆಚ್ಚನೆಯ ಹವಾಗುಣ, ಸಂಪೂರ್ಣ ಬಿಸಿಲು ಮತ್ತು ಉತ್ತಮ ಪೋಷಕಾಂಶಗಳಿರುವ ಮಣ್ಣಿನಲ್ಲಿ ಸಮೃದ್ಧ ಇಳುವರಿ ನೀಡುತ್ತದೆ.",
+      "care_instructions": [
+        "ಬಿಸಿಲು: ದಿನಕ್ಕೆ ಕನಿಷ್ಠ ೮ ಗಂಟೆಗಳ ಕಾಲ ನೇರ ಬಿಸಿಲು ಅಗತ್ಯ.",
+        "ಆಸರೆ: ಗಿಡಗಳು ನೆಲಕ್ಕೆ ತಾಗದಂತೆ ಆರಂಭದಲ್ಲೇ ಆಸರೆ ಕಡ್ಡಿಗಳನ್ನು ಕಟ್ಟಿ ಅಥವಾ ಹಂದರ ಹಾಕಿ.",
+        "ಸವರುವಿಕೆ: ಗಿಡದ ಶಕ್ತಿ ಹಣ್ಣು ಕಟ್ಟಲು ಬಳಕೆಯಾಗುವಂತೆ ಹೆಚ್ಚುವರಿ ಸಣ್ಣ ಚಿಗುರುಗಳನ್ನು (ಸಕ್ಕರ್ಸ್) ಸವರಿ.",
+        "ನೀರಾವರಿ: ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಬುಡಕ್ಕೆ ಮಾತ್ರ ಆಳವಾಗಿ ನೀರುಣಿಸಿ; ಅನಿಯಮಿತ ನೀರಾವರಿಯಿಂದ ಕಾಯಿಗಳು ಬಿರಿಯುತ್ತವೆ."
+      ],
+      "common_diseases": [
+        "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+        "ಮುಂಗಾರು ಕರಕು ರೋಗ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+        "ಹಿಂಗಾರು ಕರಕು ರೋಗ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+        "ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+        "ಎಲೆ ಬೂಜು ರೋಗ",
+        "ಎಲೆ ಸುರುಟು ಹಳದಿ ನಂಜು ರೋಗ (TYLCV)",
+        "ಮೊಸಾಯಿಕ್ ನಂಜು ರೋಗ (ToMV)"
+      ],
+      "prevention": [
+        "ಟೊಮೆಟೊ ನಂತರ ದ್ವಿದಳ ಧಾನ್ಯ ಅಥವಾ ತರಕಾರಿ ಬೆಳೆಗಳೊಂದಿಗೆ ೩-೪ ವರ್ಷ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "ಗಿಡ ೩ ಅಡಿ ಬೆಳೆದಾಗ ನೆಲಕ್ಕೆ ತಾಗುವ ಕೆಳಗಿನ ೧ ಅಡಿ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "ಬೆಳಗ್ಗೆ ಹನಿ ನೀರಾವರಿ ಮೂಲಕ ಮಾತ್ರ ನೀರುಣಿಸಿ ಎಲೆಗಳನ್ನು ಒಣಗಿಸಿಡಿ.",
+        "ಮಣ್ಣಿನಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡದಂತೆ ಬುಡಕ್ಕೆ ಒಣಹುಲ್ಲಿನ ಹೊದಿಕೆ ಹಾಕಿ."
+      ]
+    }
+  }
+]
